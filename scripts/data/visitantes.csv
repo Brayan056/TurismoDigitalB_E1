@@ -1,0 +1,3001 @@
+id_visitante,pais_origen,edad,genero,destino,region,fecha_visita,dias_estadia,gasto_total,medio_transporte
+1,Brasil,52,Masculino,Cusco,Costa,2024-08-17,2,2187,Avión
+2,Argentina,62,Femenino,Cajamarca,Selva,2025-02-10,7,4802,Bus
+3,Ecuador,26,Femenino,Cusco,Costa,2024-06-13,5,2768,Auto particular
+4,Argentina,55,Masculino,Lima,Sierra,2025-03-22,6,360,Auto particular
+5,Argentina,47,Masculino,Lima,Costa,2025-07-01,4,4635,Auto particular
+6,Chile,61,Masculino,Cusco,Costa,2025-06-12,8,4104,Auto particular
+7,Ecuador,51,Femenino,Arequipa,Selva,2024-12-29,8,3773,Tren
+8,Ecuador,49,Masculino,Lima,Costa,2024-06-09,12,3377,Avión
+9,Ecuador,20,Femenino,Cusco,Selva,2023-12-28,5,2025,Tren
+10,Argentina,20,Masculino,Cajamarca,Sierra,2025-07-19,12,4124,Bus
+11,Brasil,45,Masculino,Cusco,Selva,2024-10-30,6,1823,Avión
+12,Ecuador,61,Masculino,Cusco,Costa,2025-06-28,3,1376,Avión
+13,Argentina,32,Femenino,Trujillo,Sierra,2025-04-04,1,3920,Tren
+14,Chile,58,Femenino,Lima,Costa,2025-05-12,9,3420,Bus
+15,Brasil,40,Femenino,Arequipa,Selva,2024-03-17,9,3459,Bus
+16,Chile,57,Masculino,Arequipa,Sierra,2025-01-20,3,330,Avión
+17,Brasil,28,Femenino,Trujillo,Sierra,2024-12-14,4,3762,Auto particular
+18,Argentina,65,Femenino,Arequipa,Selva,2025-08-26,13,1699,Bus
+19,Perú,49,Masculino,Cusco,Selva,2025-07-13,7,2988,Tren
+20,Brasil,53,Masculino,Trujillo,Sierra,2024-10-15,2,3908,Bus
+21,Chile,50,Femenino,Cajamarca,Sierra,2024-04-20,12,1907,Avión
+22,Argentina,41,Femenino,Lima,Selva,2024-03-16,3,1969,Auto particular
+23,Brasil,56,Femenino,Lima,Costa,2025-02-18,6,1518,Bus
+24,Perú,51,Femenino,Lima,Sierra,2024-09-05,11,3579,Avión
+25,Perú,45,Masculino,Cusco,Selva,2023-11-18,8,2973,Bus
+26,Ecuador,54,Masculino,Cajamarca,Costa,2024-02-20,1,3190,Auto particular
+27,Ecuador,24,Masculino,Trujillo,Sierra,2025-08-02,4,3244,Tren
+28,Chile,21,Femenino,Trujillo,Sierra,2024-04-09,1,575,Avión
+29,Brasil,54,Femenino,Lima,Selva,2024-05-02,2,3236,Avión
+30,Brasil,18,Masculino,Cajamarca,Costa,2024-08-21,8,860,Auto particular
+31,Ecuador,18,Masculino,Cajamarca,Sierra,2025-06-09,6,1603,Avión
+32,Brasil,64,Femenino,Cajamarca,Costa,2024-08-26,9,940,Auto particular
+33,Brasil,37,Femenino,Arequipa,Costa,2024-04-08,2,503,Avión
+34,Perú,36,Masculino,Arequipa,Sierra,2025-08-03,3,1285,Auto particular
+35,Ecuador,46,Masculino,Lima,Costa,2023-11-16,9,3379,Bus
+36,Argentina,27,Masculino,Cajamarca,Sierra,2025-02-23,9,1410,Bus
+37,Ecuador,35,Femenino,Cajamarca,Costa,2023-11-20,13,3234,Bus
+38,Argentina,45,Femenino,Trujillo,Sierra,2024-03-06,6,428,Avión
+39,Perú,52,Femenino,Trujillo,Selva,2023-11-14,14,3319,Auto particular
+40,Chile,60,Femenino,Lima,Sierra,2024-01-14,3,2054,Auto particular
+41,Brasil,64,Femenino,Cajamarca,Sierra,2025-01-21,5,467,Tren
+42,Perú,48,Femenino,Lima,Sierra,2024-12-08,2,2974,Bus
+43,Brasil,44,Masculino,Trujillo,Costa,2025-08-02,7,3049,Tren
+44,Chile,28,Masculino,Trujillo,Selva,2025-02-15,10,4549,Bus
+45,Chile,66,Femenino,Arequipa,Costa,2024-10-10,11,2334,Tren
+46,Perú,66,Masculino,Lima,Costa,2025-07-14,8,3659,Bus
+47,Chile,55,Femenino,Lima,Sierra,2024-06-27,6,2469,Auto particular
+48,Argentina,22,Masculino,Cajamarca,Costa,2025-10-12,8,1189,Bus
+49,Chile,25,Femenino,Cajamarca,Sierra,2024-05-24,2,4692,Avión
+50,Brasil,51,Masculino,Arequipa,Selva,2024-02-06,3,1137,Bus
+51,Brasil,65,Masculino,Cusco,Costa,2025-01-12,7,639,Bus
+52,Brasil,69,Femenino,Cusco,Costa,2024-03-01,10,2558,Auto particular
+53,Brasil,29,Femenino,Cusco,Costa,2023-12-09,12,2207,Avión
+54,Argentina,55,Masculino,Lima,Sierra,2024-12-07,1,3545,Auto particular
+55,Ecuador,18,Masculino,Lima,Sierra,2023-11-26,7,4330,Tren
+56,Perú,48,Femenino,Trujillo,Costa,2025-09-08,6,3943,Tren
+57,Brasil,21,Masculino,Lima,Costa,2025-01-29,8,718,Avión
+58,Chile,66,Femenino,Lima,Selva,2025-09-08,7,468,Tren
+59,Brasil,62,Femenino,Lima,Selva,2024-05-13,4,4933,Avión
+60,Chile,67,Masculino,Arequipa,Selva,2024-08-21,3,4385,Bus
+61,Chile,22,Femenino,Lima,Selva,2024-05-23,3,1588,Tren
+62,Brasil,47,Masculino,Cajamarca,Selva,2024-07-18,4,1894,Bus
+63,Argentina,41,Masculino,Cajamarca,Sierra,2025-07-16,9,3473,Auto particular
+64,Chile,20,Femenino,Trujillo,Selva,2024-08-20,9,1589,Tren
+65,Chile,28,Masculino,Arequipa,Selva,2024-09-25,13,4065,Auto particular
+66,Brasil,62,Femenino,Cajamarca,Costa,2025-05-22,2,3229,Auto particular
+67,Chile,21,Femenino,Arequipa,Sierra,2025-08-21,5,2535,Avión
+68,Chile,43,Femenino,Arequipa,Selva,2024-06-07,1,3874,Auto particular
+69,Brasil,44,Masculino,Trujillo,Selva,2025-02-24,4,4776,Avión
+70,Brasil,63,Femenino,Arequipa,Selva,2023-10-21,2,700,Avión
+71,Perú,60,Masculino,Lima,Costa,2023-11-09,8,1861,Avión
+72,Argentina,44,Femenino,Arequipa,Costa,2024-06-19,4,2299,Avión
+73,Argentina,59,Femenino,Trujillo,Costa,2024-04-28,5,302,Avión
+74,Chile,68,Femenino,Trujillo,Selva,2025-09-26,11,2946,Bus
+75,Argentina,67,Masculino,Trujillo,Costa,2024-11-12,4,3476,Avión
+76,Chile,23,Masculino,Cajamarca,Selva,2025-04-30,5,3285,Tren
+77,Perú,32,Femenino,Lima,Sierra,2025-07-03,5,3737,Avión
+78,Brasil,47,Femenino,Cajamarca,Selva,2024-08-01,5,1527,Bus
+79,Brasil,59,Masculino,Cusco,Costa,2024-03-26,11,2674,Tren
+80,Brasil,54,Masculino,Lima,Sierra,2025-09-03,3,1879,Tren
+81,Argentina,54,Masculino,Arequipa,Selva,2024-07-27,7,3946,Bus
+82,Perú,59,Femenino,Trujillo,Sierra,2024-12-14,3,2762,Tren
+83,Argentina,54,Masculino,Cusco,Sierra,2025-05-17,2,4363,Bus
+84,Argentina,52,Femenino,Lima,Sierra,2024-01-05,3,3517,Auto particular
+85,Perú,40,Masculino,Cajamarca,Selva,2024-06-24,11,2636,Auto particular
+86,Perú,23,Femenino,Trujillo,Costa,2025-03-15,3,507,Avión
+87,Perú,21,Femenino,Cajamarca,Selva,2024-11-08,8,4196,Avión
+88,Perú,35,Femenino,Lima,Costa,2024-07-26,4,1289,Avión
+89,Brasil,26,Masculino,Lima,Selva,2023-10-20,3,4755,Avión
+90,Ecuador,66,Masculino,Cusco,Selva,2023-12-12,10,2594,Bus
+91,Ecuador,46,Masculino,Arequipa,Selva,2023-12-11,5,4204,Auto particular
+92,Perú,30,Femenino,Cajamarca,Costa,2025-06-28,4,866,Bus
+93,Ecuador,64,Femenino,Cusco,Selva,2025-05-20,9,4363,Tren
+94,Ecuador,69,Masculino,Trujillo,Sierra,2024-04-09,8,2434,Tren
+95,Perú,34,Femenino,Arequipa,Selva,2025-01-24,11,1436,Tren
+96,Ecuador,62,Femenino,Cusco,Sierra,2025-09-04,7,1823,Tren
+97,Argentina,49,Femenino,Cajamarca,Costa,2025-07-07,8,1574,Tren
+98,Chile,65,Masculino,Lima,Costa,2025-06-13,13,3511,Auto particular
+99,Chile,39,Femenino,Trujillo,Selva,2024-07-05,5,376,Bus
+100,Perú,21,Masculino,Cajamarca,Selva,2024-03-31,4,1553,Tren
+101,Brasil,22,Masculino,Arequipa,Selva,2024-12-28,7,3128,Avión
+102,Perú,54,Masculino,Arequipa,Sierra,2025-05-29,1,825,Auto particular
+103,Brasil,58,Masculino,Lima,Costa,2024-02-16,6,2854,Avión
+104,Chile,66,Masculino,Lima,Sierra,2025-02-13,8,3808,Auto particular
+105,Perú,30,Femenino,Trujillo,Sierra,2025-06-15,7,3915,Auto particular
+106,Argentina,51,Masculino,Trujillo,Selva,2024-06-05,2,4474,Avión
+107,Ecuador,62,Masculino,Lima,Selva,2024-04-25,14,594,Avión
+108,Brasil,39,Masculino,Lima,Sierra,2023-10-21,13,1368,Tren
+109,Ecuador,40,Femenino,Arequipa,Sierra,2025-01-17,14,397,Avión
+110,Ecuador,68,Femenino,Lima,Selva,2024-09-17,7,1168,Bus
+111,Perú,20,Femenino,Cusco,Selva,2024-01-31,13,4108,Auto particular
+112,Ecuador,59,Femenino,Cajamarca,Sierra,2024-11-13,6,3355,Auto particular
+113,Argentina,51,Masculino,Lima,Selva,2025-09-12,13,4964,Tren
+114,Ecuador,49,Masculino,Trujillo,Selva,2024-02-14,5,2704,Auto particular
+115,Perú,62,Femenino,Cusco,Sierra,2024-12-14,4,1476,Avión
+116,Argentina,68,Femenino,Trujillo,Sierra,2023-11-14,1,4367,Auto particular
+117,Chile,66,Femenino,Cusco,Costa,2025-01-24,13,4518,Auto particular
+118,Ecuador,38,Femenino,Lima,Sierra,2025-02-24,2,1469,Avión
+119,Perú,63,Masculino,Cajamarca,Selva,2024-07-06,7,1564,Avión
+120,Chile,61,Femenino,Trujillo,Sierra,2024-05-25,10,1123,Auto particular
+121,Chile,38,Femenino,Cusco,Sierra,2025-09-07,3,670,Bus
+122,Brasil,61,Femenino,Arequipa,Sierra,2024-08-19,5,3216,Avión
+123,Argentina,28,Femenino,Lima,Costa,2025-02-06,8,2254,Bus
+124,Ecuador,56,Femenino,Cajamarca,Costa,2024-03-29,13,4483,Bus
+125,Perú,21,Femenino,Lima,Selva,2024-01-21,13,2251,Tren
+126,Brasil,68,Femenino,Arequipa,Costa,2024-12-19,8,3154,Bus
+127,Argentina,18,Masculino,Cajamarca,Sierra,2025-05-09,6,1348,Tren
+128,Brasil,45,Masculino,Arequipa,Costa,2024-08-11,5,3286,Bus
+129,Argentina,41,Masculino,Lima,Sierra,2024-04-25,13,1159,Tren
+130,Argentina,52,Masculino,Cusco,Costa,2024-03-16,2,829,Avión
+131,Ecuador,30,Masculino,Lima,Costa,2025-03-21,9,974,Auto particular
+132,Argentina,64,Masculino,Lima,Costa,2024-04-25,1,559,Auto particular
+133,Brasil,51,Femenino,Lima,Sierra,2025-04-01,11,717,Tren
+134,Argentina,28,Femenino,Trujillo,Costa,2024-08-23,2,1543,Avión
+135,Ecuador,53,Masculino,Arequipa,Sierra,2024-11-20,13,2169,Tren
+136,Ecuador,68,Femenino,Arequipa,Sierra,2024-04-11,1,3427,Tren
+137,Brasil,34,Masculino,Arequipa,Selva,2025-09-21,12,3099,Avión
+138,Chile,52,Femenino,Trujillo,Costa,2024-02-20,4,1134,Bus
+139,Chile,35,Femenino,Cusco,Selva,2024-06-20,4,2186,Bus
+140,Argentina,57,Femenino,Lima,Selva,2025-04-21,5,576,Avión
+141,Perú,39,Femenino,Cusco,Sierra,2025-07-14,5,3760,Tren
+142,Argentina,41,Femenino,Trujillo,Costa,2024-12-05,8,1974,Auto particular
+143,Brasil,36,Femenino,Arequipa,Sierra,2024-07-06,11,1705,Tren
+144,Brasil,54,Masculino,Lima,Sierra,2024-01-02,11,2854,Bus
+145,Brasil,56,Masculino,Cajamarca,Costa,2025-05-08,3,1210,Avión
+146,Brasil,38,Femenino,Cajamarca,Sierra,2024-09-12,6,3677,Avión
+147,Brasil,25,Masculino,Cusco,Costa,2025-04-12,12,1430,Avión
+148,Ecuador,45,Femenino,Arequipa,Costa,2025-01-17,13,1377,Bus
+149,Chile,22,Masculino,Cajamarca,Sierra,2024-09-23,12,4057,Tren
+150,Brasil,34,Femenino,Cusco,Sierra,2025-04-27,3,2295,Avión
+151,Perú,54,Masculino,Trujillo,Selva,2025-02-16,13,1872,Auto particular
+152,Perú,53,Femenino,Cusco,Sierra,2023-11-25,2,2128,Avión
+153,Perú,36,Masculino,Cusco,Costa,2025-07-18,8,4039,Tren
+154,Perú,44,Femenino,Cusco,Selva,2023-12-29,1,3378,Bus
+155,Ecuador,51,Masculino,Lima,Costa,2024-10-18,9,4468,Auto particular
+156,Perú,28,Femenino,Cusco,Selva,2024-03-23,11,2753,Auto particular
+157,Brasil,62,Femenino,Cusco,Sierra,2025-04-16,7,2645,Avión
+158,Argentina,64,Femenino,Lima,Sierra,2025-06-13,12,4589,Tren
+159,Perú,29,Masculino,Lima,Sierra,2025-01-30,10,751,Avión
+160,Ecuador,38,Masculino,Trujillo,Costa,2025-02-23,13,3097,Auto particular
+161,Ecuador,28,Masculino,Arequipa,Selva,2024-01-05,12,1239,Avión
+162,Perú,56,Femenino,Cajamarca,Costa,2024-10-29,11,1084,Tren
+163,Argentina,45,Masculino,Cajamarca,Selva,2023-12-04,4,3251,Bus
+164,Perú,22,Femenino,Cusco,Sierra,2024-12-10,3,4429,Auto particular
+165,Ecuador,34,Masculino,Trujillo,Costa,2025-04-20,6,3797,Tren
+166,Chile,37,Masculino,Cusco,Sierra,2025-05-22,9,2755,Avión
+167,Brasil,58,Masculino,Cajamarca,Costa,2025-03-13,9,1289,Auto particular
+168,Ecuador,63,Masculino,Lima,Sierra,2025-06-08,4,4775,Avión
+169,Perú,29,Femenino,Arequipa,Costa,2024-12-15,10,658,Avión
+170,Brasil,23,Masculino,Trujillo,Costa,2025-08-24,5,4921,Bus
+171,Perú,34,Masculino,Lima,Selva,2025-01-02,11,4454,Avión
+172,Perú,68,Femenino,Arequipa,Sierra,2024-09-08,13,2207,Avión
+173,Chile,36,Femenino,Trujillo,Selva,2024-06-04,9,2120,Tren
+174,Brasil,43,Masculino,Trujillo,Selva,2024-06-06,2,4727,Avión
+175,Brasil,65,Masculino,Cajamarca,Sierra,2024-08-01,2,1203,Bus
+176,Chile,61,Femenino,Lima,Costa,2025-03-01,5,3283,Avión
+177,Ecuador,61,Femenino,Trujillo,Selva,2025-06-13,1,2314,Avión
+178,Perú,69,Femenino,Trujillo,Sierra,2025-03-01,8,2789,Avión
+179,Argentina,49,Masculino,Arequipa,Costa,2025-03-08,5,2343,Auto particular
+180,Perú,23,Masculino,Cajamarca,Selva,2024-08-11,12,4510,Bus
+181,Perú,53,Masculino,Cusco,Selva,2025-07-08,10,2441,Auto particular
+182,Ecuador,55,Femenino,Cajamarca,Selva,2024-12-10,2,2286,Bus
+183,Perú,28,Femenino,Cusco,Costa,2024-05-03,12,1138,Bus
+184,Chile,50,Femenino,Lima,Selva,2025-01-23,9,4501,Tren
+185,Chile,41,Masculino,Lima,Costa,2025-08-06,2,4170,Auto particular
+186,Brasil,40,Femenino,Trujillo,Selva,2025-02-15,7,4199,Bus
+187,Argentina,32,Masculino,Lima,Sierra,2024-01-22,8,4850,Bus
+188,Perú,44,Femenino,Trujillo,Selva,2025-04-18,14,3608,Tren
+189,Perú,28,Masculino,Cajamarca,Sierra,2025-01-01,6,970,Auto particular
+190,Ecuador,68,Masculino,Lima,Sierra,2024-09-07,14,448,Avión
+191,Chile,67,Femenino,Cajamarca,Sierra,2025-02-21,11,572,Tren
+192,Argentina,34,Masculino,Cajamarca,Costa,2025-07-09,7,3126,Bus
+193,Brasil,68,Femenino,Lima,Sierra,2024-06-13,11,4057,Auto particular
+194,Chile,31,Masculino,Cajamarca,Selva,2024-06-06,1,901,Bus
+195,Brasil,44,Femenino,Lima,Costa,2024-04-11,4,2385,Tren
+196,Ecuador,35,Femenino,Lima,Sierra,2025-01-14,13,1141,Tren
+197,Ecuador,45,Masculino,Lima,Costa,2025-02-28,7,4114,Auto particular
+198,Perú,68,Femenino,Cusco,Costa,2023-10-17,1,993,Tren
+199,Argentina,64,Masculino,Cajamarca,Costa,2025-04-15,13,877,Tren
+200,Brasil,64,Femenino,Arequipa,Selva,2025-01-21,1,1761,Avión
+201,Chile,21,Femenino,Lima,Sierra,2023-12-16,11,4253,Bus
+202,Ecuador,24,Femenino,Cajamarca,Costa,2024-07-19,6,652,Avión
+203,Perú,62,Femenino,Trujillo,Costa,2023-11-17,4,2666,Avión
+204,Perú,52,Masculino,Lima,Costa,2025-07-05,3,3856,Auto particular
+205,Brasil,65,Femenino,Lima,Sierra,2024-08-18,12,4346,Tren
+206,Ecuador,26,Femenino,Arequipa,Costa,2024-01-30,5,3954,Bus
+207,Argentina,25,Masculino,Cusco,Costa,2023-11-03,9,409,Bus
+208,Ecuador,69,Masculino,Cusco,Selva,2025-03-07,10,2126,Bus
+209,Brasil,62,Masculino,Lima,Sierra,2023-12-24,10,4166,Tren
+210,Brasil,34,Masculino,Cajamarca,Selva,2025-07-05,12,2077,Bus
+211,Ecuador,34,Masculino,Trujillo,Sierra,2024-08-24,14,826,Bus
+212,Brasil,66,Masculino,Trujillo,Sierra,2025-02-17,14,2926,Tren
+213,Ecuador,50,Femenino,Cajamarca,Sierra,2024-02-25,12,1658,Auto particular
+214,Chile,49,Masculino,Lima,Selva,2024-08-20,11,3024,Bus
+215,Ecuador,25,Femenino,Trujillo,Selva,2024-01-27,10,1450,Tren
+216,Ecuador,36,Masculino,Cusco,Selva,2025-08-11,3,4958,Avión
+217,Brasil,55,Femenino,Cajamarca,Selva,2024-05-09,5,4563,Tren
+218,Brasil,20,Femenino,Arequipa,Costa,2024-02-18,10,2363,Avión
+219,Perú,22,Femenino,Lima,Costa,2024-08-28,5,1823,Tren
+220,Perú,30,Masculino,Cajamarca,Costa,2024-08-07,9,2053,Bus
+221,Chile,64,Masculino,Trujillo,Sierra,2025-09-21,11,953,Auto particular
+222,Perú,63,Masculino,Lima,Costa,2024-10-25,12,2068,Auto particular
+223,Ecuador,48,Masculino,Cusco,Sierra,2024-05-22,10,381,Bus
+224,Brasil,33,Femenino,Lima,Selva,2024-01-11,11,1713,Avión
+225,Perú,67,Masculino,Lima,Sierra,2024-10-08,4,1102,Tren
+226,Perú,49,Femenino,Cusco,Sierra,2024-06-29,1,3544,Bus
+227,Chile,39,Femenino,Cusco,Costa,2024-07-22,10,3653,Tren
+228,Chile,46,Masculino,Lima,Selva,2024-11-20,5,3807,Bus
+229,Ecuador,39,Masculino,Cusco,Selva,2025-09-07,1,2756,Bus
+230,Brasil,60,Masculino,Cajamarca,Costa,2024-04-10,6,2339,Tren
+231,Chile,20,Femenino,Cusco,Selva,2025-05-26,12,4444,Auto particular
+232,Perú,27,Masculino,Cusco,Selva,2025-08-05,10,2364,Auto particular
+233,Brasil,59,Femenino,Lima,Selva,2025-02-12,10,2812,Avión
+234,Brasil,38,Masculino,Cajamarca,Costa,2024-07-06,7,2221,Tren
+235,Perú,33,Femenino,Arequipa,Selva,2023-12-28,1,3021,Avión
+236,Chile,29,Masculino,Arequipa,Sierra,2024-07-28,10,2481,Bus
+237,Perú,19,Masculino,Trujillo,Sierra,2025-09-22,4,1770,Avión
+238,Brasil,58,Femenino,Cusco,Selva,2024-06-12,9,2172,Bus
+239,Argentina,41,Masculino,Cusco,Costa,2023-11-23,13,4186,Tren
+240,Argentina,52,Masculino,Cajamarca,Costa,2025-10-13,1,2444,Tren
+241,Ecuador,47,Masculino,Arequipa,Costa,2024-01-18,9,2642,Tren
+242,Perú,47,Masculino,Trujillo,Selva,2024-09-03,8,913,Tren
+243,Perú,64,Masculino,Cajamarca,Selva,2024-06-08,5,3745,Avión
+244,Ecuador,52,Masculino,Cusco,Sierra,2024-02-05,6,422,Bus
+245,Ecuador,36,Masculino,Arequipa,Costa,2024-11-16,7,1063,Auto particular
+246,Ecuador,67,Femenino,Trujillo,Sierra,2025-01-15,4,4825,Tren
+247,Brasil,25,Femenino,Lima,Sierra,2025-04-13,14,1625,Tren
+248,Perú,43,Masculino,Arequipa,Costa,2024-08-04,14,2504,Bus
+249,Brasil,66,Masculino,Trujillo,Selva,2025-07-07,6,853,Auto particular
+250,Ecuador,57,Masculino,Cajamarca,Selva,2024-12-09,7,1359,Tren
+251,Perú,24,Femenino,Lima,Sierra,2025-08-05,11,2042,Auto particular
+252,Brasil,47,Femenino,Trujillo,Sierra,2024-11-02,6,643,Tren
+253,Brasil,24,Masculino,Trujillo,Sierra,2025-01-22,11,2665,Avión
+254,Ecuador,20,Femenino,Cusco,Sierra,2025-07-31,13,4869,Avión
+255,Perú,18,Masculino,Arequipa,Costa,2024-02-15,12,4636,Auto particular
+256,Ecuador,53,Masculino,Cusco,Sierra,2025-06-17,6,3057,Bus
+257,Perú,42,Masculino,Lima,Sierra,2023-12-03,2,1480,Bus
+258,Argentina,54,Masculino,Trujillo,Selva,2024-10-27,5,3239,Avión
+259,Chile,18,Femenino,Cusco,Selva,2024-11-28,3,3995,Bus
+260,Chile,32,Femenino,Arequipa,Selva,2025-03-28,7,3837,Bus
+261,Chile,54,Masculino,Lima,Costa,2025-01-01,4,3958,Bus
+262,Ecuador,30,Femenino,Cajamarca,Costa,2025-09-16,1,299,Auto particular
+263,Argentina,57,Femenino,Cusco,Selva,2024-08-03,12,2286,Auto particular
+264,Perú,25,Masculino,Lima,Selva,2024-11-30,12,2510,Bus
+265,Brasil,22,Femenino,Cajamarca,Sierra,2025-09-30,6,4445,Avión
+266,Perú,26,Masculino,Cusco,Sierra,2025-03-19,6,2937,Bus
+267,Brasil,18,Masculino,Lima,Costa,2025-04-06,7,1807,Tren
+268,Perú,53,Masculino,Lima,Costa,2024-01-30,11,3153,Avión
+269,Argentina,52,Masculino,Cusco,Sierra,2025-08-11,8,4181,Auto particular
+270,Brasil,19,Femenino,Lima,Selva,2024-11-09,3,3394,Tren
+271,Ecuador,57,Masculino,Trujillo,Sierra,2023-12-09,14,4539,Bus
+272,Perú,40,Femenino,Cusco,Costa,2024-06-21,6,4882,Bus
+273,Perú,26,Masculino,Lima,Costa,2025-08-26,10,3292,Avión
+274,Brasil,51,Masculino,Cajamarca,Sierra,2024-06-05,2,3162,Avión
+275,Ecuador,63,Femenino,Cajamarca,Sierra,2025-04-08,13,2862,Bus
+276,Ecuador,31,Masculino,Trujillo,Sierra,2024-09-18,14,1055,Bus
+277,Argentina,21,Femenino,Cusco,Costa,2025-03-21,9,2346,Avión
+278,Ecuador,47,Femenino,Lima,Selva,2024-02-22,2,1586,Tren
+279,Ecuador,48,Masculino,Lima,Sierra,2025-09-04,3,1916,Auto particular
+280,Ecuador,55,Masculino,Cajamarca,Costa,2024-06-26,12,4351,Avión
+281,Chile,28,Masculino,Trujillo,Costa,2025-09-03,13,1925,Tren
+282,Argentina,52,Masculino,Cajamarca,Costa,2025-10-11,10,2153,Bus
+283,Perú,25,Masculino,Cajamarca,Sierra,2024-07-02,12,384,Auto particular
+284,Brasil,20,Masculino,Trujillo,Sierra,2023-12-27,12,721,Tren
+285,Perú,31,Femenino,Cusco,Selva,2024-10-14,2,2511,Auto particular
+286,Argentina,30,Femenino,Lima,Costa,2025-02-26,9,1448,Auto particular
+287,Brasil,62,Masculino,Cusco,Sierra,2025-07-05,1,1858,Auto particular
+288,Argentina,49,Femenino,Arequipa,Costa,2024-08-16,5,1202,Tren
+289,Ecuador,51,Femenino,Arequipa,Costa,2025-08-21,1,3427,Tren
+290,Brasil,62,Masculino,Arequipa,Selva,2024-11-23,5,3338,Bus
+291,Ecuador,36,Masculino,Trujillo,Sierra,2025-07-31,8,2128,Auto particular
+292,Perú,55,Femenino,Cajamarca,Sierra,2024-01-18,8,593,Avión
+293,Perú,33,Masculino,Cusco,Costa,2024-08-15,11,1817,Avión
+294,Brasil,19,Femenino,Lima,Costa,2024-05-05,8,3841,Avión
+295,Brasil,57,Masculino,Arequipa,Selva,2024-10-21,2,860,Tren
+296,Argentina,34,Femenino,Cusco,Selva,2024-03-07,8,4364,Bus
+297,Argentina,51,Femenino,Arequipa,Selva,2024-11-20,12,519,Tren
+298,Ecuador,59,Femenino,Arequipa,Selva,2024-10-20,5,2424,Auto particular
+299,Brasil,33,Femenino,Lima,Selva,2024-03-29,1,783,Avión
+300,Perú,55,Masculino,Trujillo,Selva,2024-08-26,7,3800,Tren
+301,Argentina,19,Masculino,Cajamarca,Costa,2024-12-01,13,781,Avión
+302,Argentina,19,Femenino,Trujillo,Selva,2024-08-10,6,3896,Tren
+303,Perú,43,Femenino,Cusco,Costa,2025-06-11,5,1967,Avión
+304,Argentina,30,Masculino,Trujillo,Costa,2024-11-14,1,1756,Auto particular
+305,Ecuador,64,Masculino,Cusco,Sierra,2024-09-17,14,1998,Avión
+306,Brasil,48,Femenino,Cusco,Costa,2025-07-09,14,4406,Auto particular
+307,Perú,51,Femenino,Cajamarca,Costa,2025-05-05,1,1198,Auto particular
+308,Brasil,56,Femenino,Lima,Selva,2025-05-14,6,957,Tren
+309,Argentina,20,Femenino,Cajamarca,Costa,2025-08-22,10,482,Tren
+310,Argentina,25,Femenino,Trujillo,Selva,2024-08-03,12,330,Tren
+311,Perú,40,Masculino,Cusco,Selva,2025-05-16,7,1493,Auto particular
+312,Ecuador,31,Femenino,Arequipa,Selva,2023-12-16,10,260,Bus
+313,Chile,44,Masculino,Arequipa,Sierra,2024-10-27,10,2411,Bus
+314,Perú,46,Masculino,Cusco,Selva,2024-05-25,1,1748,Auto particular
+315,Chile,56,Masculino,Cajamarca,Costa,2024-03-13,9,4567,Auto particular
+316,Chile,56,Femenino,Lima,Selva,2023-11-16,4,1981,Tren
+317,Ecuador,18,Masculino,Cajamarca,Selva,2024-12-09,5,237,Tren
+318,Chile,34,Masculino,Cusco,Selva,2023-11-16,2,3831,Tren
+319,Chile,58,Masculino,Cusco,Sierra,2025-06-05,14,2864,Bus
+320,Ecuador,47,Masculino,Lima,Costa,2025-09-20,12,673,Bus
+321,Chile,30,Femenino,Trujillo,Sierra,2025-10-07,10,258,Auto particular
+322,Chile,38,Femenino,Trujillo,Costa,2024-09-26,13,2836,Bus
+323,Chile,36,Masculino,Lima,Sierra,2024-06-04,8,2814,Tren
+324,Perú,36,Masculino,Trujillo,Costa,2024-03-13,14,2814,Tren
+325,Perú,42,Femenino,Arequipa,Sierra,2024-01-05,2,4678,Tren
+326,Perú,39,Femenino,Trujillo,Selva,2024-12-10,3,1611,Tren
+327,Ecuador,48,Femenino,Trujillo,Sierra,2025-04-28,12,284,Tren
+328,Argentina,34,Masculino,Trujillo,Sierra,2024-11-05,9,1733,Avión
+329,Chile,40,Femenino,Arequipa,Selva,2024-11-18,2,3997,Auto particular
+330,Chile,49,Masculino,Trujillo,Selva,2025-07-19,14,2874,Auto particular
+331,Ecuador,27,Masculino,Arequipa,Costa,2024-10-23,6,3073,Bus
+332,Chile,27,Femenino,Lima,Costa,2024-07-13,12,3320,Tren
+333,Perú,53,Masculino,Cajamarca,Costa,2025-02-01,4,1290,Avión
+334,Argentina,25,Femenino,Lima,Sierra,2025-09-10,7,3034,Tren
+335,Brasil,69,Masculino,Cajamarca,Costa,2025-05-04,14,4424,Tren
+336,Chile,37,Femenino,Lima,Sierra,2024-02-05,14,2276,Bus
+337,Perú,49,Masculino,Cajamarca,Sierra,2025-04-06,6,3390,Avión
+338,Brasil,67,Masculino,Cajamarca,Costa,2025-08-08,10,4987,Avión
+339,Argentina,31,Femenino,Cusco,Costa,2025-04-11,14,4428,Auto particular
+340,Brasil,67,Femenino,Cajamarca,Sierra,2024-07-11,9,1408,Tren
+341,Perú,45,Femenino,Cajamarca,Selva,2023-12-02,14,3777,Avión
+342,Brasil,63,Femenino,Cusco,Selva,2025-07-25,9,4941,Auto particular
+343,Ecuador,69,Masculino,Trujillo,Sierra,2024-06-15,10,2781,Avión
+344,Brasil,41,Femenino,Trujillo,Costa,2025-07-17,4,3987,Tren
+345,Chile,32,Femenino,Cusco,Sierra,2025-08-20,1,715,Auto particular
+346,Chile,39,Masculino,Arequipa,Sierra,2023-10-26,2,2412,Avión
+347,Ecuador,47,Femenino,Cajamarca,Costa,2025-07-20,8,3174,Bus
+348,Perú,21,Femenino,Cajamarca,Selva,2024-09-23,14,1132,Avión
+349,Chile,30,Masculino,Cusco,Sierra,2024-04-04,10,1863,Tren
+350,Argentina,40,Femenino,Cusco,Selva,2024-04-16,8,756,Bus
+351,Chile,25,Femenino,Arequipa,Selva,2023-12-12,14,1871,Avión
+352,Chile,35,Femenino,Trujillo,Costa,2024-02-04,2,1192,Avión
+353,Perú,29,Femenino,Lima,Sierra,2025-03-10,4,1828,Auto particular
+354,Brasil,48,Femenino,Trujillo,Sierra,2024-06-16,1,1891,Tren
+355,Chile,31,Femenino,Cajamarca,Selva,2024-03-03,7,1304,Avión
+356,Ecuador,51,Masculino,Cusco,Selva,2024-07-09,4,1470,Avión
+357,Brasil,35,Femenino,Arequipa,Costa,2025-01-19,11,3102,Avión
+358,Argentina,51,Masculino,Trujillo,Selva,2025-08-08,14,4944,Tren
+359,Perú,28,Masculino,Arequipa,Costa,2024-06-19,8,1609,Bus
+360,Argentina,58,Masculino,Trujillo,Sierra,2024-07-11,9,3846,Tren
+361,Brasil,29,Masculino,Cajamarca,Costa,2025-04-23,12,1530,Auto particular
+362,Brasil,66,Femenino,Lima,Selva,2024-08-06,9,4923,Auto particular
+363,Brasil,32,Femenino,Arequipa,Sierra,2025-03-02,3,2254,Tren
+364,Argentina,48,Femenino,Arequipa,Costa,2023-10-24,5,1153,Avión
+365,Brasil,66,Masculino,Lima,Sierra,2025-04-05,6,2042,Avión
+366,Argentina,46,Femenino,Arequipa,Costa,2023-10-25,6,3002,Bus
+367,Brasil,43,Femenino,Arequipa,Selva,2024-06-24,10,209,Tren
+368,Ecuador,35,Femenino,Trujillo,Selva,2025-08-11,8,2809,Tren
+369,Brasil,49,Masculino,Trujillo,Sierra,2025-09-15,6,321,Avión
+370,Argentina,39,Masculino,Lima,Sierra,2025-04-11,6,4982,Auto particular
+371,Chile,55,Femenino,Cajamarca,Sierra,2024-05-10,4,2760,Auto particular
+372,Brasil,34,Masculino,Arequipa,Costa,2024-06-28,7,3237,Bus
+373,Chile,40,Masculino,Cajamarca,Selva,2024-03-23,14,640,Bus
+374,Ecuador,41,Femenino,Lima,Sierra,2025-01-20,14,2949,Auto particular
+375,Perú,67,Masculino,Lima,Sierra,2023-12-10,8,790,Tren
+376,Ecuador,25,Masculino,Trujillo,Sierra,2024-12-21,3,1568,Bus
+377,Brasil,58,Femenino,Arequipa,Costa,2024-07-19,7,2189,Avión
+378,Chile,23,Masculino,Cusco,Sierra,2024-08-23,3,1561,Tren
+379,Chile,22,Masculino,Lima,Sierra,2024-10-29,8,3973,Avión
+380,Argentina,61,Masculino,Arequipa,Costa,2024-03-17,1,2264,Bus
+381,Chile,46,Masculino,Cajamarca,Costa,2024-10-02,1,2615,Auto particular
+382,Argentina,45,Masculino,Trujillo,Sierra,2025-07-29,14,3151,Bus
+383,Perú,28,Masculino,Cajamarca,Sierra,2024-04-05,6,2968,Auto particular
+384,Brasil,18,Masculino,Lima,Costa,2025-01-17,10,3616,Tren
+385,Argentina,60,Masculino,Lima,Selva,2024-03-25,9,1776,Bus
+386,Perú,36,Femenino,Cajamarca,Costa,2024-12-13,12,314,Bus
+387,Chile,26,Femenino,Lima,Selva,2025-04-10,14,1568,Bus
+388,Chile,44,Femenino,Arequipa,Sierra,2024-09-05,4,338,Tren
+389,Perú,51,Femenino,Lima,Sierra,2024-06-02,6,3573,Avión
+390,Chile,61,Masculino,Trujillo,Selva,2024-03-24,12,1515,Avión
+391,Perú,21,Femenino,Arequipa,Costa,2024-11-23,5,273,Auto particular
+392,Argentina,53,Femenino,Cusco,Sierra,2025-08-03,12,4046,Bus
+393,Argentina,35,Masculino,Lima,Selva,2025-02-18,1,683,Avión
+394,Perú,32,Masculino,Lima,Costa,2025-02-18,6,4311,Tren
+395,Argentina,68,Masculino,Trujillo,Selva,2024-07-09,9,1749,Bus
+396,Argentina,30,Masculino,Trujillo,Costa,2024-11-24,12,1559,Auto particular
+397,Argentina,36,Masculino,Cajamarca,Costa,2025-04-17,3,2096,Avión
+398,Ecuador,66,Femenino,Cajamarca,Costa,2025-05-14,11,4424,Tren
+399,Brasil,23,Masculino,Cajamarca,Costa,2025-03-25,3,710,Tren
+400,Chile,65,Femenino,Trujillo,Selva,2024-06-29,14,622,Auto particular
+401,Ecuador,29,Femenino,Cajamarca,Selva,2024-10-11,2,2632,Avión
+402,Argentina,68,Masculino,Cajamarca,Selva,2025-09-06,13,2106,Bus
+403,Perú,54,Femenino,Cusco,Selva,2025-08-09,4,4527,Tren
+404,Argentina,34,Femenino,Cajamarca,Selva,2023-11-07,10,1158,Auto particular
+405,Brasil,40,Masculino,Lima,Costa,2025-07-29,3,1024,Tren
+406,Argentina,43,Femenino,Trujillo,Sierra,2024-03-17,12,264,Tren
+407,Perú,46,Femenino,Arequipa,Sierra,2024-08-06,2,4910,Avión
+408,Brasil,50,Femenino,Cusco,Selva,2025-07-21,1,3548,Avión
+409,Argentina,44,Masculino,Trujillo,Selva,2024-09-16,3,1000,Bus
+410,Brasil,42,Masculino,Trujillo,Sierra,2024-10-26,10,477,Tren
+411,Chile,27,Masculino,Lima,Costa,2023-11-28,6,1917,Auto particular
+412,Chile,64,Femenino,Cajamarca,Selva,2024-04-21,9,2613,Tren
+413,Argentina,40,Masculino,Lima,Costa,2023-12-23,11,1438,Auto particular
+414,Brasil,38,Femenino,Cajamarca,Sierra,2025-06-04,5,4723,Tren
+415,Perú,38,Masculino,Cajamarca,Sierra,2024-02-27,3,1686,Auto particular
+416,Argentina,60,Femenino,Trujillo,Selva,2024-09-17,14,4881,Tren
+417,Chile,30,Masculino,Cajamarca,Costa,2024-10-28,5,3498,Tren
+418,Chile,54,Masculino,Cusco,Selva,2024-09-30,5,4670,Bus
+419,Argentina,50,Femenino,Cusco,Sierra,2025-09-21,5,3195,Avión
+420,Brasil,41,Masculino,Cusco,Costa,2024-08-25,12,292,Avión
+421,Chile,61,Femenino,Trujillo,Selva,2025-09-23,12,3731,Auto particular
+422,Brasil,28,Masculino,Lima,Selva,2023-11-15,7,2040,Tren
+423,Chile,34,Masculino,Arequipa,Selva,2025-03-16,5,3727,Tren
+424,Chile,21,Femenino,Cajamarca,Sierra,2023-11-12,7,1821,Avión
+425,Ecuador,64,Femenino,Arequipa,Selva,2024-02-17,9,1761,Auto particular
+426,Chile,42,Femenino,Lima,Costa,2025-04-17,5,1616,Bus
+427,Perú,47,Masculino,Lima,Selva,2025-09-04,2,3164,Bus
+428,Argentina,26,Femenino,Trujillo,Sierra,2024-10-28,5,4390,Bus
+429,Argentina,38,Masculino,Cusco,Selva,2024-12-18,8,1330,Tren
+430,Brasil,37,Femenino,Cusco,Sierra,2025-06-02,12,1613,Auto particular
+431,Chile,36,Femenino,Lima,Sierra,2023-12-13,4,3797,Avión
+432,Perú,36,Femenino,Trujillo,Costa,2025-03-09,2,3944,Tren
+433,Brasil,29,Femenino,Trujillo,Costa,2024-03-01,10,2318,Tren
+434,Ecuador,54,Femenino,Cajamarca,Selva,2024-12-24,3,863,Bus
+435,Brasil,59,Femenino,Cusco,Sierra,2025-04-07,9,2834,Auto particular
+436,Brasil,34,Masculino,Lima,Sierra,2023-12-02,9,2974,Auto particular
+437,Chile,54,Femenino,Arequipa,Costa,2024-07-09,8,4169,Bus
+438,Ecuador,65,Masculino,Cusco,Costa,2023-11-04,8,3690,Bus
+439,Brasil,56,Femenino,Cajamarca,Selva,2024-10-28,8,1771,Bus
+440,Perú,45,Femenino,Trujillo,Sierra,2024-12-31,8,1723,Tren
+441,Perú,58,Femenino,Lima,Costa,2025-03-27,8,1187,Tren
+442,Argentina,52,Masculino,Cusco,Selva,2024-10-11,1,3438,Tren
+443,Ecuador,64,Masculino,Arequipa,Sierra,2025-03-24,6,4045,Avión
+444,Ecuador,65,Femenino,Cajamarca,Sierra,2024-07-01,12,3893,Avión
+445,Argentina,35,Masculino,Cajamarca,Costa,2024-11-18,9,298,Auto particular
+446,Brasil,31,Femenino,Cusco,Selva,2024-01-27,8,2488,Bus
+447,Ecuador,52,Femenino,Arequipa,Costa,2023-11-27,3,1714,Bus
+448,Perú,61,Masculino,Cajamarca,Selva,2024-08-15,11,4497,Tren
+449,Perú,58,Masculino,Lima,Sierra,2025-03-30,1,833,Avión
+450,Chile,24,Masculino,Cajamarca,Selva,2023-12-06,2,4785,Bus
+451,Ecuador,58,Masculino,Arequipa,Selva,2024-05-03,11,778,Auto particular
+452,Brasil,30,Femenino,Trujillo,Selva,2024-09-30,2,4159,Bus
+453,Argentina,35,Masculino,Trujillo,Selva,2025-02-13,7,472,Tren
+454,Argentina,54,Masculino,Cusco,Selva,2025-07-01,12,4154,Tren
+455,Brasil,30,Femenino,Arequipa,Costa,2025-07-20,6,4127,Avión
+456,Chile,53,Masculino,Cajamarca,Selva,2025-05-19,11,652,Auto particular
+457,Argentina,48,Masculino,Cajamarca,Selva,2025-05-10,2,1375,Auto particular
+458,Ecuador,19,Masculino,Trujillo,Sierra,2025-07-12,8,613,Bus
+459,Chile,33,Masculino,Trujillo,Selva,2025-09-11,9,1750,Auto particular
+460,Ecuador,26,Femenino,Lima,Sierra,2025-05-24,7,4726,Bus
+461,Perú,26,Femenino,Trujillo,Costa,2024-07-26,4,2146,Bus
+462,Chile,55,Masculino,Lima,Costa,2024-09-10,13,391,Avión
+463,Argentina,28,Masculino,Cajamarca,Selva,2025-07-26,13,240,Auto particular
+464,Chile,39,Femenino,Lima,Costa,2024-02-21,1,2059,Tren
+465,Chile,50,Masculino,Lima,Selva,2024-11-01,4,1532,Bus
+466,Chile,53,Masculino,Cusco,Costa,2023-11-24,4,3649,Bus
+467,Chile,62,Masculino,Trujillo,Selva,2024-04-07,8,335,Bus
+468,Ecuador,40,Masculino,Lima,Selva,2024-06-20,4,4401,Auto particular
+469,Perú,62,Masculino,Cajamarca,Sierra,2024-09-08,4,4814,Auto particular
+470,Brasil,62,Masculino,Arequipa,Sierra,2025-06-12,13,2141,Auto particular
+471,Chile,51,Masculino,Lima,Sierra,2024-03-27,2,1765,Bus
+472,Argentina,26,Masculino,Trujillo,Sierra,2024-05-29,12,4421,Tren
+473,Chile,41,Masculino,Cusco,Selva,2025-10-04,10,588,Tren
+474,Argentina,25,Femenino,Cajamarca,Costa,2025-09-14,7,1758,Auto particular
+475,Ecuador,24,Femenino,Cusco,Selva,2025-02-12,4,2321,Tren
+476,Argentina,53,Femenino,Arequipa,Sierra,2025-08-18,11,1228,Bus
+477,Brasil,35,Masculino,Lima,Sierra,2024-08-01,6,3734,Auto particular
+478,Perú,20,Masculino,Lima,Costa,2025-09-16,3,281,Auto particular
+479,Argentina,45,Femenino,Trujillo,Sierra,2024-04-07,7,975,Bus
+480,Argentina,23,Masculino,Lima,Selva,2025-03-26,6,3238,Auto particular
+481,Perú,61,Femenino,Cajamarca,Selva,2024-08-29,3,4573,Bus
+482,Brasil,61,Masculino,Arequipa,Selva,2023-11-14,4,3087,Auto particular
+483,Chile,38,Femenino,Cusco,Selva,2025-03-15,10,2078,Tren
+484,Argentina,45,Femenino,Arequipa,Selva,2024-11-21,14,2471,Auto particular
+485,Perú,57,Femenino,Lima,Costa,2024-05-22,5,1807,Auto particular
+486,Ecuador,18,Masculino,Cusco,Selva,2024-12-03,9,3339,Auto particular
+487,Perú,53,Femenino,Trujillo,Sierra,2023-11-16,14,805,Avión
+488,Ecuador,38,Masculino,Arequipa,Sierra,2025-04-29,6,4935,Tren
+489,Brasil,60,Masculino,Cusco,Sierra,2023-12-12,13,3614,Bus
+490,Chile,52,Masculino,Cusco,Sierra,2025-09-09,4,3865,Avión
+491,Perú,30,Masculino,Cusco,Costa,2024-10-26,11,2344,Tren
+492,Argentina,66,Masculino,Cajamarca,Sierra,2025-04-06,11,4470,Auto particular
+493,Brasil,27,Masculino,Arequipa,Costa,2025-05-01,7,3965,Auto particular
+494,Perú,61,Masculino,Cusco,Sierra,2024-07-04,2,1576,Bus
+495,Argentina,64,Femenino,Arequipa,Costa,2025-10-04,4,3662,Bus
+496,Perú,27,Femenino,Cusco,Costa,2025-05-25,5,547,Tren
+497,Ecuador,63,Femenino,Trujillo,Costa,2024-09-03,4,200,Tren
+498,Perú,30,Masculino,Trujillo,Sierra,2025-05-22,4,262,Bus
+499,Perú,54,Masculino,Trujillo,Costa,2024-06-14,11,1983,Tren
+500,Perú,55,Masculino,Lima,Selva,2024-06-10,13,4014,Bus
+501,Brasil,41,Masculino,Cusco,Selva,2025-09-20,9,425,Auto particular
+502,Perú,19,Femenino,Lima,Sierra,2024-03-12,14,1242,Bus
+503,Argentina,39,Masculino,Arequipa,Selva,2024-12-13,11,1044,Avión
+504,Ecuador,34,Femenino,Lima,Selva,2024-10-18,13,2880,Bus
+505,Ecuador,53,Masculino,Arequipa,Selva,2023-10-27,2,4319,Bus
+506,Perú,31,Femenino,Arequipa,Sierra,2023-12-11,6,1434,Avión
+507,Brasil,27,Masculino,Arequipa,Sierra,2025-06-25,14,2184,Avión
+508,Brasil,52,Femenino,Lima,Selva,2024-01-18,8,4456,Avión
+509,Argentina,42,Masculino,Cusco,Sierra,2024-05-26,8,1478,Avión
+510,Perú,20,Femenino,Lima,Costa,2025-04-27,11,1794,Bus
+511,Ecuador,64,Masculino,Cusco,Selva,2025-06-10,7,2751,Tren
+512,Brasil,55,Femenino,Cusco,Sierra,2025-02-14,10,2152,Avión
+513,Perú,34,Femenino,Arequipa,Sierra,2025-08-04,11,1895,Auto particular
+514,Brasil,29,Masculino,Lima,Selva,2024-07-28,4,1154,Bus
+515,Brasil,69,Femenino,Cusco,Sierra,2024-02-23,7,3491,Tren
+516,Ecuador,41,Masculino,Trujillo,Selva,2024-10-19,13,556,Auto particular
+517,Chile,46,Masculino,Cusco,Sierra,2024-01-16,10,3795,Bus
+518,Argentina,60,Masculino,Trujillo,Costa,2025-07-16,6,1168,Bus
+519,Argentina,42,Femenino,Lima,Selva,2025-03-26,11,441,Auto particular
+520,Ecuador,53,Femenino,Lima,Costa,2025-08-25,6,3646,Avión
+521,Brasil,43,Masculino,Lima,Selva,2025-06-01,2,4434,Avión
+522,Perú,55,Masculino,Cusco,Sierra,2024-04-20,8,2344,Auto particular
+523,Brasil,18,Femenino,Cajamarca,Costa,2025-10-16,8,346,Tren
+524,Ecuador,37,Femenino,Cusco,Sierra,2025-01-10,14,742,Avión
+525,Argentina,45,Femenino,Cusco,Selva,2024-02-18,11,891,Bus
+526,Brasil,33,Masculino,Arequipa,Selva,2025-10-03,7,1225,Bus
+527,Argentina,64,Masculino,Arequipa,Selva,2025-08-10,11,4250,Tren
+528,Perú,34,Masculino,Cusco,Selva,2025-03-12,9,4205,Bus
+529,Argentina,57,Masculino,Trujillo,Selva,2025-02-07,8,3559,Avión
+530,Argentina,45,Masculino,Arequipa,Costa,2024-06-03,14,3151,Tren
+531,Chile,29,Femenino,Cusco,Selva,2024-01-25,9,929,Avión
+532,Chile,44,Masculino,Cajamarca,Sierra,2025-05-30,9,4699,Tren
+533,Chile,59,Femenino,Trujillo,Costa,2025-07-22,6,2755,Auto particular
+534,Argentina,64,Femenino,Lima,Sierra,2025-01-10,2,1350,Bus
+535,Ecuador,47,Masculino,Cusco,Selva,2024-10-24,12,1935,Tren
+536,Argentina,58,Femenino,Cusco,Sierra,2025-05-24,7,1238,Auto particular
+537,Ecuador,51,Masculino,Trujillo,Costa,2025-05-30,3,3112,Avión
+538,Ecuador,54,Femenino,Arequipa,Costa,2025-09-02,13,2740,Auto particular
+539,Chile,23,Masculino,Arequipa,Costa,2024-05-30,7,4614,Avión
+540,Brasil,24,Masculino,Arequipa,Sierra,2025-02-16,9,1442,Tren
+541,Perú,49,Femenino,Lima,Costa,2025-09-19,10,972,Tren
+542,Chile,49,Masculino,Trujillo,Sierra,2025-10-14,14,2116,Bus
+543,Chile,42,Femenino,Trujillo,Selva,2023-11-23,10,3612,Bus
+544,Brasil,50,Masculino,Arequipa,Selva,2024-08-08,2,2699,Tren
+545,Perú,24,Masculino,Arequipa,Sierra,2023-12-09,14,3640,Avión
+546,Argentina,69,Masculino,Cajamarca,Costa,2024-05-06,13,3745,Avión
+547,Argentina,29,Femenino,Cajamarca,Sierra,2024-07-11,6,1413,Tren
+548,Chile,33,Femenino,Cusco,Sierra,2025-05-17,13,3131,Avión
+549,Perú,33,Masculino,Cusco,Sierra,2025-03-06,6,618,Tren
+550,Chile,60,Femenino,Trujillo,Selva,2024-12-19,9,3981,Bus
+551,Ecuador,53,Masculino,Trujillo,Sierra,2024-02-17,13,988,Avión
+552,Chile,30,Femenino,Lima,Selva,2025-07-09,9,2071,Bus
+553,Chile,24,Femenino,Lima,Sierra,2024-12-30,13,4790,Auto particular
+554,Argentina,53,Masculino,Cajamarca,Selva,2025-04-24,5,2225,Bus
+555,Argentina,64,Masculino,Cusco,Sierra,2025-10-02,14,2646,Auto particular
+556,Argentina,68,Masculino,Cajamarca,Sierra,2025-02-16,5,760,Bus
+557,Ecuador,26,Masculino,Cajamarca,Costa,2025-02-07,9,2851,Bus
+558,Argentina,49,Masculino,Cusco,Costa,2023-11-19,8,4104,Avión
+559,Perú,28,Femenino,Lima,Sierra,2024-11-04,7,739,Bus
+560,Brasil,25,Femenino,Cusco,Sierra,2024-11-16,8,4955,Tren
+561,Perú,50,Masculino,Arequipa,Sierra,2024-11-08,6,3336,Avión
+562,Perú,40,Masculino,Arequipa,Sierra,2025-02-19,3,3489,Avión
+563,Argentina,42,Masculino,Arequipa,Costa,2025-08-08,7,2810,Avión
+564,Brasil,25,Femenino,Trujillo,Selva,2025-03-03,8,2144,Bus
+565,Brasil,62,Masculino,Lima,Sierra,2025-10-02,8,3345,Avión
+566,Brasil,39,Masculino,Lima,Costa,2024-09-01,1,2958,Auto particular
+567,Ecuador,21,Femenino,Trujillo,Sierra,2024-01-23,7,3460,Auto particular
+568,Argentina,57,Femenino,Cajamarca,Sierra,2025-07-21,3,4307,Bus
+569,Brasil,20,Femenino,Arequipa,Selva,2025-06-14,2,2095,Avión
+570,Ecuador,46,Femenino,Arequipa,Sierra,2024-04-01,14,2700,Tren
+571,Chile,58,Masculino,Cajamarca,Sierra,2025-10-05,2,3029,Tren
+572,Chile,46,Femenino,Cusco,Selva,2023-12-15,14,4073,Auto particular
+573,Ecuador,51,Femenino,Cusco,Selva,2023-11-24,14,247,Bus
+574,Ecuador,51,Masculino,Lima,Selva,2024-10-26,8,2564,Bus
+575,Argentina,45,Masculino,Trujillo,Selva,2025-06-25,9,2456,Bus
+576,Argentina,30,Masculino,Lima,Costa,2025-03-05,3,4872,Bus
+577,Chile,32,Femenino,Cusco,Costa,2023-11-01,14,953,Bus
+578,Brasil,40,Masculino,Cajamarca,Costa,2025-04-18,3,3002,Avión
+579,Chile,61,Femenino,Lima,Sierra,2024-12-16,6,4849,Avión
+580,Brasil,43,Femenino,Arequipa,Selva,2024-01-25,11,3852,Avión
+581,Brasil,21,Femenino,Arequipa,Selva,2025-07-13,10,602,Tren
+582,Argentina,43,Masculino,Cajamarca,Costa,2024-02-09,1,2286,Avión
+583,Perú,57,Femenino,Cusco,Sierra,2024-10-20,6,2427,Bus
+584,Perú,26,Masculino,Arequipa,Sierra,2024-11-16,12,3610,Bus
+585,Ecuador,22,Masculino,Arequipa,Sierra,2025-01-03,3,3190,Tren
+586,Argentina,49,Masculino,Trujillo,Costa,2025-01-21,11,4843,Tren
+587,Brasil,37,Femenino,Lima,Sierra,2025-07-27,4,1349,Auto particular
+588,Perú,67,Femenino,Cusco,Sierra,2025-03-17,9,262,Tren
+589,Brasil,28,Femenino,Lima,Sierra,2024-05-12,3,3353,Auto particular
+590,Perú,32,Masculino,Cusco,Selva,2024-06-24,1,1208,Avión
+591,Perú,49,Femenino,Arequipa,Costa,2024-04-11,3,2231,Bus
+592,Perú,45,Femenino,Trujillo,Selva,2023-12-20,7,1522,Auto particular
+593,Argentina,39,Femenino,Lima,Selva,2024-12-08,13,2281,Auto particular
+594,Chile,58,Femenino,Arequipa,Costa,2024-10-07,7,951,Auto particular
+595,Brasil,34,Femenino,Cusco,Selva,2024-01-26,11,4344,Tren
+596,Argentina,43,Masculino,Lima,Sierra,2024-09-13,5,857,Tren
+597,Argentina,61,Masculino,Lima,Sierra,2024-11-28,14,1860,Tren
+598,Argentina,24,Masculino,Arequipa,Sierra,2024-10-15,1,900,Auto particular
+599,Argentina,59,Masculino,Lima,Sierra,2025-06-13,11,1280,Avión
+600,Argentina,43,Femenino,Trujillo,Costa,2023-11-29,8,2356,Bus
+601,Ecuador,42,Masculino,Trujillo,Selva,2025-07-31,10,1740,Tren
+602,Brasil,27,Femenino,Arequipa,Selva,2023-10-29,8,3232,Avión
+603,Argentina,62,Masculino,Cusco,Sierra,2025-07-09,10,2183,Tren
+604,Brasil,36,Masculino,Arequipa,Sierra,2025-08-19,12,514,Tren
+605,Ecuador,28,Masculino,Trujillo,Selva,2025-10-05,10,3281,Auto particular
+606,Ecuador,30,Femenino,Cajamarca,Costa,2024-06-07,13,4933,Auto particular
+607,Brasil,25,Femenino,Cajamarca,Selva,2025-08-12,10,2514,Tren
+608,Perú,57,Masculino,Lima,Sierra,2024-10-03,2,2335,Bus
+609,Chile,21,Femenino,Lima,Sierra,2024-06-18,10,1849,Tren
+610,Perú,64,Masculino,Cajamarca,Costa,2025-07-13,3,3419,Bus
+611,Perú,48,Masculino,Trujillo,Selva,2025-06-03,4,4000,Avión
+612,Perú,45,Masculino,Lima,Costa,2024-07-08,1,2678,Tren
+613,Argentina,28,Femenino,Arequipa,Costa,2024-06-27,4,4267,Bus
+614,Ecuador,60,Masculino,Arequipa,Sierra,2024-07-10,5,1975,Avión
+615,Perú,18,Masculino,Trujillo,Selva,2024-03-29,3,2166,Avión
+616,Ecuador,66,Masculino,Lima,Sierra,2025-04-02,14,1967,Auto particular
+617,Brasil,64,Femenino,Arequipa,Selva,2023-11-28,11,4015,Avión
+618,Chile,69,Masculino,Lima,Sierra,2024-11-08,10,441,Auto particular
+619,Brasil,55,Femenino,Lima,Sierra,2024-10-04,2,4997,Avión
+620,Brasil,41,Masculino,Arequipa,Selva,2023-11-15,13,3149,Avión
+621,Argentina,64,Femenino,Cajamarca,Selva,2024-05-02,6,2456,Bus
+622,Chile,48,Masculino,Arequipa,Sierra,2024-09-14,8,4311,Bus
+623,Brasil,58,Masculino,Trujillo,Selva,2024-10-06,7,3568,Auto particular
+624,Brasil,63,Femenino,Cusco,Sierra,2024-01-16,11,566,Tren
+625,Chile,67,Femenino,Arequipa,Selva,2023-10-28,14,3027,Bus
+626,Chile,43,Masculino,Lima,Sierra,2023-12-10,1,1452,Avión
+627,Brasil,66,Femenino,Lima,Sierra,2025-04-05,4,2687,Auto particular
+628,Chile,67,Masculino,Arequipa,Sierra,2023-10-18,3,4985,Auto particular
+629,Brasil,22,Masculino,Cusco,Costa,2025-07-24,6,3803,Auto particular
+630,Brasil,37,Masculino,Arequipa,Selva,2025-04-25,9,3721,Avión
+631,Argentina,69,Femenino,Cusco,Sierra,2024-01-13,9,4717,Bus
+632,Perú,58,Masculino,Cusco,Costa,2024-07-11,7,1843,Tren
+633,Brasil,28,Femenino,Trujillo,Sierra,2024-06-09,12,1412,Auto particular
+634,Ecuador,50,Masculino,Lima,Costa,2025-05-20,9,4903,Avión
+635,Perú,67,Femenino,Lima,Sierra,2024-05-27,8,219,Bus
+636,Perú,55,Femenino,Cusco,Sierra,2025-06-05,5,875,Bus
+637,Perú,44,Masculino,Lima,Costa,2024-08-23,9,4677,Tren
+638,Argentina,51,Femenino,Cajamarca,Costa,2024-05-23,14,808,Auto particular
+639,Brasil,32,Masculino,Cusco,Selva,2023-12-05,7,261,Avión
+640,Argentina,49,Masculino,Lima,Selva,2024-12-28,5,1465,Bus
+641,Brasil,38,Masculino,Cajamarca,Costa,2024-06-24,8,2485,Avión
+642,Argentina,63,Masculino,Trujillo,Selva,2025-10-14,7,1354,Bus
+643,Argentina,22,Masculino,Lima,Costa,2023-11-06,9,1828,Auto particular
+644,Ecuador,23,Femenino,Cajamarca,Selva,2023-12-01,10,1826,Auto particular
+645,Argentina,55,Masculino,Arequipa,Sierra,2023-11-24,1,3916,Tren
+646,Chile,39,Femenino,Arequipa,Selva,2024-10-26,13,1642,Bus
+647,Ecuador,35,Femenino,Cajamarca,Sierra,2025-08-26,9,1853,Avión
+648,Argentina,31,Masculino,Cusco,Sierra,2024-02-21,7,2702,Bus
+649,Perú,27,Femenino,Cusco,Selva,2025-06-05,1,3469,Avión
+650,Chile,63,Masculino,Lima,Costa,2025-04-28,1,481,Tren
+651,Chile,30,Femenino,Arequipa,Sierra,2024-12-13,5,1224,Bus
+652,Chile,48,Femenino,Cusco,Sierra,2024-03-20,8,3603,Auto particular
+653,Ecuador,47,Femenino,Cusco,Selva,2024-05-19,9,1435,Avión
+654,Argentina,20,Masculino,Arequipa,Costa,2023-12-30,12,4382,Auto particular
+655,Argentina,47,Femenino,Trujillo,Costa,2025-04-26,6,4960,Tren
+656,Perú,23,Masculino,Cusco,Selva,2024-01-18,12,985,Tren
+657,Perú,46,Femenino,Cajamarca,Costa,2025-03-15,13,3517,Avión
+658,Chile,25,Femenino,Lima,Selva,2024-07-12,10,1867,Bus
+659,Perú,61,Femenino,Cusco,Selva,2025-07-22,12,3208,Auto particular
+660,Ecuador,62,Femenino,Cusco,Selva,2025-10-15,8,3394,Auto particular
+661,Argentina,60,Masculino,Trujillo,Sierra,2025-10-13,6,4989,Avión
+662,Chile,61,Masculino,Cajamarca,Sierra,2024-07-15,11,3975,Avión
+663,Perú,50,Femenino,Lima,Sierra,2025-06-01,6,2646,Avión
+664,Ecuador,34,Femenino,Cusco,Selva,2023-12-13,4,3990,Tren
+665,Ecuador,65,Masculino,Lima,Sierra,2025-07-21,11,733,Tren
+666,Perú,28,Masculino,Arequipa,Sierra,2025-08-25,5,601,Auto particular
+667,Argentina,30,Masculino,Cusco,Sierra,2025-03-26,14,3863,Bus
+668,Perú,67,Masculino,Cusco,Selva,2024-11-19,2,329,Avión
+669,Chile,28,Femenino,Arequipa,Selva,2023-12-29,3,2539,Tren
+670,Perú,48,Femenino,Trujillo,Selva,2024-10-29,3,4571,Bus
+671,Ecuador,45,Masculino,Cusco,Sierra,2025-05-11,14,3159,Avión
+672,Perú,61,Masculino,Lima,Costa,2024-01-24,12,2058,Bus
+673,Argentina,23,Masculino,Cajamarca,Sierra,2024-01-04,11,3173,Avión
+674,Brasil,58,Masculino,Lima,Sierra,2024-09-06,5,4350,Bus
+675,Perú,33,Masculino,Trujillo,Selva,2025-03-21,14,3849,Auto particular
+676,Argentina,21,Masculino,Cajamarca,Selva,2023-11-03,5,2986,Avión
+677,Argentina,52,Femenino,Lima,Sierra,2024-05-01,6,3297,Avión
+678,Ecuador,65,Femenino,Lima,Sierra,2024-12-09,5,3712,Auto particular
+679,Argentina,43,Femenino,Arequipa,Costa,2025-05-13,12,1420,Avión
+680,Argentina,29,Masculino,Trujillo,Costa,2024-01-27,6,841,Avión
+681,Argentina,28,Masculino,Arequipa,Selva,2024-10-05,8,3514,Tren
+682,Argentina,54,Masculino,Cajamarca,Costa,2025-03-17,2,923,Auto particular
+683,Chile,42,Femenino,Arequipa,Costa,2025-01-19,4,937,Tren
+684,Chile,35,Masculino,Trujillo,Selva,2024-01-13,13,1499,Auto particular
+685,Ecuador,36,Masculino,Cusco,Costa,2023-11-01,6,3680,Bus
+686,Perú,40,Femenino,Cusco,Sierra,2024-09-25,12,539,Auto particular
+687,Argentina,55,Masculino,Cajamarca,Costa,2025-04-04,5,352,Auto particular
+688,Perú,35,Femenino,Cusco,Selva,2024-10-27,1,1621,Tren
+689,Perú,43,Femenino,Arequipa,Sierra,2024-02-18,9,3251,Avión
+690,Ecuador,23,Masculino,Cajamarca,Costa,2025-03-08,3,626,Auto particular
+691,Argentina,21,Femenino,Trujillo,Sierra,2025-07-11,2,3758,Avión
+692,Argentina,61,Masculino,Cajamarca,Sierra,2024-12-06,9,1335,Auto particular
+693,Brasil,68,Femenino,Cajamarca,Costa,2024-10-09,7,2572,Tren
+694,Perú,46,Masculino,Lima,Costa,2024-11-04,5,3529,Auto particular
+695,Perú,51,Femenino,Lima,Selva,2025-05-14,12,1149,Bus
+696,Chile,34,Masculino,Cajamarca,Selva,2025-06-28,6,1573,Auto particular
+697,Brasil,60,Femenino,Cusco,Sierra,2023-12-26,12,1156,Auto particular
+698,Chile,60,Femenino,Lima,Selva,2024-08-11,11,1901,Avión
+699,Chile,33,Femenino,Trujillo,Sierra,2025-02-16,4,3141,Avión
+700,Chile,19,Masculino,Arequipa,Sierra,2024-12-07,1,2682,Bus
+701,Ecuador,51,Masculino,Lima,Selva,2023-12-25,4,1503,Auto particular
+702,Ecuador,25,Femenino,Cajamarca,Selva,2024-12-11,9,570,Avión
+703,Chile,30,Masculino,Cusco,Selva,2024-08-20,1,3180,Auto particular
+704,Brasil,59,Femenino,Arequipa,Costa,2025-01-04,10,2496,Tren
+705,Perú,25,Masculino,Lima,Sierra,2023-12-29,3,4998,Tren
+706,Brasil,47,Femenino,Cusco,Sierra,2024-03-19,5,2325,Bus
+707,Argentina,49,Masculino,Cusco,Sierra,2023-12-18,7,3166,Tren
+708,Ecuador,53,Femenino,Cusco,Selva,2024-02-26,9,4345,Avión
+709,Perú,64,Femenino,Cajamarca,Selva,2025-02-14,6,2942,Avión
+710,Perú,47,Femenino,Trujillo,Selva,2024-07-09,3,4221,Bus
+711,Argentina,18,Femenino,Cusco,Selva,2024-07-09,13,2564,Auto particular
+712,Argentina,60,Masculino,Arequipa,Selva,2024-02-13,7,962,Avión
+713,Chile,56,Femenino,Lima,Costa,2024-01-29,14,4262,Tren
+714,Ecuador,34,Masculino,Arequipa,Selva,2024-09-12,4,1204,Avión
+715,Ecuador,37,Masculino,Cajamarca,Sierra,2025-05-13,3,3955,Bus
+716,Brasil,41,Femenino,Cajamarca,Selva,2024-12-07,14,3046,Tren
+717,Chile,67,Masculino,Arequipa,Sierra,2025-04-13,7,549,Tren
+718,Chile,39,Masculino,Trujillo,Selva,2025-01-28,11,3164,Tren
+719,Chile,46,Masculino,Cajamarca,Selva,2025-06-26,11,886,Bus
+720,Chile,39,Femenino,Cajamarca,Sierra,2024-09-27,7,4837,Bus
+721,Ecuador,61,Masculino,Arequipa,Sierra,2024-03-01,4,3326,Auto particular
+722,Ecuador,26,Masculino,Cajamarca,Sierra,2025-04-29,12,4656,Auto particular
+723,Chile,54,Femenino,Trujillo,Sierra,2025-08-05,7,2955,Auto particular
+724,Brasil,27,Femenino,Trujillo,Costa,2024-08-19,11,3724,Bus
+725,Perú,53,Masculino,Trujillo,Sierra,2024-12-26,14,3824,Tren
+726,Perú,54,Femenino,Lima,Selva,2024-09-02,2,2932,Tren
+727,Brasil,45,Masculino,Trujillo,Selva,2025-06-01,1,1893,Avión
+728,Chile,45,Masculino,Trujillo,Costa,2025-01-16,12,3092,Auto particular
+729,Ecuador,59,Masculino,Lima,Sierra,2024-07-22,2,4011,Tren
+730,Perú,60,Femenino,Cusco,Selva,2024-01-27,4,4380,Tren
+731,Argentina,38,Masculino,Cajamarca,Costa,2024-08-05,8,884,Tren
+732,Argentina,41,Femenino,Trujillo,Selva,2023-12-04,3,4540,Tren
+733,Brasil,59,Femenino,Cajamarca,Costa,2025-05-12,10,3119,Bus
+734,Chile,57,Masculino,Arequipa,Costa,2024-01-14,6,3956,Auto particular
+735,Perú,19,Femenino,Cajamarca,Sierra,2024-08-17,6,3483,Tren
+736,Chile,25,Femenino,Lima,Costa,2024-04-20,13,4891,Tren
+737,Perú,65,Femenino,Cajamarca,Selva,2024-11-27,9,4226,Tren
+738,Brasil,44,Femenino,Cajamarca,Selva,2025-01-01,9,1356,Tren
+739,Brasil,39,Femenino,Cajamarca,Sierra,2024-11-15,4,3261,Avión
+740,Argentina,54,Masculino,Cusco,Sierra,2024-03-02,9,4645,Tren
+741,Chile,44,Femenino,Cusco,Costa,2024-01-25,13,2529,Tren
+742,Argentina,46,Masculino,Arequipa,Sierra,2024-10-20,6,1492,Tren
+743,Chile,20,Masculino,Lima,Selva,2025-06-16,2,2084,Avión
+744,Argentina,61,Masculino,Cajamarca,Selva,2024-03-01,10,1760,Bus
+745,Ecuador,30,Masculino,Cajamarca,Sierra,2024-08-06,14,1183,Avión
+746,Ecuador,62,Masculino,Cajamarca,Sierra,2024-10-04,11,2267,Tren
+747,Ecuador,27,Masculino,Cajamarca,Sierra,2025-03-02,6,2063,Bus
+748,Ecuador,53,Femenino,Cusco,Costa,2025-01-16,2,2179,Tren
+749,Perú,26,Femenino,Arequipa,Costa,2024-09-04,8,1936,Bus
+750,Ecuador,44,Femenino,Trujillo,Selva,2023-12-06,4,2652,Tren
+751,Brasil,51,Masculino,Lima,Costa,2024-10-27,5,2118,Tren
+752,Brasil,68,Femenino,Cajamarca,Costa,2024-04-26,8,900,Bus
+753,Perú,18,Femenino,Arequipa,Costa,2025-03-23,14,4246,Bus
+754,Ecuador,49,Femenino,Trujillo,Costa,2025-03-21,11,2273,Tren
+755,Ecuador,42,Masculino,Arequipa,Selva,2025-05-06,8,4861,Avión
+756,Ecuador,46,Femenino,Cusco,Sierra,2024-12-23,12,3953,Avión
+757,Argentina,24,Masculino,Trujillo,Selva,2025-08-12,14,594,Avión
+758,Chile,66,Femenino,Arequipa,Costa,2024-12-31,12,2156,Avión
+759,Argentina,20,Masculino,Cusco,Sierra,2024-05-07,6,3248,Bus
+760,Chile,37,Masculino,Arequipa,Sierra,2025-05-05,4,3652,Bus
+761,Ecuador,37,Masculino,Arequipa,Sierra,2025-05-05,1,722,Avión
+762,Ecuador,47,Femenino,Trujillo,Selva,2024-09-15,12,1762,Auto particular
+763,Argentina,52,Femenino,Cusco,Sierra,2024-04-22,7,3109,Auto particular
+764,Argentina,52,Masculino,Cajamarca,Selva,2024-04-05,8,3049,Auto particular
+765,Chile,66,Femenino,Lima,Selva,2025-10-11,9,749,Tren
+766,Brasil,56,Masculino,Trujillo,Costa,2025-04-18,2,1668,Avión
+767,Chile,44,Masculino,Cusco,Costa,2024-06-15,1,1032,Tren
+768,Argentina,43,Femenino,Arequipa,Sierra,2024-10-23,4,4682,Bus
+769,Argentina,31,Femenino,Cusco,Sierra,2025-09-19,13,1621,Bus
+770,Perú,34,Femenino,Lima,Costa,2024-03-08,5,485,Auto particular
+771,Argentina,35,Masculino,Lima,Selva,2024-01-20,10,2945,Auto particular
+772,Perú,62,Masculino,Cajamarca,Selva,2025-01-24,12,3965,Bus
+773,Brasil,69,Femenino,Cajamarca,Costa,2024-10-15,1,4664,Auto particular
+774,Chile,46,Masculino,Lima,Selva,2023-12-04,5,1645,Auto particular
+775,Chile,37,Femenino,Trujillo,Costa,2025-02-04,6,1666,Bus
+776,Perú,44,Masculino,Trujillo,Costa,2025-04-16,3,1976,Tren
+777,Chile,35,Femenino,Arequipa,Sierra,2025-06-04,12,3855,Auto particular
+778,Argentina,21,Femenino,Cajamarca,Sierra,2024-11-13,7,1114,Tren
+779,Ecuador,18,Masculino,Arequipa,Costa,2024-09-23,14,487,Auto particular
+780,Perú,67,Femenino,Cajamarca,Sierra,2024-04-15,6,4390,Avión
+781,Chile,18,Femenino,Lima,Costa,2024-01-29,4,2288,Tren
+782,Perú,43,Masculino,Trujillo,Selva,2025-05-13,3,4626,Tren
+783,Perú,62,Femenino,Trujillo,Selva,2025-03-18,5,2004,Auto particular
+784,Ecuador,37,Masculino,Lima,Selva,2024-07-10,3,1378,Tren
+785,Argentina,69,Femenino,Arequipa,Selva,2024-04-26,10,2751,Avión
+786,Perú,40,Masculino,Arequipa,Costa,2025-03-04,9,4570,Bus
+787,Chile,27,Femenino,Cusco,Selva,2024-04-17,9,1788,Avión
+788,Brasil,28,Femenino,Cajamarca,Selva,2025-05-05,6,2156,Bus
+789,Perú,58,Femenino,Arequipa,Selva,2024-06-20,13,1975,Avión
+790,Perú,58,Femenino,Lima,Selva,2025-07-15,11,1187,Avión
+791,Ecuador,22,Masculino,Arequipa,Costa,2024-09-07,6,1403,Tren
+792,Argentina,18,Masculino,Trujillo,Selva,2025-09-24,12,3530,Avión
+793,Brasil,34,Masculino,Cajamarca,Sierra,2024-12-06,14,1319,Auto particular
+794,Chile,39,Masculino,Cusco,Sierra,2024-05-15,4,396,Auto particular
+795,Brasil,51,Masculino,Cajamarca,Sierra,2024-07-20,4,4175,Auto particular
+796,Chile,62,Masculino,Trujillo,Sierra,2025-03-31,2,725,Auto particular
+797,Argentina,58,Masculino,Trujillo,Sierra,2024-08-20,10,4927,Tren
+798,Chile,46,Femenino,Trujillo,Sierra,2024-05-29,4,1610,Auto particular
+799,Ecuador,21,Femenino,Trujillo,Costa,2024-02-18,8,4703,Avión
+800,Ecuador,22,Femenino,Lima,Sierra,2024-10-25,13,1492,Auto particular
+801,Ecuador,28,Femenino,Cusco,Selva,2024-10-14,10,1394,Tren
+802,Ecuador,68,Masculino,Trujillo,Sierra,2025-02-10,2,2148,Bus
+803,Brasil,38,Masculino,Trujillo,Costa,2025-01-08,9,3855,Avión
+804,Argentina,52,Masculino,Arequipa,Sierra,2024-04-24,14,4986,Avión
+805,Chile,29,Femenino,Cusco,Selva,2025-04-16,1,2417,Tren
+806,Chile,43,Masculino,Cajamarca,Selva,2025-09-07,13,4454,Bus
+807,Ecuador,68,Femenino,Cusco,Costa,2025-07-07,2,3780,Auto particular
+808,Ecuador,36,Masculino,Cusco,Costa,2024-04-14,2,1217,Bus
+809,Perú,62,Masculino,Cusco,Costa,2025-08-20,11,3353,Avión
+810,Argentina,24,Masculino,Trujillo,Costa,2024-06-22,13,3790,Avión
+811,Brasil,64,Masculino,Trujillo,Sierra,2024-07-25,14,4407,Avión
+812,Chile,24,Femenino,Lima,Sierra,2024-04-02,6,4269,Bus
+813,Perú,43,Femenino,Cajamarca,Selva,2025-05-02,14,247,Auto particular
+814,Perú,57,Masculino,Arequipa,Costa,2025-08-19,7,3863,Avión
+815,Chile,22,Femenino,Cusco,Costa,2024-05-19,13,4671,Tren
+816,Brasil,38,Masculino,Cajamarca,Sierra,2024-01-11,3,1027,Auto particular
+817,Perú,31,Masculino,Cajamarca,Costa,2024-03-10,11,4922,Avión
+818,Perú,21,Masculino,Lima,Selva,2024-04-07,9,2289,Auto particular
+819,Argentina,40,Masculino,Arequipa,Selva,2024-09-14,5,2256,Tren
+820,Brasil,59,Femenino,Cusco,Costa,2024-04-30,5,1018,Bus
+821,Perú,37,Masculino,Arequipa,Selva,2024-07-30,11,4952,Avión
+822,Brasil,32,Masculino,Lima,Selva,2025-04-21,12,4184,Tren
+823,Chile,67,Femenino,Trujillo,Sierra,2025-09-19,4,3880,Avión
+824,Ecuador,69,Masculino,Cajamarca,Selva,2024-01-28,9,2011,Avión
+825,Perú,62,Femenino,Cusco,Costa,2025-09-09,8,3314,Bus
+826,Argentina,46,Masculino,Trujillo,Costa,2025-02-17,12,1829,Bus
+827,Chile,25,Masculino,Lima,Selva,2023-11-13,4,1743,Auto particular
+828,Brasil,58,Masculino,Arequipa,Costa,2023-10-19,4,3779,Tren
+829,Chile,65,Masculino,Cajamarca,Sierra,2025-08-06,2,2104,Tren
+830,Perú,36,Masculino,Cusco,Selva,2025-02-25,9,1636,Bus
+831,Brasil,65,Masculino,Trujillo,Selva,2025-08-06,3,3517,Avión
+832,Ecuador,56,Femenino,Trujillo,Selva,2025-01-23,4,3720,Auto particular
+833,Chile,63,Masculino,Cajamarca,Costa,2025-09-12,14,3259,Bus
+834,Perú,45,Femenino,Arequipa,Costa,2025-10-12,7,4316,Auto particular
+835,Argentina,63,Femenino,Lima,Selva,2024-11-13,10,1198,Auto particular
+836,Brasil,44,Masculino,Arequipa,Costa,2024-07-11,8,1631,Tren
+837,Chile,21,Femenino,Arequipa,Costa,2025-07-30,8,4752,Auto particular
+838,Chile,32,Masculino,Arequipa,Selva,2024-05-26,4,3261,Tren
+839,Ecuador,52,Femenino,Cajamarca,Selva,2024-07-24,7,464,Avión
+840,Ecuador,54,Masculino,Cajamarca,Costa,2024-04-24,10,3931,Avión
+841,Argentina,18,Femenino,Lima,Selva,2024-01-15,1,2474,Bus
+842,Argentina,20,Femenino,Arequipa,Selva,2024-06-04,6,4075,Avión
+843,Perú,64,Masculino,Cajamarca,Selva,2025-01-13,6,3517,Tren
+844,Perú,41,Femenino,Lima,Selva,2025-03-18,6,2246,Auto particular
+845,Argentina,44,Masculino,Lima,Costa,2024-05-10,12,3344,Auto particular
+846,Argentina,57,Masculino,Arequipa,Selva,2025-04-03,2,3421,Avión
+847,Brasil,53,Masculino,Cusco,Sierra,2024-12-02,8,3340,Tren
+848,Ecuador,51,Masculino,Arequipa,Selva,2025-01-14,14,1453,Auto particular
+849,Perú,46,Masculino,Cusco,Sierra,2024-08-16,5,922,Avión
+850,Ecuador,41,Femenino,Lima,Selva,2025-06-26,5,283,Tren
+851,Ecuador,41,Femenino,Cajamarca,Sierra,2024-08-10,2,3570,Tren
+852,Argentina,59,Femenino,Trujillo,Sierra,2025-08-13,4,4019,Auto particular
+853,Brasil,21,Masculino,Lima,Selva,2025-04-30,12,3564,Bus
+854,Chile,20,Femenino,Cajamarca,Selva,2024-04-06,9,1957,Bus
+855,Brasil,51,Femenino,Lima,Selva,2025-10-01,9,4518,Tren
+856,Brasil,66,Femenino,Arequipa,Sierra,2024-04-08,6,2980,Tren
+857,Ecuador,40,Femenino,Cusco,Costa,2025-03-26,11,3487,Avión
+858,Brasil,69,Femenino,Lima,Costa,2025-08-06,9,2652,Tren
+859,Perú,40,Masculino,Cajamarca,Selva,2024-12-28,4,528,Avión
+860,Ecuador,62,Masculino,Arequipa,Costa,2024-04-21,11,625,Avión
+861,Perú,22,Femenino,Trujillo,Costa,2024-05-11,1,969,Avión
+862,Chile,48,Masculino,Arequipa,Selva,2024-03-01,2,4175,Tren
+863,Ecuador,58,Masculino,Cusco,Sierra,2024-02-05,13,807,Tren
+864,Chile,23,Femenino,Arequipa,Selva,2025-01-31,1,2052,Avión
+865,Ecuador,54,Femenino,Trujillo,Costa,2025-06-25,8,2872,Auto particular
+866,Argentina,27,Masculino,Cajamarca,Sierra,2024-06-22,9,2324,Tren
+867,Brasil,57,Femenino,Lima,Costa,2024-01-10,10,1500,Bus
+868,Argentina,24,Masculino,Cusco,Sierra,2025-08-31,12,665,Auto particular
+869,Chile,56,Masculino,Trujillo,Costa,2024-08-12,6,2164,Bus
+870,Brasil,55,Femenino,Cusco,Selva,2023-11-22,2,2145,Tren
+871,Ecuador,38,Masculino,Arequipa,Costa,2025-03-04,6,2739,Auto particular
+872,Brasil,37,Masculino,Cusco,Costa,2024-12-16,9,2560,Tren
+873,Perú,20,Masculino,Trujillo,Sierra,2025-06-17,12,2239,Tren
+874,Brasil,68,Femenino,Lima,Costa,2024-11-08,3,1384,Auto particular
+875,Perú,39,Femenino,Lima,Selva,2024-01-04,9,4134,Tren
+876,Brasil,64,Femenino,Cusco,Selva,2023-10-20,2,3417,Auto particular
+877,Perú,21,Femenino,Cajamarca,Selva,2023-10-29,11,2982,Tren
+878,Chile,45,Masculino,Cusco,Sierra,2025-04-09,5,977,Avión
+879,Argentina,29,Femenino,Arequipa,Sierra,2025-03-24,11,3579,Bus
+880,Ecuador,55,Femenino,Lima,Costa,2025-04-06,2,2618,Avión
+881,Brasil,68,Femenino,Lima,Costa,2023-12-23,7,4277,Tren
+882,Argentina,53,Femenino,Lima,Costa,2024-04-22,11,4462,Tren
+883,Ecuador,64,Masculino,Cajamarca,Sierra,2024-03-11,10,2639,Tren
+884,Ecuador,58,Masculino,Cajamarca,Sierra,2025-04-15,9,2189,Avión
+885,Perú,22,Masculino,Trujillo,Costa,2024-08-18,7,1266,Tren
+886,Chile,30,Femenino,Cusco,Sierra,2024-02-02,12,1144,Auto particular
+887,Chile,40,Femenino,Cusco,Sierra,2024-10-07,5,228,Bus
+888,Argentina,67,Masculino,Arequipa,Selva,2025-06-28,4,2097,Tren
+889,Chile,47,Femenino,Lima,Selva,2024-06-09,12,1897,Tren
+890,Brasil,54,Femenino,Cajamarca,Costa,2025-07-13,4,3014,Bus
+891,Chile,42,Masculino,Arequipa,Costa,2025-07-25,10,3565,Bus
+892,Argentina,65,Masculino,Arequipa,Selva,2024-05-25,8,2688,Bus
+893,Chile,44,Femenino,Cajamarca,Sierra,2024-01-29,10,1865,Avión
+894,Brasil,68,Femenino,Cusco,Costa,2025-09-16,13,4819,Avión
+895,Perú,31,Femenino,Lima,Costa,2024-12-06,10,1770,Tren
+896,Argentina,65,Masculino,Cusco,Costa,2024-01-14,14,1933,Bus
+897,Perú,64,Masculino,Arequipa,Sierra,2024-04-21,10,959,Tren
+898,Perú,53,Masculino,Lima,Selva,2025-08-12,10,2357,Tren
+899,Perú,56,Masculino,Trujillo,Costa,2024-09-25,10,1551,Tren
+900,Ecuador,33,Femenino,Arequipa,Selva,2025-02-18,1,3676,Avión
+901,Ecuador,39,Masculino,Cusco,Selva,2024-10-25,5,1468,Bus
+902,Perú,38,Masculino,Cusco,Sierra,2024-01-23,14,1985,Tren
+903,Argentina,38,Femenino,Cusco,Sierra,2024-10-20,2,4149,Avión
+904,Brasil,25,Femenino,Cajamarca,Sierra,2024-01-13,13,2807,Auto particular
+905,Brasil,66,Femenino,Arequipa,Sierra,2024-06-17,11,598,Auto particular
+906,Chile,33,Masculino,Lima,Sierra,2024-11-06,9,2830,Tren
+907,Argentina,48,Femenino,Cusco,Sierra,2023-11-23,7,2646,Tren
+908,Ecuador,59,Femenino,Cusco,Costa,2025-07-15,10,1869,Bus
+909,Perú,27,Masculino,Cajamarca,Selva,2024-12-13,8,438,Bus
+910,Chile,49,Masculino,Lima,Sierra,2025-06-24,6,3736,Tren
+911,Brasil,51,Femenino,Arequipa,Costa,2025-06-28,9,4061,Avión
+912,Ecuador,26,Masculino,Trujillo,Selva,2025-01-07,6,3303,Tren
+913,Ecuador,34,Femenino,Cajamarca,Sierra,2024-07-16,7,1346,Bus
+914,Perú,28,Femenino,Arequipa,Sierra,2025-07-07,7,1757,Bus
+915,Brasil,49,Masculino,Trujillo,Costa,2024-06-16,9,3938,Avión
+916,Argentina,27,Femenino,Cusco,Selva,2023-12-02,11,2357,Tren
+917,Ecuador,39,Masculino,Cusco,Sierra,2024-01-20,8,3651,Bus
+918,Perú,34,Masculino,Lima,Selva,2025-07-29,13,499,Tren
+919,Argentina,21,Masculino,Trujillo,Costa,2025-04-21,1,3898,Bus
+920,Brasil,65,Femenino,Cusco,Sierra,2024-04-17,4,4253,Auto particular
+921,Ecuador,69,Masculino,Cusco,Selva,2024-09-09,7,448,Auto particular
+922,Argentina,64,Masculino,Lima,Costa,2024-07-12,11,2768,Auto particular
+923,Argentina,42,Femenino,Arequipa,Costa,2024-09-25,8,4329,Bus
+924,Argentina,38,Femenino,Cusco,Sierra,2024-05-05,7,4523,Avión
+925,Ecuador,54,Femenino,Cajamarca,Selva,2024-10-18,12,4880,Auto particular
+926,Ecuador,55,Femenino,Cajamarca,Sierra,2024-08-03,3,3060,Bus
+927,Chile,66,Masculino,Arequipa,Sierra,2024-10-03,4,923,Tren
+928,Brasil,18,Masculino,Trujillo,Selva,2024-10-31,12,769,Auto particular
+929,Perú,42,Masculino,Lima,Selva,2024-04-13,7,419,Avión
+930,Argentina,68,Femenino,Cajamarca,Selva,2024-08-11,8,1594,Avión
+931,Chile,53,Femenino,Cajamarca,Costa,2025-03-12,7,3034,Avión
+932,Perú,34,Masculino,Arequipa,Costa,2025-01-11,6,2322,Tren
+933,Chile,58,Femenino,Trujillo,Selva,2025-03-22,9,4431,Tren
+934,Ecuador,41,Femenino,Trujillo,Costa,2025-06-20,9,4200,Avión
+935,Argentina,19,Masculino,Arequipa,Sierra,2024-11-18,11,4549,Avión
+936,Perú,57,Masculino,Cajamarca,Selva,2024-11-23,13,3289,Avión
+937,Perú,32,Femenino,Lima,Sierra,2024-10-27,7,249,Tren
+938,Perú,49,Femenino,Cajamarca,Selva,2023-11-26,8,714,Tren
+939,Perú,56,Femenino,Trujillo,Sierra,2024-03-26,6,2991,Bus
+940,Perú,23,Masculino,Cajamarca,Selva,2024-11-19,1,2978,Auto particular
+941,Chile,18,Masculino,Lima,Sierra,2023-11-14,1,2818,Tren
+942,Argentina,64,Masculino,Cusco,Selva,2025-06-28,6,2037,Avión
+943,Ecuador,40,Masculino,Cajamarca,Selva,2024-07-27,2,4871,Auto particular
+944,Ecuador,56,Masculino,Arequipa,Costa,2023-12-26,14,1365,Tren
+945,Ecuador,34,Femenino,Cusco,Sierra,2025-07-22,8,2449,Auto particular
+946,Ecuador,51,Femenino,Arequipa,Costa,2024-01-13,1,614,Bus
+947,Chile,58,Femenino,Arequipa,Sierra,2025-02-10,13,2468,Tren
+948,Brasil,46,Masculino,Arequipa,Costa,2024-02-19,2,1304,Avión
+949,Argentina,26,Masculino,Cajamarca,Selva,2024-01-26,8,4858,Avión
+950,Perú,30,Masculino,Trujillo,Costa,2025-02-23,12,3556,Bus
+951,Brasil,23,Femenino,Cusco,Costa,2023-12-13,6,2616,Bus
+952,Ecuador,23,Masculino,Lima,Selva,2024-03-12,12,2134,Bus
+953,Brasil,37,Masculino,Trujillo,Costa,2024-02-06,10,403,Bus
+954,Argentina,69,Femenino,Cajamarca,Selva,2024-09-20,2,268,Bus
+955,Perú,20,Masculino,Arequipa,Sierra,2025-10-03,2,715,Tren
+956,Perú,34,Femenino,Lima,Costa,2025-04-12,11,3763,Tren
+957,Argentina,66,Masculino,Cusco,Selva,2025-04-24,14,4656,Auto particular
+958,Argentina,29,Masculino,Trujillo,Selva,2025-10-06,7,1664,Bus
+959,Ecuador,65,Femenino,Trujillo,Costa,2024-06-13,5,1852,Avión
+960,Perú,64,Femenino,Lima,Sierra,2024-03-10,5,906,Avión
+961,Brasil,62,Femenino,Cajamarca,Costa,2025-06-13,8,1825,Bus
+962,Chile,18,Femenino,Cusco,Selva,2025-09-10,12,4952,Bus
+963,Chile,34,Femenino,Lima,Sierra,2024-01-14,12,3985,Bus
+964,Argentina,20,Femenino,Arequipa,Costa,2025-06-26,7,1545,Bus
+965,Ecuador,43,Masculino,Cusco,Selva,2025-08-02,12,543,Bus
+966,Chile,32,Masculino,Trujillo,Costa,2023-10-19,14,3986,Avión
+967,Perú,53,Femenino,Lima,Sierra,2024-12-01,9,735,Auto particular
+968,Argentina,49,Masculino,Trujillo,Sierra,2025-10-08,4,554,Bus
+969,Brasil,49,Femenino,Trujillo,Sierra,2024-06-04,10,3742,Bus
+970,Argentina,21,Masculino,Trujillo,Sierra,2025-09-06,4,1182,Bus
+971,Brasil,35,Femenino,Cajamarca,Sierra,2024-01-09,2,1545,Tren
+972,Argentina,66,Masculino,Trujillo,Costa,2025-08-31,3,3209,Avión
+973,Argentina,36,Masculino,Arequipa,Sierra,2025-07-04,1,726,Avión
+974,Argentina,60,Masculino,Arequipa,Sierra,2025-02-01,1,1130,Auto particular
+975,Brasil,69,Masculino,Cusco,Selva,2025-03-26,7,2956,Tren
+976,Brasil,52,Masculino,Trujillo,Sierra,2024-05-13,14,2482,Tren
+977,Argentina,57,Femenino,Trujillo,Selva,2023-12-07,14,2146,Tren
+978,Chile,31,Femenino,Lima,Selva,2024-11-28,5,4127,Auto particular
+979,Ecuador,50,Femenino,Cajamarca,Selva,2024-08-26,3,2741,Auto particular
+980,Ecuador,31,Masculino,Cusco,Costa,2025-08-14,7,2116,Auto particular
+981,Ecuador,51,Femenino,Trujillo,Costa,2024-11-02,14,3560,Tren
+982,Brasil,21,Masculino,Lima,Selva,2024-09-15,2,1793,Avión
+983,Brasil,41,Masculino,Cajamarca,Costa,2024-05-19,3,3125,Tren
+984,Chile,46,Masculino,Cusco,Sierra,2023-10-20,1,3825,Auto particular
+985,Ecuador,36,Femenino,Cusco,Costa,2024-03-29,8,1423,Tren
+986,Ecuador,23,Masculino,Trujillo,Sierra,2024-09-12,2,2159,Bus
+987,Argentina,50,Femenino,Cusco,Sierra,2025-02-21,7,1165,Tren
+988,Brasil,66,Femenino,Lima,Costa,2024-03-21,11,3878,Tren
+989,Ecuador,57,Masculino,Cusco,Costa,2024-03-17,9,4512,Avión
+990,Chile,36,Masculino,Arequipa,Selva,2023-11-12,6,822,Avión
+991,Chile,18,Femenino,Lima,Costa,2024-09-04,2,4648,Avión
+992,Ecuador,22,Femenino,Cajamarca,Costa,2024-11-12,2,4987,Bus
+993,Brasil,44,Femenino,Cajamarca,Costa,2025-09-25,9,4926,Avión
+994,Chile,33,Femenino,Trujillo,Sierra,2025-07-06,10,2572,Bus
+995,Argentina,23,Femenino,Trujillo,Sierra,2024-09-09,8,3148,Auto particular
+996,Chile,57,Femenino,Arequipa,Sierra,2025-03-06,14,3499,Avión
+997,Perú,30,Masculino,Cajamarca,Selva,2024-11-26,14,1368,Tren
+998,Perú,65,Femenino,Cajamarca,Selva,2025-03-19,14,4949,Tren
+999,Brasil,52,Femenino,Cajamarca,Selva,2025-05-24,9,591,Bus
+1000,Ecuador,36,Femenino,Cajamarca,Sierra,2025-01-29,4,4009,Avión
+1001,Brasil,29,Femenino,Cusco,Costa,2024-08-21,4,2607,Tren
+1002,Brasil,33,Masculino,Lima,Selva,2025-04-22,2,4460,Auto particular
+1003,Brasil,60,Masculino,Lima,Selva,2024-04-24,14,780,Avión
+1004,Brasil,27,Femenino,Arequipa,Sierra,2024-12-01,10,1020,Auto particular
+1005,Argentina,42,Femenino,Cusco,Selva,2025-03-10,1,1447,Tren
+1006,Argentina,37,Femenino,Cajamarca,Costa,2024-01-02,10,323,Avión
+1007,Chile,48,Masculino,Cajamarca,Sierra,2024-09-01,13,4639,Bus
+1008,Perú,21,Masculino,Trujillo,Sierra,2024-07-01,4,2074,Tren
+1009,Brasil,61,Masculino,Trujillo,Costa,2025-02-20,10,723,Auto particular
+1010,Chile,40,Masculino,Arequipa,Costa,2024-06-18,10,3323,Avión
+1011,Perú,19,Masculino,Cajamarca,Costa,2024-09-17,11,4424,Auto particular
+1012,Ecuador,39,Masculino,Arequipa,Selva,2024-10-03,8,3398,Auto particular
+1013,Argentina,68,Femenino,Cusco,Costa,2025-02-03,2,2985,Bus
+1014,Perú,54,Masculino,Lima,Sierra,2025-09-28,13,2318,Bus
+1015,Ecuador,25,Masculino,Cajamarca,Costa,2025-01-03,12,1410,Tren
+1016,Perú,24,Femenino,Cusco,Sierra,2024-01-30,11,1226,Bus
+1017,Argentina,31,Masculino,Cajamarca,Sierra,2024-02-22,8,4317,Bus
+1018,Argentina,20,Femenino,Trujillo,Selva,2025-07-07,1,4461,Tren
+1019,Chile,67,Masculino,Arequipa,Costa,2024-10-27,1,697,Tren
+1020,Brasil,33,Femenino,Trujillo,Selva,2024-08-05,4,4729,Tren
+1021,Perú,36,Femenino,Lima,Costa,2024-11-08,7,3005,Tren
+1022,Perú,68,Femenino,Trujillo,Costa,2025-07-28,9,1893,Auto particular
+1023,Ecuador,35,Femenino,Cajamarca,Costa,2025-06-16,5,4958,Auto particular
+1024,Argentina,69,Femenino,Trujillo,Costa,2023-12-16,2,924,Tren
+1025,Perú,33,Masculino,Cajamarca,Costa,2024-03-01,12,575,Tren
+1026,Argentina,25,Masculino,Lima,Sierra,2025-05-03,7,4598,Avión
+1027,Perú,50,Femenino,Trujillo,Sierra,2025-08-09,11,2652,Avión
+1028,Chile,66,Femenino,Arequipa,Costa,2024-07-12,2,4059,Avión
+1029,Brasil,29,Femenino,Arequipa,Sierra,2024-06-01,9,1886,Bus
+1030,Perú,28,Masculino,Arequipa,Selva,2025-03-27,9,456,Auto particular
+1031,Argentina,22,Femenino,Trujillo,Selva,2025-10-08,3,4694,Auto particular
+1032,Chile,44,Femenino,Trujillo,Selva,2025-06-04,13,3800,Avión
+1033,Perú,29,Femenino,Trujillo,Costa,2025-09-02,8,250,Avión
+1034,Ecuador,34,Femenino,Cajamarca,Costa,2024-02-07,11,794,Auto particular
+1035,Brasil,23,Masculino,Lima,Sierra,2023-10-20,4,4931,Bus
+1036,Perú,50,Femenino,Arequipa,Sierra,2025-04-30,3,4073,Avión
+1037,Chile,22,Femenino,Cajamarca,Sierra,2024-08-13,1,3636,Tren
+1038,Ecuador,45,Masculino,Arequipa,Selva,2024-01-24,5,1272,Avión
+1039,Chile,31,Femenino,Cajamarca,Selva,2024-07-11,13,1676,Auto particular
+1040,Chile,22,Femenino,Trujillo,Selva,2025-01-19,14,3220,Auto particular
+1041,Ecuador,50,Masculino,Arequipa,Selva,2025-05-03,11,1864,Avión
+1042,Chile,67,Masculino,Trujillo,Sierra,2024-07-17,4,4692,Avión
+1043,Ecuador,65,Masculino,Arequipa,Costa,2024-01-29,1,2930,Tren
+1044,Perú,58,Femenino,Cusco,Costa,2025-06-08,10,1595,Tren
+1045,Ecuador,36,Femenino,Cajamarca,Selva,2024-06-29,8,4097,Bus
+1046,Ecuador,39,Masculino,Cusco,Costa,2023-12-07,8,4824,Bus
+1047,Brasil,22,Masculino,Cajamarca,Costa,2024-11-26,13,4980,Tren
+1048,Ecuador,19,Masculino,Lima,Costa,2025-10-09,8,4245,Bus
+1049,Ecuador,47,Femenino,Arequipa,Selva,2024-06-23,3,2860,Bus
+1050,Perú,64,Femenino,Lima,Sierra,2023-12-31,6,2433,Avión
+1051,Brasil,56,Masculino,Lima,Sierra,2024-04-24,12,3522,Tren
+1052,Argentina,21,Femenino,Cajamarca,Costa,2025-03-11,12,4397,Avión
+1053,Perú,50,Masculino,Cusco,Sierra,2025-01-02,7,4418,Avión
+1054,Perú,30,Femenino,Trujillo,Sierra,2025-08-07,9,2301,Bus
+1055,Argentina,37,Femenino,Cajamarca,Selva,2024-04-18,5,1506,Avión
+1056,Ecuador,24,Femenino,Trujillo,Selva,2025-05-11,9,1837,Auto particular
+1057,Chile,32,Femenino,Lima,Costa,2025-04-10,6,1340,Bus
+1058,Brasil,40,Masculino,Trujillo,Costa,2024-08-15,10,815,Auto particular
+1059,Chile,31,Femenino,Cusco,Costa,2024-11-17,10,4852,Bus
+1060,Argentina,40,Femenino,Cajamarca,Selva,2024-06-28,10,4409,Avión
+1061,Perú,36,Masculino,Cusco,Sierra,2025-05-02,4,1766,Bus
+1062,Perú,46,Femenino,Cusco,Selva,2025-04-17,13,1176,Auto particular
+1063,Brasil,37,Masculino,Cajamarca,Selva,2024-06-30,1,4996,Bus
+1064,Perú,46,Masculino,Cusco,Sierra,2025-05-02,1,1516,Auto particular
+1065,Perú,41,Femenino,Arequipa,Sierra,2025-02-06,14,2539,Tren
+1066,Brasil,35,Femenino,Arequipa,Costa,2024-12-09,10,4556,Avión
+1067,Brasil,27,Masculino,Arequipa,Sierra,2025-02-06,5,2296,Auto particular
+1068,Argentina,58,Masculino,Trujillo,Sierra,2024-04-20,13,578,Tren
+1069,Perú,25,Masculino,Cusco,Sierra,2025-07-27,14,3665,Avión
+1070,Perú,43,Femenino,Cajamarca,Sierra,2024-06-24,3,2471,Tren
+1071,Argentina,46,Masculino,Cajamarca,Costa,2024-01-26,5,1246,Auto particular
+1072,Ecuador,27,Masculino,Trujillo,Costa,2024-03-05,5,1207,Avión
+1073,Ecuador,34,Masculino,Cajamarca,Sierra,2024-02-02,1,309,Tren
+1074,Ecuador,19,Femenino,Arequipa,Sierra,2023-10-17,14,2971,Auto particular
+1075,Argentina,23,Masculino,Cusco,Costa,2025-08-05,8,4083,Tren
+1076,Perú,22,Femenino,Cajamarca,Costa,2025-06-04,5,2800,Avión
+1077,Argentina,45,Femenino,Cajamarca,Sierra,2025-08-17,5,3443,Avión
+1078,Argentina,58,Masculino,Lima,Selva,2025-03-27,9,1205,Avión
+1079,Ecuador,22,Femenino,Lima,Costa,2024-12-23,8,4993,Auto particular
+1080,Chile,35,Masculino,Lima,Costa,2024-12-17,13,505,Tren
+1081,Perú,43,Femenino,Cusco,Costa,2024-01-13,1,1158,Tren
+1082,Ecuador,37,Femenino,Arequipa,Sierra,2025-07-06,3,1153,Auto particular
+1083,Chile,58,Masculino,Arequipa,Sierra,2024-04-01,12,2868,Avión
+1084,Chile,66,Masculino,Arequipa,Costa,2024-04-18,7,3738,Bus
+1085,Brasil,44,Masculino,Cusco,Sierra,2023-12-03,1,2877,Avión
+1086,Perú,66,Femenino,Cusco,Sierra,2024-09-11,1,1830,Bus
+1087,Chile,29,Femenino,Lima,Costa,2025-03-22,5,1991,Avión
+1088,Ecuador,24,Masculino,Cajamarca,Sierra,2025-06-14,9,2803,Auto particular
+1089,Brasil,20,Masculino,Trujillo,Selva,2025-01-26,6,2171,Bus
+1090,Perú,27,Femenino,Trujillo,Sierra,2025-03-05,10,266,Auto particular
+1091,Argentina,51,Femenino,Cajamarca,Sierra,2024-10-04,2,1034,Bus
+1092,Ecuador,42,Femenino,Lima,Costa,2025-03-03,11,405,Tren
+1093,Chile,52,Masculino,Cajamarca,Costa,2024-06-26,9,3033,Bus
+1094,Chile,33,Femenino,Cajamarca,Selva,2024-11-17,6,4450,Bus
+1095,Ecuador,19,Masculino,Trujillo,Sierra,2023-12-16,5,1914,Bus
+1096,Chile,41,Femenino,Lima,Selva,2024-10-30,5,1732,Tren
+1097,Brasil,27,Femenino,Cusco,Selva,2025-09-10,12,3345,Auto particular
+1098,Perú,55,Masculino,Trujillo,Costa,2023-10-30,3,3320,Tren
+1099,Brasil,39,Masculino,Cusco,Sierra,2024-12-03,14,907,Bus
+1100,Chile,43,Masculino,Lima,Costa,2024-03-09,6,378,Avión
+1101,Argentina,60,Femenino,Cajamarca,Selva,2024-02-05,13,312,Tren
+1102,Perú,56,Femenino,Arequipa,Selva,2025-10-14,4,956,Avión
+1103,Perú,44,Femenino,Arequipa,Costa,2025-10-10,13,1096,Tren
+1104,Ecuador,46,Masculino,Lima,Costa,2024-05-05,12,3068,Tren
+1105,Ecuador,64,Femenino,Arequipa,Costa,2023-11-09,10,358,Bus
+1106,Argentina,55,Masculino,Cusco,Costa,2024-08-09,14,985,Auto particular
+1107,Perú,37,Masculino,Arequipa,Costa,2024-10-23,2,2003,Auto particular
+1108,Argentina,44,Masculino,Lima,Selva,2025-08-06,13,2039,Bus
+1109,Ecuador,58,Femenino,Lima,Costa,2024-11-03,3,3368,Tren
+1110,Ecuador,37,Femenino,Cusco,Sierra,2024-10-31,9,2498,Auto particular
+1111,Perú,61,Masculino,Arequipa,Selva,2024-08-30,11,4278,Auto particular
+1112,Brasil,36,Femenino,Arequipa,Selva,2024-01-04,11,1742,Auto particular
+1113,Chile,37,Masculino,Cajamarca,Sierra,2024-11-10,9,4408,Bus
+1114,Ecuador,52,Masculino,Trujillo,Sierra,2023-11-13,6,4554,Avión
+1115,Ecuador,64,Femenino,Lima,Selva,2023-12-17,10,2354,Avión
+1116,Brasil,19,Masculino,Cajamarca,Costa,2024-11-24,10,774,Avión
+1117,Brasil,47,Masculino,Lima,Selva,2024-07-18,14,3238,Avión
+1118,Argentina,51,Femenino,Cajamarca,Selva,2024-01-04,9,1581,Avión
+1119,Argentina,39,Masculino,Trujillo,Sierra,2023-11-15,4,1422,Auto particular
+1120,Chile,20,Masculino,Cajamarca,Selva,2024-11-19,11,2674,Auto particular
+1121,Chile,23,Masculino,Lima,Costa,2024-01-21,5,1701,Tren
+1122,Perú,32,Masculino,Arequipa,Sierra,2024-04-14,10,1058,Auto particular
+1123,Argentina,44,Masculino,Lima,Selva,2024-02-14,6,3774,Bus
+1124,Ecuador,27,Masculino,Cusco,Selva,2024-11-30,13,3929,Tren
+1125,Argentina,26,Masculino,Cusco,Costa,2023-12-11,9,3165,Auto particular
+1126,Ecuador,50,Femenino,Cusco,Selva,2024-08-22,13,3391,Tren
+1127,Brasil,49,Femenino,Cusco,Selva,2025-06-20,5,1796,Tren
+1128,Argentina,65,Masculino,Trujillo,Selva,2024-12-17,8,1761,Avión
+1129,Brasil,23,Masculino,Arequipa,Selva,2025-03-07,11,2722,Tren
+1130,Chile,58,Femenino,Arequipa,Costa,2025-04-16,1,2799,Auto particular
+1131,Chile,53,Femenino,Lima,Selva,2024-03-21,5,2591,Avión
+1132,Perú,19,Femenino,Cajamarca,Selva,2024-08-03,10,2875,Auto particular
+1133,Argentina,46,Femenino,Lima,Selva,2024-01-13,1,2383,Avión
+1134,Brasil,21,Femenino,Lima,Sierra,2025-02-05,10,476,Auto particular
+1135,Ecuador,18,Masculino,Lima,Costa,2025-09-06,14,4082,Avión
+1136,Chile,36,Femenino,Lima,Sierra,2025-08-13,6,3804,Avión
+1137,Chile,43,Femenino,Arequipa,Sierra,2024-02-15,7,2278,Bus
+1138,Ecuador,42,Femenino,Cajamarca,Costa,2025-03-16,12,4542,Auto particular
+1139,Brasil,27,Masculino,Lima,Sierra,2024-03-21,14,4706,Tren
+1140,Brasil,32,Masculino,Arequipa,Sierra,2023-10-25,5,4277,Avión
+1141,Argentina,39,Masculino,Lima,Sierra,2024-11-17,1,4368,Auto particular
+1142,Argentina,68,Masculino,Cusco,Costa,2023-11-09,6,1320,Avión
+1143,Perú,65,Masculino,Lima,Selva,2024-08-25,10,4968,Bus
+1144,Chile,38,Masculino,Lima,Costa,2025-06-06,5,2723,Bus
+1145,Argentina,39,Femenino,Trujillo,Costa,2024-09-14,6,3570,Bus
+1146,Brasil,53,Masculino,Cusco,Costa,2025-10-02,11,4582,Bus
+1147,Ecuador,51,Masculino,Cajamarca,Sierra,2024-01-13,10,2108,Tren
+1148,Brasil,47,Femenino,Lima,Selva,2023-12-16,7,3720,Tren
+1149,Chile,42,Masculino,Cajamarca,Costa,2024-08-09,7,4507,Avión
+1150,Brasil,62,Femenino,Cusco,Costa,2025-05-16,2,4696,Auto particular
+1151,Perú,45,Femenino,Lima,Selva,2024-12-31,12,4950,Bus
+1152,Chile,18,Masculino,Trujillo,Selva,2025-09-18,3,3305,Bus
+1153,Ecuador,66,Femenino,Arequipa,Selva,2025-07-02,12,697,Tren
+1154,Perú,62,Femenino,Trujillo,Sierra,2025-02-23,6,3787,Tren
+1155,Chile,21,Femenino,Trujillo,Selva,2024-08-17,3,4393,Bus
+1156,Ecuador,24,Femenino,Arequipa,Sierra,2024-02-29,2,2613,Auto particular
+1157,Perú,66,Masculino,Arequipa,Costa,2025-02-16,4,4000,Avión
+1158,Perú,26,Femenino,Arequipa,Sierra,2024-06-02,5,662,Avión
+1159,Chile,53,Masculino,Lima,Selva,2025-04-02,11,2960,Avión
+1160,Argentina,36,Femenino,Cajamarca,Sierra,2024-06-29,10,3657,Avión
+1161,Perú,18,Femenino,Cajamarca,Selva,2025-03-05,9,472,Auto particular
+1162,Perú,27,Femenino,Arequipa,Sierra,2025-02-02,3,1350,Auto particular
+1163,Ecuador,53,Masculino,Trujillo,Costa,2025-04-26,3,3589,Auto particular
+1164,Brasil,26,Masculino,Cusco,Sierra,2025-03-29,6,218,Tren
+1165,Chile,62,Masculino,Arequipa,Costa,2024-06-28,5,1816,Bus
+1166,Chile,63,Femenino,Trujillo,Selva,2024-04-29,6,3378,Auto particular
+1167,Argentina,59,Femenino,Trujillo,Costa,2025-08-06,7,4281,Avión
+1168,Argentina,49,Femenino,Lima,Selva,2025-07-18,11,611,Auto particular
+1169,Chile,49,Femenino,Lima,Selva,2025-09-18,3,941,Bus
+1170,Argentina,23,Masculino,Cajamarca,Costa,2024-03-10,13,2871,Tren
+1171,Ecuador,65,Femenino,Cajamarca,Costa,2024-01-21,5,2979,Avión
+1172,Chile,55,Masculino,Cusco,Sierra,2025-05-29,8,2824,Tren
+1173,Argentina,34,Femenino,Cusco,Sierra,2023-11-29,4,714,Auto particular
+1174,Chile,27,Masculino,Cusco,Costa,2023-11-25,10,406,Avión
+1175,Brasil,67,Masculino,Cusco,Costa,2024-09-14,2,1147,Avión
+1176,Perú,44,Femenino,Trujillo,Costa,2025-08-24,4,2641,Auto particular
+1177,Chile,67,Femenino,Trujillo,Costa,2025-10-01,2,2028,Auto particular
+1178,Perú,52,Masculino,Cajamarca,Selva,2025-07-16,3,3798,Bus
+1179,Argentina,69,Femenino,Lima,Costa,2025-06-24,4,2367,Auto particular
+1180,Perú,38,Femenino,Lima,Costa,2025-08-13,4,1856,Auto particular
+1181,Chile,42,Masculino,Arequipa,Costa,2024-03-13,10,801,Auto particular
+1182,Brasil,45,Masculino,Trujillo,Costa,2025-07-30,9,911,Avión
+1183,Argentina,64,Masculino,Cusco,Selva,2025-02-17,10,1403,Bus
+1184,Chile,32,Masculino,Cusco,Sierra,2024-07-05,6,1591,Avión
+1185,Argentina,21,Femenino,Arequipa,Sierra,2025-02-26,9,2896,Auto particular
+1186,Ecuador,46,Masculino,Lima,Sierra,2024-05-21,4,3472,Bus
+1187,Perú,26,Masculino,Cusco,Sierra,2024-04-13,9,3331,Auto particular
+1188,Ecuador,44,Masculino,Lima,Sierra,2025-09-01,11,3930,Avión
+1189,Chile,43,Femenino,Arequipa,Selva,2023-11-18,13,2866,Avión
+1190,Brasil,36,Masculino,Lima,Sierra,2024-05-05,9,749,Auto particular
+1191,Argentina,45,Femenino,Lima,Selva,2025-07-23,6,4941,Bus
+1192,Perú,34,Masculino,Lima,Selva,2025-08-08,5,4182,Avión
+1193,Argentina,60,Masculino,Cusco,Sierra,2023-12-09,3,1444,Auto particular
+1194,Chile,58,Femenino,Cajamarca,Sierra,2024-10-14,14,4086,Tren
+1195,Argentina,59,Masculino,Trujillo,Sierra,2024-03-16,5,4212,Auto particular
+1196,Perú,67,Masculino,Lima,Costa,2024-04-25,3,2749,Auto particular
+1197,Chile,37,Femenino,Lima,Selva,2024-09-28,5,3404,Bus
+1198,Argentina,62,Masculino,Lima,Sierra,2025-04-22,5,1045,Auto particular
+1199,Brasil,57,Masculino,Cajamarca,Costa,2025-09-02,2,4745,Tren
+1200,Chile,56,Masculino,Arequipa,Selva,2024-01-21,14,243,Auto particular
+1201,Chile,66,Masculino,Cusco,Costa,2025-07-20,14,858,Tren
+1202,Brasil,40,Femenino,Cajamarca,Costa,2025-08-09,9,4130,Avión
+1203,Ecuador,64,Masculino,Lima,Sierra,2024-03-10,7,3067,Auto particular
+1204,Perú,49,Femenino,Cajamarca,Selva,2025-02-23,14,3847,Bus
+1205,Ecuador,69,Masculino,Cajamarca,Costa,2024-07-01,6,2982,Auto particular
+1206,Argentina,64,Femenino,Cajamarca,Selva,2025-10-03,5,1891,Tren
+1207,Brasil,50,Masculino,Arequipa,Sierra,2025-10-03,4,2425,Tren
+1208,Ecuador,63,Femenino,Trujillo,Selva,2025-10-08,8,3266,Bus
+1209,Chile,22,Masculino,Cusco,Costa,2024-09-15,2,2147,Tren
+1210,Argentina,60,Femenino,Arequipa,Costa,2024-09-12,8,1565,Auto particular
+1211,Argentina,65,Femenino,Arequipa,Selva,2023-11-04,1,3330,Tren
+1212,Ecuador,51,Masculino,Trujillo,Costa,2025-06-27,10,4733,Auto particular
+1213,Ecuador,57,Femenino,Arequipa,Costa,2025-02-22,1,4721,Auto particular
+1214,Brasil,28,Masculino,Cajamarca,Costa,2024-07-23,3,1167,Tren
+1215,Perú,67,Masculino,Cajamarca,Sierra,2024-11-17,5,1604,Bus
+1216,Ecuador,20,Masculino,Lima,Sierra,2023-11-25,14,685,Avión
+1217,Ecuador,50,Masculino,Arequipa,Costa,2024-03-02,6,1955,Bus
+1218,Chile,28,Masculino,Lima,Selva,2025-04-23,4,3830,Avión
+1219,Argentina,33,Femenino,Cusco,Sierra,2023-12-17,7,3168,Bus
+1220,Perú,35,Masculino,Cajamarca,Selva,2025-03-07,7,1779,Auto particular
+1221,Chile,47,Masculino,Cusco,Costa,2024-01-01,2,2995,Auto particular
+1222,Brasil,65,Masculino,Trujillo,Costa,2025-07-10,2,250,Tren
+1223,Brasil,27,Masculino,Cajamarca,Selva,2023-10-17,2,1859,Avión
+1224,Ecuador,35,Masculino,Cusco,Sierra,2024-03-10,14,4500,Avión
+1225,Ecuador,55,Masculino,Trujillo,Selva,2023-11-27,2,2987,Tren
+1226,Brasil,36,Femenino,Cusco,Selva,2025-01-29,13,4828,Bus
+1227,Ecuador,53,Femenino,Trujillo,Costa,2025-05-07,9,2355,Tren
+1228,Perú,30,Masculino,Trujillo,Sierra,2025-09-13,14,4546,Bus
+1229,Ecuador,63,Femenino,Cajamarca,Selva,2024-08-28,5,4430,Tren
+1230,Argentina,20,Masculino,Lima,Sierra,2024-01-31,11,3361,Avión
+1231,Ecuador,27,Masculino,Trujillo,Costa,2024-09-01,8,1814,Avión
+1232,Chile,55,Masculino,Trujillo,Sierra,2024-09-16,5,2936,Bus
+1233,Perú,18,Masculino,Cajamarca,Costa,2025-01-21,13,606,Avión
+1234,Chile,44,Masculino,Lima,Sierra,2024-09-02,11,3579,Avión
+1235,Chile,63,Femenino,Arequipa,Selva,2024-05-13,5,4397,Avión
+1236,Argentina,25,Femenino,Arequipa,Costa,2025-08-17,1,1584,Avión
+1237,Perú,68,Femenino,Lima,Selva,2025-07-16,6,3895,Auto particular
+1238,Perú,63,Femenino,Cusco,Costa,2024-01-19,4,4699,Tren
+1239,Perú,59,Masculino,Cajamarca,Sierra,2025-08-11,3,3102,Tren
+1240,Perú,34,Femenino,Lima,Sierra,2023-10-23,6,1829,Auto particular
+1241,Perú,26,Masculino,Arequipa,Costa,2025-07-18,2,3462,Avión
+1242,Argentina,23,Femenino,Trujillo,Costa,2024-11-07,8,1226,Tren
+1243,Ecuador,60,Femenino,Arequipa,Costa,2024-05-16,1,3189,Tren
+1244,Chile,42,Femenino,Trujillo,Sierra,2024-04-06,12,2424,Tren
+1245,Perú,56,Femenino,Cajamarca,Costa,2024-10-20,9,3120,Bus
+1246,Ecuador,66,Masculino,Trujillo,Costa,2024-04-30,8,4515,Auto particular
+1247,Ecuador,45,Femenino,Lima,Selva,2025-08-04,1,4468,Bus
+1248,Chile,50,Femenino,Trujillo,Costa,2024-07-12,10,2983,Bus
+1249,Argentina,54,Masculino,Cusco,Selva,2025-07-08,12,1613,Auto particular
+1250,Brasil,26,Masculino,Lima,Selva,2024-09-08,9,4797,Tren
+1251,Brasil,35,Femenino,Cajamarca,Selva,2025-01-07,2,3848,Bus
+1252,Ecuador,38,Masculino,Lima,Sierra,2024-10-09,3,3008,Tren
+1253,Chile,19,Masculino,Cusco,Selva,2024-04-12,2,3531,Bus
+1254,Brasil,60,Masculino,Cajamarca,Costa,2024-07-14,13,2378,Tren
+1255,Ecuador,55,Femenino,Arequipa,Sierra,2024-11-22,14,997,Avión
+1256,Argentina,57,Masculino,Cusco,Sierra,2024-06-03,8,3046,Avión
+1257,Brasil,53,Femenino,Cajamarca,Sierra,2025-01-20,2,1129,Avión
+1258,Ecuador,67,Femenino,Trujillo,Sierra,2023-12-26,10,3291,Auto particular
+1259,Ecuador,60,Femenino,Lima,Sierra,2024-06-30,2,2462,Avión
+1260,Perú,54,Femenino,Cajamarca,Sierra,2024-08-04,1,1533,Bus
+1261,Argentina,32,Masculino,Lima,Sierra,2024-12-07,7,1474,Tren
+1262,Perú,45,Femenino,Trujillo,Selva,2024-12-02,12,4783,Tren
+1263,Chile,35,Masculino,Cajamarca,Costa,2025-01-19,2,3680,Tren
+1264,Perú,51,Femenino,Arequipa,Costa,2025-09-09,10,3542,Tren
+1265,Perú,39,Masculino,Cusco,Selva,2024-03-19,5,1417,Bus
+1266,Brasil,28,Femenino,Cajamarca,Selva,2024-11-22,5,1664,Tren
+1267,Ecuador,30,Masculino,Trujillo,Sierra,2025-01-03,3,4608,Bus
+1268,Argentina,21,Femenino,Cajamarca,Sierra,2023-11-14,3,4374,Bus
+1269,Perú,39,Femenino,Lima,Selva,2024-12-27,13,4970,Tren
+1270,Argentina,24,Masculino,Cajamarca,Sierra,2023-12-25,12,213,Tren
+1271,Perú,60,Femenino,Arequipa,Costa,2025-04-03,3,2493,Tren
+1272,Chile,41,Femenino,Cajamarca,Costa,2024-10-29,6,2245,Bus
+1273,Perú,21,Femenino,Cusco,Sierra,2024-10-03,14,1237,Auto particular
+1274,Brasil,45,Masculino,Cajamarca,Sierra,2024-06-26,4,4328,Bus
+1275,Ecuador,32,Femenino,Lima,Sierra,2025-01-23,13,1659,Auto particular
+1276,Chile,18,Femenino,Cajamarca,Costa,2025-06-21,3,456,Tren
+1277,Perú,20,Masculino,Arequipa,Sierra,2025-10-12,2,4329,Bus
+1278,Argentina,31,Masculino,Trujillo,Selva,2025-07-22,13,4273,Tren
+1279,Chile,55,Masculino,Cajamarca,Sierra,2024-08-31,3,1483,Auto particular
+1280,Chile,67,Masculino,Cajamarca,Selva,2024-04-06,4,3687,Auto particular
+1281,Perú,18,Masculino,Cusco,Sierra,2025-01-10,6,2384,Bus
+1282,Chile,55,Femenino,Arequipa,Sierra,2025-03-08,4,558,Bus
+1283,Argentina,55,Femenino,Trujillo,Costa,2024-01-02,8,3991,Bus
+1284,Chile,38,Femenino,Lima,Selva,2024-10-24,3,3387,Bus
+1285,Argentina,65,Masculino,Cajamarca,Selva,2025-07-27,12,4699,Avión
+1286,Perú,46,Femenino,Trujillo,Selva,2025-01-15,3,1425,Avión
+1287,Ecuador,22,Masculino,Lima,Costa,2024-09-08,3,2497,Tren
+1288,Chile,66,Masculino,Arequipa,Selva,2024-09-23,8,477,Auto particular
+1289,Ecuador,27,Femenino,Arequipa,Costa,2025-03-23,4,4407,Auto particular
+1290,Argentina,45,Masculino,Trujillo,Sierra,2025-02-15,1,2186,Tren
+1291,Chile,38,Masculino,Lima,Sierra,2024-09-24,2,3744,Tren
+1292,Brasil,67,Femenino,Arequipa,Selva,2025-05-30,13,2993,Tren
+1293,Ecuador,24,Masculino,Trujillo,Sierra,2024-03-23,14,591,Avión
+1294,Chile,20,Masculino,Arequipa,Sierra,2024-09-09,10,1168,Tren
+1295,Ecuador,62,Femenino,Arequipa,Selva,2025-05-13,13,2390,Auto particular
+1296,Chile,64,Masculino,Arequipa,Sierra,2024-07-12,13,2428,Tren
+1297,Perú,37,Masculino,Cusco,Selva,2023-12-02,14,2826,Bus
+1298,Ecuador,36,Femenino,Lima,Selva,2024-11-17,2,3045,Auto particular
+1299,Brasil,52,Femenino,Trujillo,Sierra,2024-05-27,14,4564,Auto particular
+1300,Brasil,21,Femenino,Trujillo,Sierra,2023-11-05,3,3507,Auto particular
+1301,Argentina,22,Femenino,Lima,Sierra,2025-07-07,6,2800,Avión
+1302,Chile,18,Masculino,Lima,Sierra,2023-11-22,8,2880,Avión
+1303,Ecuador,21,Masculino,Lima,Sierra,2025-02-13,12,4570,Auto particular
+1304,Argentina,29,Femenino,Lima,Costa,2025-08-07,1,285,Bus
+1305,Ecuador,44,Masculino,Cajamarca,Sierra,2024-07-31,9,3334,Auto particular
+1306,Chile,59,Masculino,Trujillo,Costa,2024-06-11,1,4699,Avión
+1307,Brasil,40,Femenino,Cajamarca,Selva,2024-04-01,10,2439,Bus
+1308,Perú,42,Femenino,Arequipa,Sierra,2024-08-29,2,3564,Auto particular
+1309,Brasil,38,Masculino,Arequipa,Sierra,2025-01-02,3,2245,Avión
+1310,Argentina,69,Femenino,Trujillo,Sierra,2025-07-20,7,1254,Bus
+1311,Perú,41,Femenino,Arequipa,Selva,2023-12-29,9,3601,Tren
+1312,Argentina,42,Femenino,Lima,Costa,2024-09-29,3,3929,Tren
+1313,Chile,62,Masculino,Cajamarca,Costa,2025-03-08,8,2869,Auto particular
+1314,Perú,63,Femenino,Lima,Sierra,2024-04-29,9,475,Tren
+1315,Argentina,49,Masculino,Arequipa,Sierra,2025-01-10,10,4946,Avión
+1316,Chile,49,Masculino,Cajamarca,Sierra,2024-02-29,7,4290,Bus
+1317,Brasil,22,Masculino,Lima,Sierra,2024-05-20,4,1305,Auto particular
+1318,Chile,53,Femenino,Trujillo,Selva,2025-04-03,4,4881,Bus
+1319,Ecuador,63,Femenino,Lima,Sierra,2024-03-04,4,3132,Bus
+1320,Chile,59,Femenino,Arequipa,Selva,2024-02-18,6,328,Bus
+1321,Chile,66,Femenino,Cajamarca,Sierra,2025-08-04,4,4551,Avión
+1322,Ecuador,59,Femenino,Trujillo,Costa,2023-11-04,5,4526,Auto particular
+1323,Argentina,56,Masculino,Cajamarca,Costa,2024-05-28,9,3768,Tren
+1324,Argentina,33,Masculino,Trujillo,Sierra,2025-03-31,12,2602,Bus
+1325,Chile,50,Masculino,Cajamarca,Sierra,2025-01-08,7,1847,Bus
+1326,Ecuador,66,Femenino,Arequipa,Selva,2023-12-31,8,3756,Bus
+1327,Ecuador,38,Masculino,Trujillo,Sierra,2025-03-14,5,4091,Avión
+1328,Brasil,26,Masculino,Cusco,Sierra,2024-02-25,5,2393,Tren
+1329,Argentina,23,Femenino,Cajamarca,Sierra,2024-01-16,13,2247,Bus
+1330,Perú,68,Femenino,Cajamarca,Costa,2025-06-28,11,3304,Avión
+1331,Argentina,62,Masculino,Lima,Selva,2024-09-30,7,4555,Avión
+1332,Argentina,52,Masculino,Trujillo,Costa,2024-02-18,11,2334,Bus
+1333,Brasil,56,Femenino,Cusco,Selva,2025-02-08,13,1042,Bus
+1334,Perú,39,Femenino,Arequipa,Costa,2024-07-20,14,2171,Avión
+1335,Brasil,58,Femenino,Lima,Sierra,2025-08-04,12,4560,Avión
+1336,Perú,22,Femenino,Cusco,Costa,2024-01-16,8,4103,Bus
+1337,Chile,59,Masculino,Trujillo,Costa,2024-05-09,9,3813,Avión
+1338,Perú,40,Masculino,Cusco,Selva,2024-06-04,14,591,Avión
+1339,Brasil,34,Femenino,Cajamarca,Selva,2024-07-26,2,2479,Bus
+1340,Argentina,29,Masculino,Cajamarca,Costa,2024-09-15,3,1100,Bus
+1341,Perú,40,Masculino,Lima,Selva,2025-03-10,12,4883,Auto particular
+1342,Perú,33,Femenino,Trujillo,Selva,2023-11-06,12,2694,Tren
+1343,Ecuador,20,Masculino,Trujillo,Selva,2025-09-26,2,1352,Bus
+1344,Argentina,47,Masculino,Cusco,Selva,2024-10-29,10,1494,Bus
+1345,Chile,39,Masculino,Lima,Selva,2025-01-30,7,665,Bus
+1346,Brasil,26,Femenino,Trujillo,Costa,2025-01-04,12,2375,Tren
+1347,Chile,46,Femenino,Cajamarca,Selva,2025-04-13,2,3445,Auto particular
+1348,Argentina,64,Masculino,Cusco,Sierra,2024-04-10,12,687,Avión
+1349,Perú,54,Femenino,Arequipa,Costa,2024-09-28,14,3138,Tren
+1350,Perú,40,Femenino,Cajamarca,Costa,2025-02-21,2,2826,Bus
+1351,Argentina,30,Femenino,Lima,Costa,2025-09-26,14,1149,Bus
+1352,Perú,49,Masculino,Trujillo,Selva,2024-07-30,14,4701,Auto particular
+1353,Perú,63,Masculino,Cajamarca,Sierra,2025-05-05,2,1249,Auto particular
+1354,Perú,69,Femenino,Arequipa,Selva,2024-11-21,12,4275,Auto particular
+1355,Brasil,64,Masculino,Arequipa,Costa,2024-09-25,13,4659,Avión
+1356,Brasil,65,Masculino,Lima,Costa,2025-03-26,4,1590,Tren
+1357,Ecuador,40,Masculino,Cajamarca,Costa,2023-11-30,1,1283,Tren
+1358,Chile,62,Masculino,Cusco,Costa,2023-10-21,2,4846,Auto particular
+1359,Argentina,34,Masculino,Cajamarca,Selva,2025-10-10,3,1858,Avión
+1360,Argentina,57,Femenino,Arequipa,Sierra,2024-12-24,7,4587,Tren
+1361,Argentina,38,Masculino,Lima,Sierra,2023-11-18,10,2017,Bus
+1362,Ecuador,19,Masculino,Lima,Costa,2023-11-27,1,390,Bus
+1363,Brasil,54,Masculino,Cusco,Sierra,2024-09-03,6,660,Bus
+1364,Ecuador,23,Femenino,Lima,Costa,2025-01-09,3,2721,Tren
+1365,Argentina,61,Femenino,Lima,Costa,2024-01-14,3,3676,Auto particular
+1366,Chile,35,Femenino,Lima,Sierra,2025-04-02,4,2905,Bus
+1367,Perú,47,Masculino,Lima,Costa,2023-11-01,13,4566,Auto particular
+1368,Brasil,39,Femenino,Lima,Sierra,2024-05-22,4,1357,Avión
+1369,Brasil,50,Femenino,Arequipa,Costa,2025-07-05,7,4466,Bus
+1370,Ecuador,47,Femenino,Cajamarca,Sierra,2025-07-24,3,227,Avión
+1371,Brasil,34,Femenino,Trujillo,Costa,2024-03-24,8,4431,Auto particular
+1372,Argentina,60,Masculino,Lima,Sierra,2025-03-04,8,3172,Tren
+1373,Argentina,49,Femenino,Trujillo,Costa,2024-12-01,11,3224,Auto particular
+1374,Ecuador,59,Femenino,Trujillo,Costa,2024-03-17,13,1464,Bus
+1375,Argentina,68,Masculino,Arequipa,Costa,2024-09-26,7,1055,Bus
+1376,Chile,31,Masculino,Lima,Sierra,2025-05-11,2,4225,Auto particular
+1377,Ecuador,27,Femenino,Trujillo,Selva,2025-03-14,5,1451,Bus
+1378,Chile,64,Masculino,Lima,Costa,2024-05-08,6,4804,Bus
+1379,Perú,68,Femenino,Cusco,Costa,2024-02-29,12,4070,Avión
+1380,Chile,53,Masculino,Cusco,Sierra,2024-01-04,10,1526,Tren
+1381,Perú,51,Masculino,Cusco,Costa,2024-02-15,4,1225,Auto particular
+1382,Perú,26,Femenino,Trujillo,Costa,2024-11-17,13,561,Avión
+1383,Chile,59,Masculino,Cusco,Costa,2025-07-20,10,1418,Bus
+1384,Ecuador,45,Femenino,Arequipa,Costa,2025-04-04,5,805,Avión
+1385,Argentina,28,Masculino,Arequipa,Selva,2025-09-01,14,1870,Tren
+1386,Argentina,31,Femenino,Trujillo,Selva,2023-11-20,9,2497,Auto particular
+1387,Perú,56,Masculino,Lima,Costa,2024-04-04,11,2394,Tren
+1388,Perú,64,Masculino,Cajamarca,Costa,2024-06-21,7,4643,Tren
+1389,Ecuador,36,Masculino,Lima,Costa,2025-06-17,2,1477,Avión
+1390,Brasil,32,Masculino,Lima,Selva,2024-05-21,11,598,Avión
+1391,Chile,45,Masculino,Lima,Selva,2025-01-13,1,2372,Tren
+1392,Perú,41,Femenino,Lima,Sierra,2024-05-07,2,3010,Bus
+1393,Argentina,25,Masculino,Cajamarca,Sierra,2024-10-05,3,2852,Auto particular
+1394,Ecuador,60,Femenino,Cusco,Costa,2023-10-17,11,3139,Bus
+1395,Chile,26,Femenino,Lima,Costa,2024-04-03,2,1021,Bus
+1396,Ecuador,64,Femenino,Arequipa,Selva,2024-03-08,11,1144,Auto particular
+1397,Chile,50,Masculino,Trujillo,Costa,2025-06-18,3,3678,Avión
+1398,Chile,50,Femenino,Trujillo,Costa,2023-12-17,10,2979,Bus
+1399,Perú,36,Masculino,Arequipa,Selva,2025-02-28,11,4629,Avión
+1400,Ecuador,20,Femenino,Lima,Selva,2024-11-25,11,4650,Auto particular
+1401,Ecuador,27,Femenino,Cajamarca,Selva,2024-09-29,12,1396,Bus
+1402,Argentina,57,Femenino,Cusco,Selva,2024-01-28,14,1412,Avión
+1403,Argentina,64,Femenino,Trujillo,Sierra,2025-03-27,12,1023,Avión
+1404,Perú,59,Femenino,Cusco,Selva,2024-08-02,9,2096,Bus
+1405,Perú,18,Masculino,Cajamarca,Selva,2025-04-12,4,4463,Auto particular
+1406,Brasil,46,Femenino,Trujillo,Costa,2025-04-23,12,2615,Tren
+1407,Argentina,67,Femenino,Cusco,Costa,2024-05-20,9,735,Avión
+1408,Chile,51,Masculino,Cajamarca,Costa,2025-01-24,11,3210,Auto particular
+1409,Ecuador,68,Masculino,Cusco,Sierra,2025-08-27,3,2827,Bus
+1410,Perú,30,Masculino,Lima,Selva,2025-06-08,12,3977,Avión
+1411,Ecuador,18,Femenino,Cajamarca,Selva,2025-05-17,1,1149,Avión
+1412,Ecuador,51,Femenino,Cusco,Sierra,2024-04-06,11,3708,Avión
+1413,Brasil,46,Femenino,Lima,Selva,2025-01-01,5,4502,Auto particular
+1414,Argentina,65,Femenino,Lima,Costa,2024-07-25,10,743,Avión
+1415,Perú,64,Femenino,Cajamarca,Sierra,2025-01-06,10,4100,Avión
+1416,Ecuador,30,Femenino,Arequipa,Selva,2024-08-02,14,3953,Bus
+1417,Perú,65,Masculino,Trujillo,Sierra,2024-12-16,2,4424,Avión
+1418,Chile,66,Masculino,Cajamarca,Sierra,2024-03-20,4,2282,Auto particular
+1419,Brasil,46,Femenino,Lima,Selva,2023-11-11,2,3066,Bus
+1420,Chile,56,Femenino,Lima,Costa,2023-12-23,2,2446,Tren
+1421,Perú,41,Femenino,Cajamarca,Selva,2024-10-27,13,2036,Bus
+1422,Perú,43,Femenino,Arequipa,Selva,2024-01-19,3,276,Avión
+1423,Argentina,34,Femenino,Trujillo,Costa,2024-10-25,5,568,Tren
+1424,Ecuador,24,Masculino,Cusco,Selva,2025-04-19,4,4821,Bus
+1425,Ecuador,30,Masculino,Cajamarca,Selva,2024-07-19,2,548,Avión
+1426,Chile,22,Femenino,Trujillo,Selva,2025-01-06,11,4801,Bus
+1427,Brasil,43,Masculino,Trujillo,Sierra,2024-12-23,14,4938,Auto particular
+1428,Ecuador,66,Femenino,Lima,Sierra,2024-03-02,14,4533,Avión
+1429,Argentina,20,Femenino,Cusco,Sierra,2024-06-07,10,1655,Auto particular
+1430,Chile,24,Femenino,Cajamarca,Selva,2025-09-07,2,2385,Avión
+1431,Chile,66,Masculino,Lima,Costa,2024-08-25,14,4011,Auto particular
+1432,Argentina,56,Masculino,Lima,Sierra,2025-03-28,6,3472,Tren
+1433,Brasil,18,Femenino,Arequipa,Costa,2024-01-05,7,3882,Auto particular
+1434,Argentina,66,Masculino,Trujillo,Selva,2023-12-18,12,2046,Bus
+1435,Brasil,34,Masculino,Cajamarca,Sierra,2023-11-29,10,2054,Avión
+1436,Argentina,60,Femenino,Cajamarca,Selva,2025-09-19,6,3185,Bus
+1437,Argentina,42,Masculino,Cajamarca,Costa,2023-10-25,7,4650,Auto particular
+1438,Perú,20,Masculino,Lima,Sierra,2025-02-18,1,2825,Avión
+1439,Chile,32,Femenino,Arequipa,Sierra,2024-01-10,6,3094,Auto particular
+1440,Argentina,46,Femenino,Cusco,Sierra,2023-11-21,11,758,Tren
+1441,Argentina,60,Masculino,Lima,Sierra,2025-04-11,3,3096,Tren
+1442,Ecuador,49,Femenino,Cusco,Costa,2024-05-28,1,2117,Tren
+1443,Chile,43,Masculino,Arequipa,Sierra,2025-05-17,8,1454,Auto particular
+1444,Ecuador,33,Femenino,Trujillo,Selva,2024-12-22,4,1881,Auto particular
+1445,Chile,42,Femenino,Cajamarca,Sierra,2024-11-19,10,2014,Tren
+1446,Ecuador,45,Femenino,Cusco,Costa,2025-03-31,8,862,Auto particular
+1447,Argentina,26,Femenino,Lima,Sierra,2024-05-15,10,4316,Bus
+1448,Argentina,18,Masculino,Cusco,Costa,2025-04-09,14,3525,Auto particular
+1449,Perú,46,Femenino,Trujillo,Costa,2024-07-09,11,1441,Bus
+1450,Ecuador,39,Femenino,Cajamarca,Selva,2023-11-08,4,3343,Tren
+1451,Brasil,33,Femenino,Cusco,Sierra,2024-10-03,4,3237,Auto particular
+1452,Perú,58,Masculino,Trujillo,Sierra,2024-11-14,12,361,Tren
+1453,Ecuador,68,Masculino,Lima,Sierra,2024-08-01,14,4425,Avión
+1454,Ecuador,61,Femenino,Arequipa,Selva,2024-08-17,10,2150,Auto particular
+1455,Perú,68,Femenino,Lima,Selva,2024-11-23,4,4520,Auto particular
+1456,Argentina,58,Femenino,Cajamarca,Costa,2024-12-23,6,1981,Tren
+1457,Ecuador,24,Femenino,Lima,Costa,2025-05-03,14,4875,Tren
+1458,Argentina,31,Femenino,Lima,Costa,2025-05-19,9,1677,Tren
+1459,Perú,46,Femenino,Lima,Selva,2024-11-26,5,3230,Avión
+1460,Argentina,36,Masculino,Lima,Selva,2024-04-30,12,4186,Avión
+1461,Chile,36,Femenino,Cajamarca,Selva,2024-10-19,13,306,Tren
+1462,Brasil,19,Femenino,Trujillo,Costa,2024-08-17,10,2868,Auto particular
+1463,Ecuador,58,Femenino,Cusco,Selva,2025-01-19,14,1364,Auto particular
+1464,Brasil,62,Femenino,Arequipa,Costa,2025-03-17,8,1357,Tren
+1465,Argentina,32,Femenino,Cusco,Costa,2024-09-28,8,2446,Bus
+1466,Ecuador,20,Femenino,Cusco,Sierra,2025-04-10,4,866,Avión
+1467,Argentina,28,Masculino,Arequipa,Sierra,2025-10-12,11,2326,Avión
+1468,Chile,63,Masculino,Cajamarca,Sierra,2024-01-09,10,3141,Bus
+1469,Perú,47,Masculino,Arequipa,Costa,2025-08-01,9,711,Tren
+1470,Ecuador,57,Masculino,Cajamarca,Sierra,2025-04-09,9,449,Auto particular
+1471,Chile,35,Masculino,Cusco,Sierra,2024-04-27,5,1088,Auto particular
+1472,Chile,68,Masculino,Cajamarca,Sierra,2025-06-10,6,1223,Avión
+1473,Ecuador,65,Femenino,Trujillo,Selva,2025-03-09,5,4894,Bus
+1474,Argentina,19,Femenino,Arequipa,Costa,2024-10-12,3,799,Auto particular
+1475,Chile,49,Femenino,Trujillo,Sierra,2023-10-26,11,3222,Avión
+1476,Brasil,25,Femenino,Cusco,Selva,2023-11-01,8,2730,Auto particular
+1477,Chile,39,Femenino,Arequipa,Selva,2025-07-11,9,3083,Auto particular
+1478,Argentina,23,Femenino,Cusco,Selva,2024-11-12,4,2264,Auto particular
+1479,Argentina,29,Masculino,Trujillo,Sierra,2024-06-15,9,1958,Avión
+1480,Brasil,64,Femenino,Cusco,Selva,2024-04-03,9,3769,Bus
+1481,Chile,57,Masculino,Arequipa,Costa,2023-10-18,7,1442,Tren
+1482,Argentina,53,Masculino,Arequipa,Selva,2025-06-18,8,4529,Bus
+1483,Ecuador,32,Femenino,Cusco,Selva,2025-03-06,3,2495,Auto particular
+1484,Perú,45,Femenino,Arequipa,Selva,2024-03-12,5,2125,Bus
+1485,Perú,69,Femenino,Arequipa,Selva,2025-05-18,3,2262,Auto particular
+1486,Perú,66,Femenino,Cusco,Costa,2023-11-21,7,3595,Avión
+1487,Chile,62,Femenino,Trujillo,Sierra,2023-12-17,6,640,Avión
+1488,Brasil,35,Femenino,Arequipa,Costa,2025-09-28,11,2943,Avión
+1489,Argentina,19,Femenino,Arequipa,Costa,2024-02-25,3,206,Auto particular
+1490,Ecuador,30,Masculino,Arequipa,Sierra,2024-06-23,9,1786,Bus
+1491,Ecuador,62,Femenino,Arequipa,Selva,2024-12-26,12,1025,Tren
+1492,Chile,32,Femenino,Cusco,Sierra,2025-01-01,1,4024,Tren
+1493,Perú,37,Masculino,Trujillo,Sierra,2024-05-13,10,1468,Avión
+1494,Chile,46,Femenino,Trujillo,Costa,2023-12-24,3,3636,Tren
+1495,Brasil,59,Femenino,Cajamarca,Sierra,2025-08-31,11,3638,Auto particular
+1496,Brasil,46,Masculino,Arequipa,Selva,2024-06-27,10,1510,Bus
+1497,Argentina,20,Femenino,Arequipa,Costa,2024-01-07,11,4233,Tren
+1498,Argentina,36,Femenino,Cajamarca,Selva,2024-09-02,7,1827,Tren
+1499,Brasil,20,Femenino,Trujillo,Costa,2023-11-26,3,1236,Bus
+1500,Brasil,31,Femenino,Lima,Selva,2025-06-26,14,677,Tren
+1501,Brasil,57,Femenino,Lima,Sierra,2023-10-22,3,2878,Bus
+1502,Chile,21,Femenino,Trujillo,Sierra,2025-04-20,2,914,Auto particular
+1503,Brasil,69,Masculino,Arequipa,Sierra,2024-01-20,9,1876,Auto particular
+1504,Ecuador,28,Femenino,Lima,Selva,2023-11-06,11,2362,Auto particular
+1505,Perú,48,Femenino,Cusco,Costa,2025-05-06,4,708,Avión
+1506,Brasil,60,Masculino,Cusco,Costa,2024-11-22,10,581,Auto particular
+1507,Perú,49,Masculino,Cajamarca,Costa,2025-01-01,13,1380,Tren
+1508,Chile,44,Femenino,Trujillo,Sierra,2025-10-02,6,2045,Avión
+1509,Perú,47,Masculino,Trujillo,Selva,2025-07-31,2,4570,Avión
+1510,Chile,60,Femenino,Lima,Costa,2024-04-26,9,1918,Avión
+1511,Ecuador,19,Femenino,Arequipa,Selva,2025-01-03,7,1300,Auto particular
+1512,Chile,66,Masculino,Trujillo,Costa,2024-08-28,10,2060,Avión
+1513,Chile,26,Femenino,Lima,Sierra,2024-07-17,5,2291,Auto particular
+1514,Argentina,45,Femenino,Lima,Selva,2024-02-29,7,917,Auto particular
+1515,Brasil,48,Masculino,Trujillo,Costa,2025-05-25,14,517,Avión
+1516,Brasil,51,Masculino,Lima,Costa,2024-08-02,4,4829,Avión
+1517,Ecuador,32,Masculino,Cajamarca,Costa,2023-11-18,13,1976,Tren
+1518,Ecuador,65,Masculino,Cajamarca,Costa,2024-01-12,10,2484,Avión
+1519,Brasil,42,Femenino,Trujillo,Sierra,2025-09-01,13,1444,Auto particular
+1520,Argentina,53,Masculino,Arequipa,Costa,2024-02-28,7,1533,Tren
+1521,Brasil,25,Masculino,Cajamarca,Costa,2025-07-27,2,3869,Tren
+1522,Argentina,26,Masculino,Cajamarca,Sierra,2024-10-05,7,1400,Auto particular
+1523,Ecuador,54,Masculino,Trujillo,Costa,2023-11-28,4,1994,Avión
+1524,Perú,65,Masculino,Cusco,Selva,2025-06-10,4,2901,Avión
+1525,Ecuador,62,Femenino,Lima,Selva,2024-08-29,1,1654,Bus
+1526,Ecuador,56,Masculino,Cajamarca,Costa,2024-01-24,12,2133,Avión
+1527,Chile,49,Femenino,Cusco,Sierra,2024-05-07,3,946,Bus
+1528,Chile,69,Masculino,Arequipa,Sierra,2025-09-16,5,1040,Tren
+1529,Chile,34,Masculino,Cusco,Sierra,2025-07-30,5,2695,Tren
+1530,Chile,52,Masculino,Trujillo,Costa,2025-06-20,2,1288,Tren
+1531,Argentina,54,Masculino,Arequipa,Costa,2025-07-08,4,992,Bus
+1532,Brasil,36,Masculino,Arequipa,Selva,2025-03-07,1,1467,Auto particular
+1533,Perú,61,Masculino,Cusco,Sierra,2023-12-07,9,1750,Auto particular
+1534,Ecuador,46,Masculino,Trujillo,Costa,2025-06-02,1,2890,Tren
+1535,Argentina,24,Masculino,Cajamarca,Costa,2024-03-06,6,492,Bus
+1536,Perú,45,Femenino,Cusco,Costa,2025-08-18,7,4222,Bus
+1537,Argentina,26,Masculino,Cajamarca,Sierra,2025-10-12,3,1604,Tren
+1538,Argentina,45,Femenino,Cusco,Sierra,2025-08-18,12,1848,Avión
+1539,Ecuador,23,Masculino,Cajamarca,Selva,2024-08-28,1,3016,Tren
+1540,Brasil,46,Femenino,Cusco,Sierra,2025-05-03,7,4110,Bus
+1541,Chile,34,Masculino,Arequipa,Costa,2024-08-04,3,3118,Avión
+1542,Brasil,33,Masculino,Lima,Selva,2024-01-17,13,1597,Auto particular
+1543,Ecuador,40,Masculino,Arequipa,Sierra,2025-04-26,10,1893,Avión
+1544,Ecuador,48,Femenino,Cajamarca,Sierra,2025-04-07,12,1237,Auto particular
+1545,Ecuador,20,Femenino,Trujillo,Sierra,2024-03-15,12,4052,Bus
+1546,Perú,38,Femenino,Arequipa,Sierra,2024-02-01,6,1762,Tren
+1547,Brasil,43,Femenino,Lima,Costa,2023-11-01,13,1312,Tren
+1548,Brasil,53,Masculino,Cajamarca,Sierra,2025-10-14,12,1491,Tren
+1549,Argentina,59,Masculino,Arequipa,Costa,2024-10-25,14,1361,Tren
+1550,Argentina,54,Masculino,Cusco,Costa,2025-02-06,6,1229,Tren
+1551,Argentina,39,Femenino,Trujillo,Costa,2024-03-02,14,4537,Bus
+1552,Ecuador,59,Masculino,Cajamarca,Selva,2023-10-24,12,4457,Bus
+1553,Brasil,29,Femenino,Arequipa,Costa,2024-04-19,4,2939,Tren
+1554,Ecuador,59,Femenino,Cajamarca,Sierra,2024-04-25,12,1178,Avión
+1555,Perú,30,Femenino,Cusco,Selva,2024-10-21,11,717,Tren
+1556,Argentina,28,Femenino,Lima,Sierra,2024-07-15,6,982,Auto particular
+1557,Ecuador,33,Femenino,Arequipa,Costa,2025-09-28,11,3031,Auto particular
+1558,Ecuador,25,Masculino,Cajamarca,Sierra,2025-02-17,10,4380,Auto particular
+1559,Perú,57,Femenino,Cajamarca,Selva,2024-03-25,4,337,Auto particular
+1560,Chile,57,Femenino,Cajamarca,Selva,2025-06-09,13,953,Tren
+1561,Brasil,62,Masculino,Lima,Sierra,2024-04-20,8,3153,Auto particular
+1562,Chile,19,Femenino,Cajamarca,Sierra,2024-07-28,9,2655,Avión
+1563,Argentina,47,Femenino,Trujillo,Sierra,2024-02-17,2,3034,Tren
+1564,Ecuador,47,Masculino,Trujillo,Selva,2024-06-08,7,779,Auto particular
+1565,Perú,29,Masculino,Cajamarca,Costa,2025-07-10,9,3455,Tren
+1566,Perú,27,Masculino,Trujillo,Sierra,2025-06-03,9,3466,Tren
+1567,Brasil,61,Femenino,Arequipa,Costa,2025-05-10,12,4849,Tren
+1568,Chile,28,Masculino,Trujillo,Selva,2024-06-10,5,595,Bus
+1569,Brasil,32,Masculino,Cajamarca,Sierra,2025-04-18,1,2137,Auto particular
+1570,Ecuador,33,Masculino,Cusco,Sierra,2023-12-15,6,2789,Bus
+1571,Brasil,34,Femenino,Arequipa,Selva,2025-09-26,8,3234,Avión
+1572,Perú,43,Masculino,Lima,Sierra,2025-07-04,1,369,Avión
+1573,Perú,19,Femenino,Cajamarca,Costa,2025-03-06,2,2537,Bus
+1574,Argentina,67,Femenino,Lima,Selva,2024-10-08,13,3439,Auto particular
+1575,Argentina,29,Masculino,Cusco,Selva,2024-02-09,13,3615,Tren
+1576,Ecuador,68,Femenino,Lima,Sierra,2024-09-06,1,3768,Avión
+1577,Chile,43,Femenino,Cajamarca,Selva,2024-03-18,5,3416,Avión
+1578,Brasil,40,Masculino,Cajamarca,Sierra,2024-11-23,2,3684,Avión
+1579,Ecuador,35,Femenino,Cusco,Sierra,2025-01-28,10,2041,Auto particular
+1580,Argentina,49,Masculino,Cajamarca,Selva,2025-04-14,10,3960,Bus
+1581,Brasil,66,Femenino,Cusco,Sierra,2024-10-20,14,4752,Bus
+1582,Argentina,55,Femenino,Cusco,Costa,2025-02-22,4,3226,Auto particular
+1583,Brasil,64,Masculino,Cajamarca,Costa,2025-05-13,1,4165,Avión
+1584,Chile,20,Masculino,Trujillo,Sierra,2025-07-19,7,1801,Auto particular
+1585,Ecuador,55,Femenino,Cusco,Costa,2024-11-02,8,1346,Auto particular
+1586,Brasil,20,Femenino,Cajamarca,Sierra,2023-12-03,5,4526,Bus
+1587,Perú,47,Masculino,Trujillo,Costa,2023-11-26,2,2884,Auto particular
+1588,Perú,18,Femenino,Cusco,Selva,2025-09-12,8,311,Auto particular
+1589,Brasil,47,Femenino,Trujillo,Sierra,2024-09-28,1,792,Avión
+1590,Brasil,62,Femenino,Arequipa,Sierra,2024-03-29,7,2639,Tren
+1591,Brasil,49,Femenino,Arequipa,Sierra,2025-04-29,1,1438,Avión
+1592,Perú,45,Masculino,Trujillo,Sierra,2024-08-31,12,2994,Bus
+1593,Perú,38,Masculino,Cusco,Sierra,2025-08-09,6,2614,Tren
+1594,Brasil,63,Masculino,Cajamarca,Sierra,2024-09-04,13,2329,Avión
+1595,Argentina,30,Masculino,Lima,Selva,2023-11-24,6,3053,Auto particular
+1596,Argentina,44,Masculino,Cajamarca,Selva,2023-12-14,5,3069,Auto particular
+1597,Chile,53,Masculino,Lima,Costa,2025-08-14,2,3798,Tren
+1598,Ecuador,24,Femenino,Lima,Sierra,2024-09-01,2,4003,Tren
+1599,Argentina,39,Masculino,Cusco,Costa,2024-09-25,9,1726,Auto particular
+1600,Perú,27,Femenino,Trujillo,Costa,2024-08-31,5,2169,Bus
+1601,Argentina,56,Femenino,Cajamarca,Selva,2025-03-20,5,1151,Avión
+1602,Chile,32,Femenino,Trujillo,Costa,2024-10-15,7,1702,Auto particular
+1603,Chile,32,Masculino,Arequipa,Selva,2024-02-03,6,4667,Avión
+1604,Ecuador,21,Femenino,Cusco,Costa,2024-04-13,2,3536,Avión
+1605,Argentina,49,Masculino,Cusco,Sierra,2025-03-11,11,309,Avión
+1606,Perú,40,Femenino,Arequipa,Costa,2025-03-02,1,4186,Avión
+1607,Perú,23,Femenino,Cajamarca,Selva,2025-08-20,5,2554,Bus
+1608,Brasil,41,Masculino,Arequipa,Selva,2024-10-08,4,425,Bus
+1609,Perú,37,Femenino,Cajamarca,Selva,2024-12-14,12,3211,Bus
+1610,Ecuador,54,Femenino,Lima,Costa,2025-08-03,3,4326,Auto particular
+1611,Ecuador,37,Femenino,Cusco,Costa,2024-10-03,2,813,Auto particular
+1612,Perú,29,Femenino,Cajamarca,Selva,2025-07-03,10,298,Auto particular
+1613,Perú,50,Masculino,Trujillo,Sierra,2025-09-15,2,1010,Bus
+1614,Brasil,45,Femenino,Trujillo,Sierra,2025-01-05,14,3537,Avión
+1615,Perú,25,Femenino,Cusco,Costa,2023-11-10,4,2899,Bus
+1616,Brasil,18,Masculino,Arequipa,Costa,2024-10-26,2,1219,Auto particular
+1617,Brasil,54,Femenino,Arequipa,Selva,2023-10-31,4,3225,Tren
+1618,Perú,39,Femenino,Cajamarca,Costa,2024-12-24,3,3728,Auto particular
+1619,Chile,23,Femenino,Arequipa,Costa,2025-05-27,9,4086,Avión
+1620,Chile,38,Femenino,Cusco,Selva,2025-02-22,7,3179,Bus
+1621,Brasil,49,Masculino,Cajamarca,Selva,2024-07-31,14,3540,Tren
+1622,Perú,52,Femenino,Lima,Costa,2025-01-03,13,996,Tren
+1623,Chile,32,Masculino,Arequipa,Sierra,2025-09-06,11,2157,Avión
+1624,Perú,22,Femenino,Arequipa,Costa,2025-07-13,12,3266,Bus
+1625,Perú,63,Femenino,Cajamarca,Sierra,2024-12-13,3,3220,Tren
+1626,Perú,67,Femenino,Trujillo,Sierra,2025-04-25,13,2880,Auto particular
+1627,Argentina,65,Masculino,Arequipa,Sierra,2024-01-17,14,4641,Avión
+1628,Perú,23,Femenino,Cusco,Selva,2025-03-14,8,3148,Tren
+1629,Argentina,42,Femenino,Arequipa,Selva,2025-08-27,9,3931,Avión
+1630,Brasil,63,Masculino,Lima,Selva,2025-06-18,13,1301,Bus
+1631,Chile,57,Masculino,Arequipa,Costa,2024-04-28,7,1237,Bus
+1632,Chile,46,Masculino,Trujillo,Selva,2024-01-01,6,4431,Bus
+1633,Chile,24,Masculino,Arequipa,Selva,2024-01-29,4,991,Auto particular
+1634,Chile,57,Femenino,Cajamarca,Costa,2025-08-25,5,4374,Tren
+1635,Chile,30,Femenino,Arequipa,Costa,2024-05-11,8,1978,Bus
+1636,Chile,55,Femenino,Trujillo,Sierra,2024-07-03,3,1181,Auto particular
+1637,Chile,35,Femenino,Cajamarca,Costa,2025-02-16,2,1465,Bus
+1638,Brasil,19,Masculino,Cusco,Costa,2025-01-13,3,943,Bus
+1639,Perú,25,Femenino,Cajamarca,Selva,2025-02-11,12,2631,Tren
+1640,Ecuador,28,Femenino,Lima,Sierra,2025-01-13,7,574,Auto particular
+1641,Argentina,50,Femenino,Cajamarca,Sierra,2023-10-31,8,1953,Bus
+1642,Ecuador,55,Femenino,Cusco,Costa,2023-11-22,1,4097,Auto particular
+1643,Ecuador,65,Masculino,Arequipa,Selva,2025-08-04,13,2736,Auto particular
+1644,Perú,44,Femenino,Cajamarca,Selva,2025-07-13,7,2191,Bus
+1645,Perú,37,Femenino,Cajamarca,Selva,2025-05-24,9,3128,Bus
+1646,Perú,29,Femenino,Cajamarca,Selva,2024-01-05,12,3646,Avión
+1647,Chile,60,Masculino,Cajamarca,Costa,2025-03-26,13,791,Tren
+1648,Brasil,48,Masculino,Cusco,Selva,2025-01-10,14,4828,Bus
+1649,Chile,44,Femenino,Trujillo,Sierra,2024-03-16,14,2769,Avión
+1650,Brasil,49,Femenino,Trujillo,Sierra,2024-12-21,3,3072,Tren
+1651,Brasil,27,Femenino,Cajamarca,Costa,2024-08-18,3,1376,Bus
+1652,Ecuador,20,Masculino,Cusco,Selva,2025-08-17,8,1535,Auto particular
+1653,Ecuador,62,Femenino,Cusco,Selva,2024-12-06,4,4893,Tren
+1654,Brasil,44,Femenino,Cajamarca,Selva,2025-03-15,14,312,Auto particular
+1655,Brasil,52,Femenino,Lima,Selva,2024-01-07,8,3972,Avión
+1656,Chile,48,Masculino,Cajamarca,Costa,2025-07-03,5,2045,Bus
+1657,Chile,32,Femenino,Lima,Selva,2024-06-05,14,2187,Avión
+1658,Ecuador,33,Femenino,Cajamarca,Costa,2024-10-08,3,2185,Bus
+1659,Perú,30,Masculino,Lima,Selva,2023-12-15,4,3492,Bus
+1660,Brasil,66,Masculino,Lima,Selva,2025-07-31,14,3442,Auto particular
+1661,Chile,52,Femenino,Cajamarca,Sierra,2023-11-13,4,452,Avión
+1662,Ecuador,69,Masculino,Lima,Costa,2025-03-03,8,323,Auto particular
+1663,Chile,28,Femenino,Arequipa,Sierra,2025-05-22,6,1436,Auto particular
+1664,Brasil,38,Masculino,Trujillo,Costa,2025-02-22,7,823,Auto particular
+1665,Brasil,68,Masculino,Cusco,Selva,2025-03-08,9,3356,Avión
+1666,Argentina,28,Femenino,Lima,Selva,2025-08-10,6,3336,Bus
+1667,Perú,47,Femenino,Lima,Costa,2025-05-03,3,3589,Bus
+1668,Argentina,65,Femenino,Cusco,Sierra,2024-02-22,13,3617,Avión
+1669,Ecuador,52,Masculino,Lima,Costa,2025-06-20,3,1855,Bus
+1670,Chile,39,Femenino,Cusco,Costa,2023-10-21,11,1466,Avión
+1671,Ecuador,55,Femenino,Cajamarca,Selva,2024-12-20,3,3145,Avión
+1672,Brasil,48,Femenino,Arequipa,Sierra,2024-05-29,12,1360,Bus
+1673,Argentina,31,Femenino,Arequipa,Costa,2024-08-24,10,2494,Tren
+1674,Argentina,41,Femenino,Trujillo,Sierra,2025-09-14,2,640,Auto particular
+1675,Argentina,67,Masculino,Lima,Sierra,2024-07-11,1,2292,Avión
+1676,Ecuador,66,Femenino,Trujillo,Costa,2025-03-11,11,2905,Avión
+1677,Brasil,49,Femenino,Cajamarca,Sierra,2024-07-25,10,3959,Tren
+1678,Chile,53,Masculino,Arequipa,Selva,2025-03-14,1,753,Avión
+1679,Chile,49,Femenino,Cajamarca,Selva,2025-02-24,4,1312,Avión
+1680,Ecuador,32,Femenino,Cajamarca,Selva,2025-03-25,3,2977,Bus
+1681,Argentina,60,Femenino,Lima,Selva,2025-03-20,5,2033,Bus
+1682,Perú,52,Femenino,Cajamarca,Sierra,2025-06-05,12,1514,Tren
+1683,Ecuador,20,Femenino,Arequipa,Selva,2025-02-15,9,3693,Avión
+1684,Ecuador,33,Masculino,Trujillo,Costa,2025-02-23,12,3338,Auto particular
+1685,Brasil,22,Masculino,Arequipa,Selva,2024-09-28,13,3312,Bus
+1686,Chile,38,Masculino,Lima,Costa,2024-11-15,8,298,Auto particular
+1687,Ecuador,27,Femenino,Arequipa,Costa,2024-07-08,12,4125,Auto particular
+1688,Ecuador,36,Masculino,Cusco,Selva,2025-07-17,9,1679,Tren
+1689,Argentina,42,Femenino,Trujillo,Selva,2025-04-22,13,4596,Tren
+1690,Argentina,21,Femenino,Cusco,Sierra,2025-08-28,5,1422,Avión
+1691,Perú,46,Femenino,Cusco,Costa,2024-01-14,8,4783,Tren
+1692,Brasil,36,Masculino,Lima,Selva,2024-03-11,4,1204,Bus
+1693,Perú,60,Masculino,Cajamarca,Sierra,2024-01-16,5,676,Avión
+1694,Argentina,19,Masculino,Cusco,Selva,2025-04-11,12,1335,Avión
+1695,Chile,27,Femenino,Arequipa,Selva,2023-10-26,3,3056,Auto particular
+1696,Argentina,60,Masculino,Cajamarca,Selva,2025-05-11,5,1905,Auto particular
+1697,Brasil,42,Femenino,Arequipa,Costa,2024-06-02,12,717,Auto particular
+1698,Argentina,37,Masculino,Arequipa,Selva,2023-10-18,3,1420,Avión
+1699,Brasil,65,Masculino,Cajamarca,Sierra,2025-07-02,5,2706,Tren
+1700,Brasil,36,Femenino,Cajamarca,Selva,2024-07-02,11,4525,Tren
+1701,Brasil,40,Femenino,Arequipa,Selva,2025-04-13,14,1391,Tren
+1702,Brasil,41,Masculino,Lima,Sierra,2025-07-17,5,4080,Avión
+1703,Brasil,28,Masculino,Trujillo,Sierra,2024-08-31,6,3443,Avión
+1704,Chile,63,Masculino,Trujillo,Costa,2024-05-15,9,2177,Avión
+1705,Perú,51,Femenino,Lima,Costa,2024-09-23,1,2442,Avión
+1706,Ecuador,45,Femenino,Cajamarca,Costa,2025-07-09,12,3290,Avión
+1707,Perú,22,Masculino,Arequipa,Costa,2024-05-16,10,2087,Tren
+1708,Brasil,22,Masculino,Trujillo,Sierra,2024-11-28,14,4759,Avión
+1709,Chile,68,Femenino,Arequipa,Selva,2024-01-28,6,1173,Tren
+1710,Argentina,38,Masculino,Lima,Selva,2024-06-12,1,265,Avión
+1711,Chile,29,Femenino,Arequipa,Selva,2023-11-23,6,3106,Tren
+1712,Brasil,67,Femenino,Lima,Costa,2024-02-24,2,770,Bus
+1713,Chile,21,Femenino,Cajamarca,Sierra,2023-11-28,8,4092,Bus
+1714,Chile,66,Femenino,Lima,Sierra,2024-10-19,11,507,Tren
+1715,Brasil,59,Femenino,Lima,Sierra,2025-07-02,3,3608,Bus
+1716,Chile,37,Femenino,Trujillo,Selva,2024-08-21,10,3942,Bus
+1717,Ecuador,55,Masculino,Arequipa,Costa,2024-03-26,14,982,Tren
+1718,Ecuador,42,Femenino,Trujillo,Sierra,2025-06-17,6,4416,Avión
+1719,Chile,31,Femenino,Cusco,Costa,2024-08-12,6,965,Avión
+1720,Argentina,28,Masculino,Lima,Sierra,2024-04-02,4,3675,Tren
+1721,Brasil,49,Femenino,Cusco,Costa,2024-12-16,5,972,Auto particular
+1722,Ecuador,28,Masculino,Trujillo,Sierra,2024-01-22,2,4057,Auto particular
+1723,Argentina,35,Femenino,Arequipa,Costa,2024-06-07,10,3385,Bus
+1724,Chile,44,Masculino,Trujillo,Sierra,2024-12-29,10,739,Auto particular
+1725,Argentina,35,Masculino,Arequipa,Sierra,2025-09-09,8,2249,Bus
+1726,Perú,40,Femenino,Arequipa,Costa,2024-06-14,10,3483,Avión
+1727,Ecuador,28,Femenino,Cajamarca,Costa,2025-08-21,7,4875,Tren
+1728,Chile,38,Femenino,Lima,Selva,2025-10-14,10,1863,Avión
+1729,Brasil,61,Femenino,Trujillo,Costa,2024-11-28,6,1247,Tren
+1730,Chile,22,Masculino,Arequipa,Sierra,2025-05-03,7,4036,Auto particular
+1731,Brasil,40,Masculino,Trujillo,Sierra,2025-04-08,12,3639,Avión
+1732,Chile,58,Masculino,Trujillo,Costa,2025-02-22,1,705,Avión
+1733,Argentina,42,Femenino,Arequipa,Selva,2025-06-01,14,3447,Bus
+1734,Argentina,58,Masculino,Cusco,Costa,2024-06-14,14,3700,Tren
+1735,Argentina,27,Femenino,Lima,Sierra,2024-12-04,5,2110,Auto particular
+1736,Perú,39,Femenino,Lima,Sierra,2023-12-16,7,932,Avión
+1737,Brasil,36,Masculino,Cajamarca,Selva,2025-09-15,1,3713,Tren
+1738,Argentina,18,Femenino,Cajamarca,Costa,2024-08-08,2,1771,Auto particular
+1739,Perú,24,Masculino,Cajamarca,Sierra,2024-11-03,9,4809,Avión
+1740,Brasil,21,Femenino,Lima,Sierra,2024-12-23,12,3142,Tren
+1741,Chile,18,Masculino,Cusco,Sierra,2024-08-30,3,4656,Bus
+1742,Perú,32,Femenino,Lima,Costa,2024-08-01,6,2521,Avión
+1743,Ecuador,57,Masculino,Lima,Costa,2025-09-27,7,3535,Tren
+1744,Perú,29,Masculino,Lima,Selva,2024-05-18,9,4822,Auto particular
+1745,Perú,39,Femenino,Lima,Sierra,2024-12-01,5,4574,Auto particular
+1746,Brasil,39,Femenino,Cusco,Sierra,2023-12-29,4,2953,Bus
+1747,Chile,67,Masculino,Cajamarca,Selva,2025-07-05,11,1572,Avión
+1748,Ecuador,64,Femenino,Trujillo,Sierra,2025-06-20,12,1644,Bus
+1749,Argentina,34,Femenino,Cajamarca,Selva,2025-04-29,2,3576,Tren
+1750,Argentina,46,Femenino,Cajamarca,Selva,2025-06-26,3,489,Auto particular
+1751,Perú,63,Masculino,Trujillo,Sierra,2023-12-17,5,2265,Bus
+1752,Brasil,31,Masculino,Lima,Costa,2023-11-12,11,263,Avión
+1753,Brasil,67,Femenino,Cusco,Costa,2024-05-10,13,4145,Tren
+1754,Argentina,37,Femenino,Cusco,Costa,2024-03-17,2,529,Avión
+1755,Ecuador,67,Masculino,Cajamarca,Costa,2024-08-19,13,2163,Bus
+1756,Chile,65,Femenino,Trujillo,Sierra,2024-03-21,4,3288,Auto particular
+1757,Ecuador,50,Masculino,Arequipa,Selva,2024-10-22,1,2690,Auto particular
+1758,Chile,60,Femenino,Lima,Selva,2024-06-13,4,340,Bus
+1759,Argentina,32,Femenino,Cajamarca,Sierra,2023-12-25,7,4739,Avión
+1760,Chile,29,Femenino,Cusco,Costa,2024-01-09,14,2673,Avión
+1761,Brasil,57,Masculino,Trujillo,Selva,2025-07-17,12,4103,Avión
+1762,Perú,37,Masculino,Trujillo,Sierra,2024-02-29,3,649,Avión
+1763,Perú,47,Masculino,Cajamarca,Sierra,2025-06-16,10,2025,Auto particular
+1764,Argentina,55,Masculino,Arequipa,Costa,2025-05-29,8,4646,Avión
+1765,Brasil,20,Femenino,Cusco,Sierra,2023-11-21,6,4894,Bus
+1766,Ecuador,45,Femenino,Cajamarca,Selva,2024-09-21,6,1069,Bus
+1767,Brasil,43,Masculino,Arequipa,Selva,2025-02-25,14,3764,Bus
+1768,Perú,47,Femenino,Trujillo,Sierra,2025-08-09,1,3859,Bus
+1769,Perú,30,Femenino,Lima,Selva,2025-07-01,5,3802,Avión
+1770,Brasil,30,Masculino,Cusco,Sierra,2024-11-03,3,592,Auto particular
+1771,Brasil,19,Femenino,Cusco,Selva,2024-12-13,10,1041,Tren
+1772,Perú,54,Femenino,Arequipa,Costa,2024-09-16,1,2648,Avión
+1773,Ecuador,66,Masculino,Cajamarca,Selva,2025-09-11,8,2991,Tren
+1774,Argentina,55,Femenino,Trujillo,Costa,2024-11-05,7,3153,Auto particular
+1775,Argentina,19,Femenino,Arequipa,Costa,2025-06-05,7,1558,Avión
+1776,Brasil,53,Femenino,Lima,Sierra,2024-08-04,12,1190,Tren
+1777,Argentina,43,Masculino,Lima,Costa,2025-07-16,10,1238,Auto particular
+1778,Perú,28,Masculino,Lima,Selva,2025-07-20,14,227,Tren
+1779,Perú,25,Femenino,Arequipa,Selva,2024-10-08,10,587,Bus
+1780,Brasil,61,Femenino,Trujillo,Costa,2024-03-20,10,1032,Bus
+1781,Brasil,57,Femenino,Cusco,Sierra,2025-05-19,4,449,Auto particular
+1782,Brasil,60,Masculino,Cajamarca,Costa,2024-03-07,13,2227,Auto particular
+1783,Ecuador,39,Masculino,Cusco,Selva,2025-06-09,11,1728,Tren
+1784,Argentina,37,Masculino,Trujillo,Selva,2025-01-16,6,4393,Auto particular
+1785,Brasil,25,Femenino,Cusco,Costa,2025-07-02,13,2038,Bus
+1786,Chile,46,Femenino,Arequipa,Costa,2024-12-07,9,1560,Bus
+1787,Chile,57,Femenino,Lima,Costa,2024-08-30,14,3309,Avión
+1788,Perú,43,Femenino,Trujillo,Selva,2024-04-05,3,1523,Tren
+1789,Argentina,47,Femenino,Trujillo,Selva,2025-05-19,9,2426,Auto particular
+1790,Brasil,34,Masculino,Cusco,Selva,2024-09-07,4,3880,Auto particular
+1791,Chile,37,Femenino,Arequipa,Sierra,2024-03-26,5,1091,Auto particular
+1792,Argentina,69,Femenino,Cusco,Selva,2025-04-16,7,1505,Tren
+1793,Perú,33,Femenino,Cusco,Selva,2025-04-03,6,4748,Bus
+1794,Ecuador,63,Masculino,Trujillo,Sierra,2025-06-26,10,4392,Auto particular
+1795,Argentina,60,Femenino,Cusco,Sierra,2025-03-12,8,461,Auto particular
+1796,Argentina,24,Masculino,Lima,Sierra,2025-02-12,8,2540,Bus
+1797,Ecuador,33,Masculino,Cusco,Sierra,2025-02-09,8,1993,Auto particular
+1798,Argentina,62,Masculino,Lima,Sierra,2025-05-09,3,2496,Avión
+1799,Perú,64,Masculino,Trujillo,Sierra,2025-09-27,14,2492,Bus
+1800,Perú,65,Masculino,Arequipa,Costa,2024-03-22,10,2370,Bus
+1801,Ecuador,44,Femenino,Lima,Costa,2024-07-02,6,524,Bus
+1802,Brasil,40,Femenino,Arequipa,Costa,2024-01-01,7,1185,Avión
+1803,Chile,41,Masculino,Arequipa,Costa,2023-11-22,9,4982,Bus
+1804,Brasil,26,Masculino,Lima,Selva,2024-12-25,10,4052,Tren
+1805,Argentina,52,Masculino,Trujillo,Sierra,2024-04-12,10,1939,Tren
+1806,Chile,68,Femenino,Cajamarca,Selva,2025-02-08,14,2060,Tren
+1807,Ecuador,37,Femenino,Arequipa,Sierra,2024-02-17,12,3337,Bus
+1808,Ecuador,54,Masculino,Arequipa,Sierra,2024-02-26,4,4098,Bus
+1809,Chile,59,Femenino,Trujillo,Selva,2025-03-11,5,1035,Bus
+1810,Perú,34,Femenino,Trujillo,Costa,2025-03-23,8,4354,Avión
+1811,Chile,64,Masculino,Cusco,Selva,2025-06-02,1,2978,Tren
+1812,Argentina,48,Masculino,Trujillo,Selva,2025-03-27,12,1596,Auto particular
+1813,Perú,25,Femenino,Arequipa,Sierra,2023-11-03,6,1876,Auto particular
+1814,Ecuador,32,Femenino,Lima,Sierra,2025-03-28,4,4531,Bus
+1815,Chile,48,Femenino,Cajamarca,Sierra,2024-03-14,5,4513,Avión
+1816,Brasil,47,Masculino,Cusco,Costa,2024-11-22,11,2037,Bus
+1817,Brasil,63,Masculino,Lima,Selva,2024-10-07,5,3921,Auto particular
+1818,Argentina,37,Masculino,Cajamarca,Selva,2025-08-08,2,3872,Tren
+1819,Brasil,56,Femenino,Cajamarca,Costa,2025-09-15,8,3222,Auto particular
+1820,Chile,29,Femenino,Cajamarca,Selva,2024-07-20,2,4884,Tren
+1821,Chile,66,Masculino,Lima,Selva,2024-04-23,4,1871,Tren
+1822,Brasil,34,Femenino,Cusco,Sierra,2025-03-12,12,1116,Avión
+1823,Chile,59,Masculino,Cusco,Costa,2024-06-18,13,1117,Auto particular
+1824,Argentina,47,Femenino,Cajamarca,Sierra,2024-11-05,5,1333,Bus
+1825,Perú,46,Masculino,Lima,Costa,2024-11-25,14,2036,Avión
+1826,Argentina,36,Femenino,Cajamarca,Sierra,2025-03-03,1,2338,Tren
+1827,Argentina,63,Femenino,Trujillo,Selva,2024-09-22,6,4207,Auto particular
+1828,Chile,28,Masculino,Cusco,Costa,2025-09-25,2,2105,Bus
+1829,Perú,51,Masculino,Arequipa,Costa,2024-03-13,14,4189,Avión
+1830,Chile,67,Masculino,Cajamarca,Sierra,2025-01-15,5,3685,Bus
+1831,Ecuador,24,Masculino,Trujillo,Costa,2024-02-21,6,4997,Auto particular
+1832,Chile,61,Masculino,Cusco,Selva,2024-11-03,11,2320,Bus
+1833,Chile,51,Femenino,Lima,Selva,2024-04-08,8,2932,Avión
+1834,Chile,37,Masculino,Cusco,Selva,2025-10-01,9,2969,Bus
+1835,Perú,67,Masculino,Lima,Sierra,2024-01-06,13,1521,Auto particular
+1836,Chile,55,Masculino,Lima,Costa,2023-12-22,12,3916,Avión
+1837,Perú,41,Masculino,Cajamarca,Sierra,2024-02-02,6,3554,Tren
+1838,Brasil,27,Masculino,Cajamarca,Selva,2024-06-26,5,1728,Avión
+1839,Ecuador,49,Femenino,Cusco,Costa,2025-05-08,12,4943,Auto particular
+1840,Perú,69,Masculino,Trujillo,Selva,2025-07-03,4,959,Bus
+1841,Brasil,32,Masculino,Cusco,Costa,2024-02-01,2,3612,Tren
+1842,Perú,54,Masculino,Arequipa,Costa,2025-05-19,2,1557,Tren
+1843,Perú,37,Femenino,Lima,Sierra,2025-05-26,7,2390,Bus
+1844,Ecuador,20,Femenino,Lima,Costa,2025-07-13,5,3681,Auto particular
+1845,Argentina,54,Masculino,Cajamarca,Selva,2024-12-03,7,1148,Avión
+1846,Argentina,57,Masculino,Trujillo,Costa,2024-11-01,13,2279,Auto particular
+1847,Perú,25,Femenino,Cajamarca,Selva,2024-03-20,11,1966,Tren
+1848,Chile,57,Femenino,Arequipa,Sierra,2025-07-17,1,227,Avión
+1849,Brasil,61,Femenino,Cusco,Selva,2024-09-28,1,2670,Avión
+1850,Chile,40,Masculino,Cusco,Costa,2024-11-19,5,2738,Bus
+1851,Chile,57,Masculino,Trujillo,Selva,2025-10-02,2,359,Auto particular
+1852,Perú,28,Femenino,Cajamarca,Selva,2024-11-19,8,3092,Avión
+1853,Perú,63,Masculino,Cajamarca,Costa,2024-06-21,14,4313,Bus
+1854,Perú,25,Femenino,Arequipa,Selva,2025-04-12,3,3922,Auto particular
+1855,Perú,46,Femenino,Cusco,Costa,2025-04-26,1,3931,Tren
+1856,Argentina,47,Femenino,Cajamarca,Sierra,2024-11-02,13,2671,Tren
+1857,Perú,27,Masculino,Trujillo,Selva,2024-04-17,2,1770,Auto particular
+1858,Argentina,56,Femenino,Cusco,Sierra,2025-08-06,10,1036,Avión
+1859,Argentina,45,Femenino,Arequipa,Selva,2023-11-03,10,4138,Avión
+1860,Perú,66,Masculino,Trujillo,Selva,2025-08-11,7,2486,Tren
+1861,Ecuador,53,Femenino,Lima,Sierra,2023-12-06,6,3605,Tren
+1862,Brasil,30,Masculino,Arequipa,Selva,2024-01-01,12,2870,Avión
+1863,Chile,49,Femenino,Trujillo,Selva,2025-07-25,8,4312,Auto particular
+1864,Argentina,53,Masculino,Cajamarca,Sierra,2025-07-09,7,4947,Tren
+1865,Brasil,54,Femenino,Lima,Selva,2023-11-07,14,4555,Avión
+1866,Ecuador,43,Femenino,Arequipa,Costa,2025-04-15,10,1827,Auto particular
+1867,Chile,39,Femenino,Cajamarca,Selva,2024-04-21,13,2066,Bus
+1868,Chile,21,Femenino,Lima,Selva,2024-09-07,8,404,Auto particular
+1869,Argentina,48,Femenino,Cusco,Selva,2024-10-16,3,3779,Avión
+1870,Perú,35,Masculino,Cajamarca,Sierra,2024-08-11,6,3374,Auto particular
+1871,Ecuador,55,Masculino,Trujillo,Costa,2024-05-26,13,991,Avión
+1872,Argentina,41,Femenino,Arequipa,Costa,2024-06-18,7,4292,Tren
+1873,Ecuador,40,Femenino,Lima,Selva,2024-05-02,10,3947,Bus
+1874,Perú,39,Femenino,Cajamarca,Sierra,2025-03-11,11,1305,Tren
+1875,Perú,19,Masculino,Cusco,Sierra,2025-06-28,1,1290,Tren
+1876,Argentina,48,Masculino,Arequipa,Costa,2025-01-04,1,1807,Avión
+1877,Perú,28,Femenino,Arequipa,Sierra,2024-04-20,7,2039,Avión
+1878,Brasil,45,Masculino,Cajamarca,Selva,2025-03-23,13,3597,Avión
+1879,Chile,63,Femenino,Cusco,Selva,2024-05-23,11,266,Avión
+1880,Argentina,49,Femenino,Lima,Sierra,2025-03-30,13,4979,Tren
+1881,Ecuador,22,Femenino,Cajamarca,Selva,2023-11-11,3,1478,Avión
+1882,Brasil,55,Masculino,Lima,Costa,2024-08-08,3,4358,Avión
+1883,Argentina,27,Femenino,Arequipa,Selva,2024-09-18,5,1013,Tren
+1884,Perú,57,Femenino,Lima,Sierra,2025-03-15,11,602,Bus
+1885,Perú,63,Femenino,Cusco,Costa,2025-08-15,6,2202,Bus
+1886,Perú,41,Masculino,Trujillo,Selva,2025-09-10,2,4366,Auto particular
+1887,Perú,52,Masculino,Cusco,Costa,2025-02-06,3,3125,Tren
+1888,Ecuador,61,Masculino,Lima,Sierra,2024-10-23,6,3193,Avión
+1889,Brasil,65,Femenino,Cajamarca,Selva,2024-11-04,3,1286,Auto particular
+1890,Chile,40,Masculino,Arequipa,Selva,2025-08-07,14,4540,Bus
+1891,Ecuador,34,Femenino,Trujillo,Costa,2024-01-21,5,2766,Bus
+1892,Ecuador,18,Masculino,Cajamarca,Selva,2024-01-27,9,4688,Tren
+1893,Chile,48,Femenino,Cajamarca,Selva,2025-09-22,12,971,Avión
+1894,Chile,48,Masculino,Cusco,Selva,2025-06-27,3,3872,Avión
+1895,Perú,59,Femenino,Lima,Selva,2024-04-30,12,3448,Auto particular
+1896,Ecuador,59,Masculino,Cusco,Sierra,2024-12-05,11,1869,Bus
+1897,Argentina,51,Masculino,Lima,Selva,2023-10-28,13,1756,Auto particular
+1898,Chile,26,Masculino,Cusco,Costa,2024-09-07,13,3158,Auto particular
+1899,Chile,39,Femenino,Cajamarca,Sierra,2024-06-22,6,1351,Auto particular
+1900,Brasil,30,Masculino,Arequipa,Costa,2024-08-05,11,1417,Avión
+1901,Argentina,42,Masculino,Lima,Costa,2025-06-28,5,2431,Bus
+1902,Argentina,65,Masculino,Trujillo,Costa,2025-08-19,5,4542,Auto particular
+1903,Chile,35,Masculino,Trujillo,Sierra,2023-12-21,11,4144,Bus
+1904,Perú,68,Femenino,Cajamarca,Sierra,2024-12-12,14,2242,Bus
+1905,Brasil,29,Masculino,Cusco,Sierra,2024-08-22,14,905,Auto particular
+1906,Argentina,57,Femenino,Cusco,Selva,2024-07-04,6,2869,Auto particular
+1907,Chile,34,Femenino,Cajamarca,Costa,2025-03-18,6,2313,Tren
+1908,Argentina,32,Femenino,Trujillo,Sierra,2023-11-11,1,3177,Avión
+1909,Brasil,59,Femenino,Trujillo,Costa,2025-09-03,11,4549,Bus
+1910,Brasil,32,Masculino,Cusco,Sierra,2025-04-22,9,4578,Auto particular
+1911,Ecuador,32,Femenino,Lima,Sierra,2024-06-07,5,622,Auto particular
+1912,Chile,56,Femenino,Arequipa,Sierra,2024-07-16,1,2221,Bus
+1913,Brasil,30,Femenino,Lima,Costa,2025-08-30,8,3993,Auto particular
+1914,Ecuador,34,Femenino,Trujillo,Selva,2024-03-03,7,4331,Tren
+1915,Ecuador,49,Masculino,Lima,Sierra,2024-04-13,7,730,Bus
+1916,Argentina,26,Masculino,Arequipa,Sierra,2024-01-02,14,290,Auto particular
+1917,Argentina,57,Femenino,Lima,Sierra,2024-12-26,5,3572,Bus
+1918,Ecuador,37,Femenino,Lima,Selva,2024-08-29,1,2142,Auto particular
+1919,Argentina,43,Femenino,Lima,Costa,2024-04-12,9,4005,Auto particular
+1920,Brasil,44,Masculino,Lima,Costa,2023-12-08,11,1440,Avión
+1921,Perú,38,Masculino,Cajamarca,Costa,2024-03-30,9,1958,Bus
+1922,Brasil,35,Masculino,Trujillo,Costa,2025-03-28,8,297,Avión
+1923,Ecuador,30,Masculino,Arequipa,Sierra,2025-01-29,5,1679,Auto particular
+1924,Ecuador,33,Masculino,Trujillo,Selva,2025-03-13,14,4826,Bus
+1925,Brasil,26,Femenino,Cajamarca,Sierra,2024-05-01,3,2032,Bus
+1926,Argentina,29,Masculino,Cajamarca,Selva,2025-01-25,8,2785,Tren
+1927,Argentina,61,Masculino,Cajamarca,Costa,2024-07-25,1,3847,Tren
+1928,Ecuador,55,Femenino,Cajamarca,Selva,2024-11-30,3,279,Auto particular
+1929,Chile,36,Masculino,Lima,Sierra,2025-10-13,12,4909,Auto particular
+1930,Argentina,24,Masculino,Trujillo,Sierra,2024-10-18,11,2423,Auto particular
+1931,Brasil,52,Masculino,Cusco,Costa,2024-08-24,7,2769,Auto particular
+1932,Argentina,65,Femenino,Arequipa,Sierra,2023-12-06,14,1972,Tren
+1933,Brasil,35,Masculino,Cajamarca,Sierra,2024-03-10,4,4718,Bus
+1934,Ecuador,33,Femenino,Trujillo,Selva,2024-06-22,7,1323,Avión
+1935,Argentina,56,Femenino,Cajamarca,Sierra,2024-09-20,12,4011,Bus
+1936,Brasil,21,Masculino,Cajamarca,Costa,2025-02-01,11,3674,Bus
+1937,Ecuador,42,Masculino,Cajamarca,Costa,2024-02-08,13,2823,Tren
+1938,Chile,49,Masculino,Cajamarca,Sierra,2024-11-06,14,1603,Bus
+1939,Brasil,57,Masculino,Cajamarca,Costa,2024-05-20,5,2778,Bus
+1940,Chile,30,Femenino,Arequipa,Selva,2024-03-11,6,531,Auto particular
+1941,Chile,62,Masculino,Trujillo,Selva,2024-07-31,14,4948,Avión
+1942,Perú,34,Femenino,Cajamarca,Sierra,2025-06-29,7,3808,Bus
+1943,Argentina,66,Femenino,Cajamarca,Sierra,2025-02-14,13,939,Bus
+1944,Brasil,54,Femenino,Cajamarca,Selva,2024-04-12,10,4806,Avión
+1945,Chile,23,Femenino,Cajamarca,Costa,2024-05-13,12,241,Auto particular
+1946,Perú,36,Femenino,Lima,Sierra,2025-07-17,7,4078,Tren
+1947,Ecuador,30,Masculino,Lima,Sierra,2024-12-07,7,2149,Tren
+1948,Brasil,43,Femenino,Cusco,Costa,2024-11-18,7,3660,Bus
+1949,Chile,31,Femenino,Cajamarca,Sierra,2024-03-31,11,2328,Auto particular
+1950,Argentina,48,Masculino,Cusco,Costa,2023-11-01,13,4697,Tren
+1951,Perú,21,Masculino,Arequipa,Costa,2023-12-21,13,2354,Tren
+1952,Chile,56,Femenino,Cusco,Costa,2025-03-04,7,1437,Tren
+1953,Argentina,25,Femenino,Trujillo,Costa,2025-08-07,3,1966,Tren
+1954,Chile,42,Masculino,Lima,Costa,2024-04-29,12,2041,Tren
+1955,Brasil,30,Femenino,Lima,Selva,2024-08-30,3,705,Bus
+1956,Brasil,49,Masculino,Cajamarca,Costa,2025-07-25,7,2041,Tren
+1957,Brasil,55,Masculino,Cajamarca,Selva,2025-03-01,14,1594,Bus
+1958,Perú,55,Femenino,Arequipa,Costa,2024-01-18,2,456,Avión
+1959,Brasil,45,Masculino,Arequipa,Sierra,2025-01-13,14,1920,Avión
+1960,Argentina,47,Femenino,Trujillo,Selva,2024-03-01,2,1271,Auto particular
+1961,Chile,20,Femenino,Cajamarca,Sierra,2024-04-21,3,1822,Bus
+1962,Ecuador,45,Femenino,Cajamarca,Costa,2024-01-01,14,2266,Auto particular
+1963,Argentina,20,Masculino,Arequipa,Costa,2023-12-27,4,1269,Avión
+1964,Argentina,62,Femenino,Arequipa,Sierra,2024-12-01,6,650,Avión
+1965,Brasil,51,Masculino,Arequipa,Costa,2025-04-05,13,1097,Avión
+1966,Perú,33,Femenino,Lima,Sierra,2024-02-23,8,3928,Avión
+1967,Chile,39,Femenino,Cusco,Costa,2025-04-26,10,281,Tren
+1968,Perú,49,Masculino,Cusco,Costa,2025-07-10,10,936,Avión
+1969,Chile,55,Femenino,Cajamarca,Selva,2024-02-27,7,4374,Tren
+1970,Chile,25,Femenino,Lima,Sierra,2024-08-23,4,4144,Tren
+1971,Perú,25,Masculino,Arequipa,Costa,2024-08-27,2,2407,Auto particular
+1972,Argentina,23,Masculino,Cajamarca,Sierra,2025-05-17,2,4148,Tren
+1973,Chile,31,Masculino,Lima,Selva,2024-07-27,4,2202,Auto particular
+1974,Perú,49,Femenino,Trujillo,Sierra,2023-12-15,6,1891,Tren
+1975,Chile,52,Masculino,Lima,Selva,2024-10-05,3,1379,Tren
+1976,Ecuador,27,Masculino,Cajamarca,Sierra,2024-04-19,6,3135,Avión
+1977,Argentina,20,Femenino,Cusco,Sierra,2024-03-12,5,2715,Bus
+1978,Brasil,29,Masculino,Arequipa,Selva,2025-06-26,5,661,Tren
+1979,Chile,66,Femenino,Trujillo,Costa,2025-04-19,2,3101,Bus
+1980,Ecuador,48,Femenino,Lima,Costa,2024-10-13,8,316,Bus
+1981,Brasil,46,Masculino,Cajamarca,Costa,2024-11-09,5,1854,Bus
+1982,Brasil,22,Femenino,Cajamarca,Sierra,2025-04-18,11,4761,Tren
+1983,Chile,69,Masculino,Arequipa,Sierra,2025-06-12,2,1998,Bus
+1984,Perú,42,Masculino,Cajamarca,Costa,2024-11-20,7,859,Tren
+1985,Chile,58,Masculino,Cajamarca,Sierra,2025-04-20,13,3437,Avión
+1986,Ecuador,48,Masculino,Arequipa,Sierra,2024-04-02,9,2322,Tren
+1987,Brasil,38,Femenino,Trujillo,Costa,2023-11-26,9,4019,Auto particular
+1988,Chile,37,Femenino,Cusco,Selva,2025-10-02,1,3543,Avión
+1989,Perú,56,Masculino,Cusco,Sierra,2025-03-23,7,2750,Bus
+1990,Chile,39,Masculino,Lima,Sierra,2025-09-17,9,1786,Bus
+1991,Argentina,21,Femenino,Trujillo,Sierra,2024-02-19,6,4882,Auto particular
+1992,Perú,30,Masculino,Lima,Sierra,2024-09-28,1,2947,Avión
+1993,Ecuador,62,Femenino,Cusco,Selva,2025-08-15,2,834,Auto particular
+1994,Brasil,59,Masculino,Arequipa,Costa,2025-08-26,4,3082,Bus
+1995,Chile,67,Femenino,Cajamarca,Sierra,2025-03-28,14,3011,Tren
+1996,Perú,66,Femenino,Cusco,Costa,2024-07-01,4,4653,Bus
+1997,Argentina,37,Femenino,Trujillo,Sierra,2025-08-25,2,4215,Auto particular
+1998,Perú,69,Masculino,Cusco,Selva,2024-02-23,8,2939,Tren
+1999,Argentina,30,Masculino,Trujillo,Costa,2025-02-02,2,2084,Tren
+2000,Ecuador,34,Masculino,Trujillo,Selva,2025-07-30,3,1718,Bus
+2001,Brasil,53,Masculino,Trujillo,Sierra,2024-01-28,14,821,Tren
+2002,Ecuador,50,Masculino,Lima,Selva,2023-10-20,4,4777,Avión
+2003,Chile,18,Femenino,Arequipa,Selva,2024-01-01,9,1737,Bus
+2004,Perú,32,Femenino,Cusco,Sierra,2025-07-12,10,2537,Bus
+2005,Argentina,30,Femenino,Arequipa,Sierra,2023-11-11,1,2194,Avión
+2006,Argentina,34,Femenino,Cajamarca,Costa,2024-11-11,8,2270,Bus
+2007,Perú,41,Femenino,Cusco,Sierra,2024-11-23,12,2565,Auto particular
+2008,Perú,25,Femenino,Arequipa,Costa,2025-01-03,14,3045,Auto particular
+2009,Chile,67,Femenino,Arequipa,Selva,2023-12-15,5,3238,Bus
+2010,Ecuador,44,Masculino,Cajamarca,Selva,2024-07-05,7,1054,Avión
+2011,Argentina,62,Femenino,Trujillo,Costa,2023-11-05,8,2928,Tren
+2012,Chile,40,Masculino,Cusco,Sierra,2025-05-29,5,1115,Avión
+2013,Ecuador,63,Femenino,Cusco,Sierra,2025-10-02,8,331,Auto particular
+2014,Chile,25,Femenino,Cajamarca,Selva,2024-03-13,10,1316,Bus
+2015,Argentina,25,Masculino,Trujillo,Costa,2024-09-19,11,3793,Avión
+2016,Perú,43,Femenino,Cusco,Selva,2025-07-14,8,1060,Tren
+2017,Perú,64,Masculino,Cusco,Selva,2023-12-15,9,493,Tren
+2018,Ecuador,30,Femenino,Cusco,Sierra,2025-08-13,2,2888,Tren
+2019,Brasil,56,Masculino,Trujillo,Costa,2023-12-17,3,1199,Tren
+2020,Ecuador,54,Femenino,Cajamarca,Selva,2025-03-14,1,2496,Avión
+2021,Brasil,66,Masculino,Cusco,Sierra,2024-10-03,4,3885,Tren
+2022,Chile,45,Masculino,Arequipa,Selva,2025-09-24,5,486,Auto particular
+2023,Chile,42,Femenino,Trujillo,Selva,2024-06-20,11,649,Tren
+2024,Argentina,33,Femenino,Lima,Sierra,2025-05-16,1,2538,Auto particular
+2025,Brasil,19,Masculino,Cajamarca,Sierra,2023-12-22,8,3440,Avión
+2026,Argentina,35,Femenino,Arequipa,Costa,2024-01-26,2,2903,Auto particular
+2027,Perú,34,Masculino,Cusco,Selva,2023-11-28,1,3316,Avión
+2028,Brasil,47,Femenino,Lima,Costa,2024-07-28,2,4771,Tren
+2029,Ecuador,56,Masculino,Cajamarca,Sierra,2023-10-25,13,452,Bus
+2030,Perú,30,Femenino,Trujillo,Sierra,2025-09-23,5,1619,Auto particular
+2031,Perú,49,Masculino,Lima,Selva,2024-11-13,9,2536,Auto particular
+2032,Ecuador,67,Femenino,Lima,Costa,2023-11-02,9,1435,Bus
+2033,Perú,46,Masculino,Arequipa,Costa,2025-03-23,2,1199,Avión
+2034,Brasil,63,Masculino,Cajamarca,Selva,2024-11-25,2,3960,Avión
+2035,Argentina,47,Femenino,Arequipa,Selva,2024-06-12,3,4316,Tren
+2036,Perú,35,Femenino,Arequipa,Costa,2024-04-30,7,4611,Auto particular
+2037,Brasil,30,Masculino,Cusco,Sierra,2023-11-23,11,2811,Avión
+2038,Chile,60,Masculino,Trujillo,Sierra,2024-10-29,3,1646,Tren
+2039,Brasil,38,Masculino,Lima,Selva,2024-08-13,1,2370,Avión
+2040,Argentina,47,Masculino,Cajamarca,Costa,2024-04-16,14,3121,Bus
+2041,Brasil,38,Femenino,Trujillo,Costa,2024-06-28,14,3883,Bus
+2042,Ecuador,65,Masculino,Trujillo,Costa,2024-09-05,14,2461,Bus
+2043,Argentina,34,Masculino,Cajamarca,Sierra,2025-06-01,6,2145,Tren
+2044,Chile,57,Masculino,Trujillo,Sierra,2024-07-09,3,2053,Auto particular
+2045,Ecuador,36,Femenino,Cusco,Costa,2024-04-01,1,799,Bus
+2046,Brasil,69,Masculino,Trujillo,Costa,2024-08-10,14,4335,Bus
+2047,Argentina,32,Femenino,Cusco,Selva,2024-06-07,13,3603,Avión
+2048,Chile,26,Femenino,Lima,Selva,2025-02-13,4,3190,Bus
+2049,Ecuador,69,Femenino,Lima,Costa,2024-02-02,13,4943,Auto particular
+2050,Chile,27,Femenino,Arequipa,Costa,2024-07-20,1,4477,Tren
+2051,Brasil,61,Femenino,Cusco,Sierra,2023-12-12,1,4560,Bus
+2052,Chile,48,Femenino,Lima,Costa,2024-12-19,12,3018,Tren
+2053,Perú,40,Femenino,Trujillo,Selva,2024-10-17,2,1062,Tren
+2054,Ecuador,69,Masculino,Cajamarca,Sierra,2024-09-19,10,4727,Auto particular
+2055,Chile,47,Masculino,Cajamarca,Selva,2024-11-20,8,4255,Avión
+2056,Brasil,50,Femenino,Cusco,Selva,2024-07-28,2,1419,Avión
+2057,Brasil,69,Masculino,Arequipa,Sierra,2025-06-16,11,3995,Tren
+2058,Chile,26,Masculino,Trujillo,Selva,2024-04-11,2,4804,Bus
+2059,Brasil,64,Femenino,Cusco,Costa,2025-05-22,11,4742,Tren
+2060,Argentina,18,Masculino,Cajamarca,Selva,2023-11-08,11,727,Avión
+2061,Argentina,61,Femenino,Cusco,Sierra,2025-03-31,10,3122,Bus
+2062,Argentina,52,Masculino,Trujillo,Sierra,2025-01-21,10,3404,Avión
+2063,Perú,28,Femenino,Lima,Sierra,2024-07-19,8,1362,Auto particular
+2064,Chile,51,Femenino,Trujillo,Selva,2024-12-29,12,4964,Avión
+2065,Perú,33,Masculino,Lima,Costa,2024-07-14,6,3764,Bus
+2066,Brasil,26,Masculino,Lima,Sierra,2024-06-07,12,1046,Bus
+2067,Perú,49,Femenino,Lima,Costa,2024-04-09,11,2317,Tren
+2068,Brasil,32,Femenino,Cusco,Sierra,2025-05-02,4,3286,Bus
+2069,Brasil,29,Femenino,Cajamarca,Costa,2023-10-28,3,1970,Auto particular
+2070,Ecuador,50,Masculino,Cusco,Costa,2023-12-27,1,3483,Avión
+2071,Argentina,62,Masculino,Cajamarca,Costa,2025-01-24,11,2025,Tren
+2072,Brasil,31,Masculino,Trujillo,Sierra,2023-11-14,3,3523,Tren
+2073,Ecuador,25,Masculino,Arequipa,Selva,2024-11-19,12,645,Bus
+2074,Argentina,25,Femenino,Trujillo,Selva,2024-08-07,14,1225,Auto particular
+2075,Brasil,44,Femenino,Cusco,Selva,2024-04-19,9,1971,Tren
+2076,Brasil,29,Femenino,Cusco,Costa,2024-12-22,5,1559,Auto particular
+2077,Perú,18,Femenino,Cajamarca,Sierra,2025-07-11,13,218,Auto particular
+2078,Perú,60,Masculino,Cusco,Costa,2024-03-09,6,760,Avión
+2079,Argentina,57,Femenino,Lima,Sierra,2025-07-01,5,671,Avión
+2080,Brasil,59,Femenino,Cusco,Costa,2023-10-30,1,227,Avión
+2081,Chile,68,Masculino,Cajamarca,Sierra,2024-08-18,10,759,Auto particular
+2082,Perú,28,Masculino,Cajamarca,Sierra,2024-11-15,1,2855,Avión
+2083,Argentina,56,Femenino,Lima,Sierra,2025-02-27,4,3436,Tren
+2084,Brasil,60,Masculino,Cajamarca,Costa,2024-11-13,3,4753,Tren
+2085,Brasil,48,Femenino,Arequipa,Selva,2025-09-25,11,1144,Bus
+2086,Chile,34,Masculino,Trujillo,Costa,2025-01-23,8,4148,Auto particular
+2087,Argentina,50,Masculino,Cusco,Costa,2023-12-18,12,3856,Avión
+2088,Brasil,49,Femenino,Arequipa,Sierra,2025-08-17,12,3263,Tren
+2089,Perú,46,Masculino,Cusco,Sierra,2024-01-27,7,2179,Auto particular
+2090,Chile,38,Femenino,Arequipa,Selva,2024-02-08,11,2916,Auto particular
+2091,Argentina,38,Masculino,Cusco,Selva,2024-05-08,7,1015,Avión
+2092,Chile,57,Masculino,Lima,Sierra,2025-03-12,8,2526,Auto particular
+2093,Perú,40,Masculino,Cajamarca,Selva,2024-03-25,14,2530,Avión
+2094,Argentina,23,Masculino,Cajamarca,Selva,2024-01-28,10,1202,Avión
+2095,Chile,39,Masculino,Lima,Sierra,2024-02-29,7,1742,Avión
+2096,Ecuador,67,Femenino,Arequipa,Costa,2024-10-17,10,4404,Auto particular
+2097,Perú,55,Masculino,Trujillo,Selva,2025-06-03,2,1429,Auto particular
+2098,Perú,54,Femenino,Arequipa,Sierra,2024-05-04,4,3505,Avión
+2099,Perú,62,Masculino,Cajamarca,Selva,2024-08-04,11,2729,Auto particular
+2100,Ecuador,68,Femenino,Trujillo,Selva,2024-07-21,6,1630,Avión
+2101,Ecuador,25,Masculino,Cusco,Sierra,2024-01-04,3,4112,Bus
+2102,Brasil,58,Femenino,Trujillo,Selva,2025-04-20,3,1732,Auto particular
+2103,Chile,66,Femenino,Arequipa,Selva,2024-01-07,6,2092,Auto particular
+2104,Brasil,52,Masculino,Lima,Selva,2025-02-13,1,3324,Bus
+2105,Chile,68,Masculino,Cusco,Costa,2024-10-21,14,1621,Bus
+2106,Ecuador,28,Masculino,Arequipa,Costa,2024-12-03,1,590,Bus
+2107,Ecuador,41,Femenino,Cusco,Selva,2025-05-31,5,3018,Avión
+2108,Brasil,66,Femenino,Trujillo,Sierra,2024-06-27,1,2069,Avión
+2109,Argentina,38,Masculino,Cajamarca,Selva,2025-09-17,10,3160,Tren
+2110,Brasil,68,Masculino,Arequipa,Selva,2025-05-21,8,1395,Bus
+2111,Chile,19,Femenino,Lima,Costa,2025-02-13,2,2805,Tren
+2112,Brasil,57,Femenino,Trujillo,Costa,2025-03-16,6,1057,Avión
+2113,Perú,36,Masculino,Arequipa,Costa,2024-12-17,10,3427,Auto particular
+2114,Chile,56,Femenino,Lima,Selva,2024-05-23,10,1716,Bus
+2115,Chile,45,Masculino,Arequipa,Selva,2024-03-23,5,1353,Auto particular
+2116,Argentina,34,Masculino,Trujillo,Sierra,2024-12-30,10,1042,Avión
+2117,Ecuador,23,Masculino,Arequipa,Selva,2025-05-02,12,1882,Bus
+2118,Chile,36,Femenino,Cusco,Selva,2024-12-16,12,494,Tren
+2119,Ecuador,55,Femenino,Trujillo,Costa,2024-07-12,4,844,Tren
+2120,Brasil,45,Femenino,Arequipa,Costa,2024-05-17,1,3833,Avión
+2121,Perú,19,Femenino,Cajamarca,Costa,2025-08-12,14,2335,Auto particular
+2122,Argentina,55,Masculino,Arequipa,Costa,2025-01-19,14,310,Avión
+2123,Ecuador,54,Femenino,Cusco,Costa,2024-11-19,3,783,Auto particular
+2124,Chile,68,Masculino,Lima,Sierra,2025-05-26,13,3425,Avión
+2125,Ecuador,69,Masculino,Lima,Sierra,2024-01-29,12,1686,Tren
+2126,Chile,21,Masculino,Lima,Sierra,2024-04-21,4,1848,Auto particular
+2127,Ecuador,39,Femenino,Cajamarca,Costa,2025-07-21,2,2581,Avión
+2128,Chile,43,Masculino,Cusco,Costa,2024-05-22,12,305,Bus
+2129,Brasil,66,Masculino,Trujillo,Costa,2024-07-23,2,3753,Tren
+2130,Chile,60,Femenino,Lima,Sierra,2024-03-26,2,1894,Tren
+2131,Chile,53,Masculino,Cusco,Costa,2023-11-22,11,1933,Bus
+2132,Perú,30,Femenino,Arequipa,Sierra,2024-12-13,1,581,Avión
+2133,Chile,69,Femenino,Cajamarca,Costa,2024-01-29,10,2936,Auto particular
+2134,Perú,49,Femenino,Cusco,Selva,2025-01-10,2,4556,Tren
+2135,Argentina,34,Masculino,Cusco,Sierra,2024-11-01,6,1516,Avión
+2136,Perú,58,Femenino,Trujillo,Selva,2025-09-23,3,2902,Bus
+2137,Brasil,53,Femenino,Cusco,Sierra,2024-02-20,10,4274,Auto particular
+2138,Perú,63,Femenino,Trujillo,Costa,2024-06-22,5,1106,Avión
+2139,Argentina,36,Femenino,Cajamarca,Costa,2025-02-07,1,862,Avión
+2140,Brasil,52,Masculino,Cajamarca,Selva,2025-01-01,8,662,Tren
+2141,Ecuador,63,Femenino,Arequipa,Costa,2024-03-30,13,3102,Tren
+2142,Ecuador,57,Masculino,Trujillo,Sierra,2024-02-19,4,4880,Auto particular
+2143,Perú,45,Femenino,Trujillo,Costa,2025-09-11,9,1142,Avión
+2144,Perú,18,Masculino,Lima,Costa,2023-11-05,4,357,Bus
+2145,Argentina,59,Femenino,Lima,Sierra,2025-06-12,14,3509,Bus
+2146,Argentina,35,Masculino,Arequipa,Selva,2024-12-10,2,1526,Auto particular
+2147,Chile,65,Femenino,Cajamarca,Selva,2024-01-06,3,2917,Avión
+2148,Argentina,57,Masculino,Lima,Costa,2024-12-30,5,2868,Tren
+2149,Chile,50,Masculino,Cusco,Sierra,2025-07-31,12,2768,Avión
+2150,Brasil,29,Masculino,Cajamarca,Selva,2024-10-02,10,3592,Tren
+2151,Perú,25,Femenino,Cusco,Selva,2025-07-23,13,2306,Bus
+2152,Brasil,41,Masculino,Trujillo,Costa,2025-09-17,13,4999,Auto particular
+2153,Argentina,33,Masculino,Cajamarca,Sierra,2024-09-28,14,847,Auto particular
+2154,Brasil,67,Masculino,Arequipa,Selva,2024-06-08,6,3522,Auto particular
+2155,Brasil,21,Masculino,Trujillo,Costa,2023-11-10,7,3138,Tren
+2156,Brasil,55,Femenino,Trujillo,Costa,2025-04-01,4,2683,Bus
+2157,Argentina,61,Masculino,Cusco,Costa,2024-12-25,7,4441,Bus
+2158,Brasil,44,Masculino,Trujillo,Costa,2025-03-12,10,3106,Auto particular
+2159,Chile,26,Masculino,Lima,Selva,2024-04-24,3,3225,Auto particular
+2160,Argentina,64,Femenino,Cajamarca,Sierra,2024-05-25,7,1575,Tren
+2161,Brasil,33,Masculino,Lima,Costa,2024-11-01,4,2023,Tren
+2162,Argentina,29,Masculino,Cusco,Costa,2024-03-11,13,444,Avión
+2163,Ecuador,48,Masculino,Cusco,Selva,2025-07-07,13,2548,Tren
+2164,Chile,41,Masculino,Cajamarca,Costa,2025-04-26,8,1067,Avión
+2165,Brasil,31,Femenino,Trujillo,Costa,2024-08-28,9,3061,Auto particular
+2166,Ecuador,62,Masculino,Arequipa,Sierra,2024-01-20,7,679,Bus
+2167,Ecuador,42,Masculino,Cusco,Costa,2025-06-02,8,2662,Tren
+2168,Argentina,51,Femenino,Cajamarca,Selva,2024-10-28,8,2135,Bus
+2169,Ecuador,20,Femenino,Arequipa,Sierra,2025-07-29,2,3573,Tren
+2170,Chile,41,Femenino,Trujillo,Selva,2025-05-19,9,3221,Tren
+2171,Chile,59,Masculino,Cusco,Sierra,2024-01-04,6,3392,Avión
+2172,Perú,26,Femenino,Cajamarca,Sierra,2024-03-16,11,287,Tren
+2173,Chile,43,Masculino,Cajamarca,Costa,2024-03-01,4,1440,Auto particular
+2174,Ecuador,37,Femenino,Cajamarca,Costa,2023-12-23,5,772,Bus
+2175,Chile,57,Masculino,Cusco,Costa,2024-08-25,10,1013,Tren
+2176,Argentina,27,Femenino,Arequipa,Selva,2024-11-05,5,378,Bus
+2177,Perú,36,Masculino,Cajamarca,Costa,2024-05-28,7,1925,Bus
+2178,Ecuador,20,Femenino,Trujillo,Costa,2024-05-29,14,362,Bus
+2179,Perú,41,Masculino,Cajamarca,Sierra,2025-08-16,9,2840,Tren
+2180,Ecuador,22,Masculino,Arequipa,Costa,2024-04-21,7,1205,Avión
+2181,Argentina,20,Masculino,Cusco,Costa,2023-12-20,9,2548,Bus
+2182,Perú,44,Masculino,Cajamarca,Costa,2024-05-26,4,2621,Bus
+2183,Brasil,33,Masculino,Cajamarca,Costa,2024-06-13,10,2955,Tren
+2184,Ecuador,66,Masculino,Trujillo,Sierra,2025-09-30,14,4498,Tren
+2185,Brasil,32,Masculino,Trujillo,Costa,2025-07-14,10,4342,Auto particular
+2186,Perú,52,Masculino,Cajamarca,Sierra,2024-11-15,4,4758,Auto particular
+2187,Brasil,29,Femenino,Cajamarca,Selva,2024-05-17,6,3941,Avión
+2188,Brasil,58,Masculino,Trujillo,Costa,2025-02-05,8,4703,Avión
+2189,Perú,61,Masculino,Arequipa,Costa,2024-06-09,14,1417,Avión
+2190,Argentina,43,Femenino,Lima,Costa,2024-11-03,9,2674,Avión
+2191,Brasil,64,Masculino,Lima,Sierra,2024-02-18,1,1129,Bus
+2192,Brasil,51,Femenino,Cajamarca,Costa,2024-03-01,1,516,Tren
+2193,Argentina,40,Masculino,Trujillo,Costa,2024-10-30,13,1702,Auto particular
+2194,Brasil,48,Femenino,Cusco,Selva,2024-03-21,8,620,Bus
+2195,Brasil,67,Femenino,Cusco,Sierra,2024-12-18,11,4558,Tren
+2196,Brasil,37,Masculino,Lima,Sierra,2025-08-21,7,1649,Tren
+2197,Chile,29,Femenino,Arequipa,Selva,2024-12-25,9,627,Bus
+2198,Argentina,40,Masculino,Lima,Sierra,2024-04-27,11,596,Bus
+2199,Brasil,21,Masculino,Cajamarca,Costa,2024-01-15,3,995,Auto particular
+2200,Argentina,40,Masculino,Arequipa,Costa,2025-04-24,10,306,Avión
+2201,Ecuador,65,Masculino,Cusco,Selva,2025-08-03,12,4249,Avión
+2202,Ecuador,65,Femenino,Trujillo,Sierra,2024-04-03,5,297,Auto particular
+2203,Brasil,18,Masculino,Trujillo,Sierra,2025-10-13,3,2103,Auto particular
+2204,Argentina,42,Femenino,Cajamarca,Sierra,2024-07-18,5,3770,Avión
+2205,Argentina,19,Femenino,Lima,Selva,2024-07-20,10,3501,Bus
+2206,Argentina,47,Masculino,Cajamarca,Costa,2025-09-15,1,242,Avión
+2207,Chile,20,Masculino,Trujillo,Selva,2024-11-07,14,1777,Tren
+2208,Ecuador,38,Masculino,Cusco,Costa,2024-02-29,11,4390,Tren
+2209,Argentina,42,Masculino,Trujillo,Selva,2023-12-02,4,4483,Auto particular
+2210,Argentina,37,Femenino,Arequipa,Costa,2023-11-02,6,584,Avión
+2211,Chile,66,Masculino,Trujillo,Sierra,2025-09-26,2,3671,Avión
+2212,Chile,69,Femenino,Trujillo,Sierra,2024-06-26,13,3777,Tren
+2213,Argentina,39,Masculino,Arequipa,Sierra,2025-08-18,7,3438,Avión
+2214,Perú,38,Masculino,Lima,Selva,2025-08-27,8,1896,Auto particular
+2215,Argentina,50,Masculino,Trujillo,Selva,2025-09-06,1,2334,Auto particular
+2216,Argentina,69,Masculino,Cajamarca,Selva,2023-11-21,13,4092,Tren
+2217,Chile,55,Femenino,Trujillo,Sierra,2024-10-29,4,2736,Avión
+2218,Chile,32,Femenino,Cajamarca,Costa,2025-06-13,11,4521,Avión
+2219,Argentina,63,Masculino,Arequipa,Sierra,2024-11-19,4,2592,Tren
+2220,Argentina,69,Femenino,Trujillo,Sierra,2023-10-30,13,4813,Bus
+2221,Argentina,32,Femenino,Arequipa,Costa,2025-04-24,5,4015,Bus
+2222,Chile,63,Masculino,Arequipa,Costa,2025-02-01,14,495,Avión
+2223,Argentina,42,Masculino,Lima,Costa,2025-06-25,12,613,Auto particular
+2224,Argentina,38,Femenino,Trujillo,Costa,2024-10-08,12,2195,Bus
+2225,Brasil,41,Femenino,Cajamarca,Sierra,2025-03-02,4,203,Avión
+2226,Perú,22,Femenino,Cajamarca,Selva,2023-12-27,9,377,Bus
+2227,Ecuador,23,Femenino,Trujillo,Sierra,2024-03-09,7,945,Tren
+2228,Perú,66,Masculino,Lima,Costa,2025-09-14,13,4554,Bus
+2229,Brasil,60,Masculino,Lima,Selva,2024-05-12,2,851,Bus
+2230,Ecuador,65,Femenino,Lima,Selva,2024-07-06,1,4089,Tren
+2231,Argentina,61,Masculino,Cajamarca,Sierra,2025-09-14,9,3471,Auto particular
+2232,Brasil,64,Femenino,Arequipa,Sierra,2023-12-28,1,2682,Avión
+2233,Argentina,40,Femenino,Lima,Sierra,2024-10-11,6,489,Auto particular
+2234,Chile,21,Masculino,Cajamarca,Selva,2025-08-17,2,1002,Auto particular
+2235,Brasil,44,Femenino,Cajamarca,Selva,2025-04-02,4,2730,Bus
+2236,Chile,35,Femenino,Arequipa,Selva,2024-01-29,6,433,Avión
+2237,Brasil,38,Masculino,Trujillo,Costa,2024-04-05,5,607,Bus
+2238,Brasil,45,Masculino,Trujillo,Costa,2024-05-27,11,893,Tren
+2239,Chile,52,Femenino,Lima,Sierra,2025-07-16,6,1369,Auto particular
+2240,Ecuador,39,Femenino,Lima,Selva,2025-01-03,3,4857,Auto particular
+2241,Perú,57,Masculino,Arequipa,Sierra,2025-04-23,5,2677,Tren
+2242,Argentina,40,Femenino,Lima,Selva,2024-03-08,2,631,Avión
+2243,Brasil,20,Femenino,Arequipa,Sierra,2023-12-15,7,2744,Auto particular
+2244,Argentina,57,Masculino,Cajamarca,Costa,2024-10-14,3,1182,Auto particular
+2245,Chile,67,Masculino,Lima,Selva,2024-12-23,1,3360,Avión
+2246,Argentina,27,Masculino,Cajamarca,Costa,2024-11-03,14,3244,Bus
+2247,Chile,42,Masculino,Cusco,Selva,2025-01-10,8,4124,Tren
+2248,Argentina,69,Masculino,Arequipa,Sierra,2025-06-13,8,3512,Avión
+2249,Perú,66,Masculino,Cusco,Selva,2024-04-29,3,4518,Tren
+2250,Perú,25,Femenino,Lima,Costa,2024-09-13,13,1888,Tren
+2251,Perú,28,Femenino,Cajamarca,Selva,2024-08-26,7,667,Auto particular
+2252,Perú,22,Masculino,Lima,Sierra,2024-03-07,9,2816,Avión
+2253,Perú,62,Masculino,Cusco,Selva,2024-12-23,8,1545,Tren
+2254,Perú,54,Femenino,Lima,Costa,2024-09-29,3,2622,Bus
+2255,Chile,62,Femenino,Trujillo,Sierra,2025-09-05,13,4707,Tren
+2256,Brasil,55,Femenino,Cusco,Costa,2025-04-12,2,4921,Auto particular
+2257,Argentina,46,Masculino,Lima,Selva,2025-08-14,13,1211,Bus
+2258,Perú,22,Masculino,Cajamarca,Costa,2025-01-25,10,1877,Bus
+2259,Chile,26,Femenino,Lima,Selva,2024-06-20,7,3897,Avión
+2260,Chile,65,Masculino,Cajamarca,Sierra,2024-12-08,7,4266,Bus
+2261,Chile,19,Masculino,Trujillo,Costa,2024-06-20,9,2092,Avión
+2262,Brasil,18,Masculino,Lima,Costa,2025-07-01,5,3069,Avión
+2263,Argentina,57,Femenino,Trujillo,Selva,2024-02-16,4,4550,Bus
+2264,Brasil,68,Femenino,Cusco,Costa,2024-02-29,8,1686,Avión
+2265,Ecuador,47,Masculino,Cajamarca,Costa,2024-05-01,14,3539,Avión
+2266,Chile,28,Masculino,Cusco,Sierra,2024-09-29,4,1616,Bus
+2267,Ecuador,45,Masculino,Cajamarca,Selva,2024-08-10,4,3046,Auto particular
+2268,Perú,61,Masculino,Trujillo,Selva,2025-05-09,12,1557,Tren
+2269,Perú,29,Masculino,Arequipa,Sierra,2025-02-11,14,4260,Avión
+2270,Brasil,56,Femenino,Lima,Sierra,2025-03-18,12,4860,Avión
+2271,Argentina,43,Masculino,Trujillo,Selva,2024-03-28,2,1591,Bus
+2272,Ecuador,30,Masculino,Cajamarca,Sierra,2025-02-24,13,1778,Tren
+2273,Argentina,25,Masculino,Cajamarca,Sierra,2025-10-02,1,3949,Tren
+2274,Brasil,45,Femenino,Cajamarca,Sierra,2025-04-18,4,3825,Avión
+2275,Perú,47,Femenino,Cajamarca,Selva,2024-02-15,7,2703,Bus
+2276,Argentina,26,Masculino,Lima,Sierra,2024-07-18,12,3337,Auto particular
+2277,Argentina,56,Femenino,Cusco,Costa,2025-06-25,9,3109,Tren
+2278,Perú,48,Femenino,Arequipa,Costa,2024-04-07,9,2864,Auto particular
+2279,Ecuador,38,Femenino,Lima,Selva,2025-02-26,12,599,Bus
+2280,Perú,64,Femenino,Cajamarca,Sierra,2024-07-09,10,4582,Auto particular
+2281,Argentina,51,Femenino,Lima,Costa,2025-08-24,1,4157,Bus
+2282,Ecuador,48,Femenino,Trujillo,Selva,2025-02-08,5,2433,Avión
+2283,Ecuador,69,Masculino,Cajamarca,Costa,2024-02-28,7,1739,Auto particular
+2284,Perú,42,Femenino,Arequipa,Sierra,2025-05-02,13,436,Avión
+2285,Argentina,29,Femenino,Cajamarca,Selva,2025-08-10,7,1127,Avión
+2286,Brasil,18,Masculino,Arequipa,Costa,2024-09-29,10,4709,Bus
+2287,Argentina,39,Masculino,Arequipa,Selva,2024-05-02,6,619,Auto particular
+2288,Chile,57,Masculino,Cusco,Costa,2024-09-29,11,4324,Tren
+2289,Brasil,54,Masculino,Cusco,Costa,2024-09-05,10,2595,Auto particular
+2290,Ecuador,64,Femenino,Lima,Sierra,2025-07-31,4,860,Tren
+2291,Brasil,18,Femenino,Lima,Sierra,2023-10-29,3,2823,Avión
+2292,Ecuador,18,Femenino,Arequipa,Costa,2024-03-16,12,4150,Avión
+2293,Ecuador,59,Femenino,Cajamarca,Selva,2023-11-23,13,649,Bus
+2294,Brasil,59,Masculino,Trujillo,Selva,2024-06-18,9,579,Tren
+2295,Ecuador,38,Femenino,Trujillo,Sierra,2025-02-04,12,1450,Auto particular
+2296,Ecuador,32,Femenino,Cajamarca,Costa,2025-07-03,13,2659,Bus
+2297,Chile,34,Masculino,Cajamarca,Sierra,2025-04-13,10,3198,Bus
+2298,Argentina,39,Femenino,Cusco,Costa,2024-08-23,4,4651,Bus
+2299,Argentina,55,Femenino,Trujillo,Costa,2025-04-08,8,2501,Auto particular
+2300,Chile,52,Femenino,Arequipa,Sierra,2024-06-28,13,926,Bus
+2301,Brasil,62,Femenino,Lima,Selva,2025-01-05,1,1667,Auto particular
+2302,Perú,33,Masculino,Cusco,Sierra,2023-11-22,7,2928,Bus
+2303,Perú,25,Masculino,Trujillo,Costa,2024-08-02,12,3352,Tren
+2304,Perú,64,Masculino,Cajamarca,Sierra,2024-08-08,6,3720,Avión
+2305,Chile,34,Masculino,Trujillo,Selva,2025-05-02,13,3554,Tren
+2306,Chile,34,Masculino,Arequipa,Selva,2024-05-03,12,615,Tren
+2307,Ecuador,43,Femenino,Cusco,Costa,2023-12-15,1,799,Bus
+2308,Perú,30,Femenino,Cajamarca,Sierra,2024-03-14,4,3274,Tren
+2309,Brasil,34,Masculino,Arequipa,Selva,2024-02-23,12,4374,Tren
+2310,Brasil,55,Masculino,Lima,Sierra,2024-12-06,14,1767,Tren
+2311,Perú,34,Masculino,Cusco,Selva,2024-05-07,5,1294,Bus
+2312,Perú,65,Femenino,Arequipa,Costa,2024-11-08,11,3143,Auto particular
+2313,Perú,31,Masculino,Arequipa,Costa,2024-07-02,8,4353,Avión
+2314,Chile,62,Femenino,Cajamarca,Sierra,2024-05-08,4,1647,Avión
+2315,Chile,23,Femenino,Lima,Costa,2023-12-06,3,1692,Auto particular
+2316,Chile,52,Femenino,Arequipa,Selva,2025-07-22,2,2871,Auto particular
+2317,Argentina,63,Femenino,Cusco,Costa,2025-05-29,4,1658,Tren
+2318,Brasil,31,Masculino,Arequipa,Selva,2025-01-30,11,1408,Avión
+2319,Brasil,64,Femenino,Trujillo,Selva,2025-09-15,10,2412,Auto particular
+2320,Ecuador,25,Femenino,Cusco,Costa,2025-05-12,14,1554,Tren
+2321,Chile,32,Masculino,Cusco,Selva,2025-06-03,13,412,Avión
+2322,Argentina,44,Femenino,Arequipa,Selva,2024-12-28,4,4094,Bus
+2323,Argentina,30,Femenino,Cajamarca,Sierra,2024-09-15,13,4802,Bus
+2324,Brasil,66,Femenino,Cusco,Sierra,2024-08-06,10,3163,Avión
+2325,Chile,48,Masculino,Trujillo,Sierra,2024-09-15,5,3048,Avión
+2326,Ecuador,52,Femenino,Cajamarca,Costa,2024-05-16,13,3242,Bus
+2327,Chile,23,Femenino,Cajamarca,Sierra,2025-09-27,7,3234,Bus
+2328,Perú,22,Masculino,Cajamarca,Selva,2024-12-07,9,1932,Avión
+2329,Chile,39,Masculino,Cusco,Costa,2025-08-16,2,3281,Tren
+2330,Perú,66,Femenino,Cajamarca,Costa,2023-11-30,5,1470,Auto particular
+2331,Perú,40,Femenino,Arequipa,Costa,2024-10-20,11,1729,Auto particular
+2332,Ecuador,42,Masculino,Cajamarca,Costa,2023-11-21,10,1281,Avión
+2333,Brasil,51,Femenino,Trujillo,Selva,2023-12-22,9,3731,Auto particular
+2334,Chile,43,Masculino,Lima,Selva,2024-06-05,12,1351,Bus
+2335,Perú,64,Femenino,Trujillo,Sierra,2025-03-06,14,1922,Bus
+2336,Chile,22,Masculino,Cusco,Costa,2024-11-24,13,916,Auto particular
+2337,Brasil,43,Femenino,Cajamarca,Sierra,2025-03-02,3,4399,Avión
+2338,Brasil,37,Masculino,Cajamarca,Selva,2025-09-12,1,2390,Bus
+2339,Argentina,23,Masculino,Arequipa,Costa,2025-04-06,2,404,Tren
+2340,Brasil,23,Masculino,Cajamarca,Selva,2025-09-19,14,4029,Tren
+2341,Ecuador,67,Masculino,Trujillo,Sierra,2024-12-23,6,3309,Bus
+2342,Perú,35,Masculino,Cusco,Selva,2024-03-01,5,4294,Bus
+2343,Argentina,21,Femenino,Lima,Costa,2025-08-08,1,1532,Auto particular
+2344,Ecuador,34,Femenino,Cajamarca,Costa,2025-07-13,1,2248,Avión
+2345,Chile,31,Masculino,Lima,Sierra,2024-04-26,11,2049,Auto particular
+2346,Perú,31,Femenino,Cajamarca,Costa,2024-06-17,4,1437,Avión
+2347,Brasil,30,Femenino,Cusco,Selva,2025-04-06,12,2218,Tren
+2348,Perú,24,Femenino,Trujillo,Selva,2024-12-04,4,717,Tren
+2349,Chile,61,Femenino,Cusco,Selva,2024-04-07,6,1638,Avión
+2350,Argentina,32,Femenino,Lima,Selva,2025-04-07,6,4286,Auto particular
+2351,Argentina,36,Femenino,Cajamarca,Sierra,2025-07-02,10,2252,Bus
+2352,Argentina,60,Masculino,Lima,Selva,2025-04-19,14,4568,Avión
+2353,Brasil,64,Femenino,Trujillo,Sierra,2024-02-06,6,4717,Auto particular
+2354,Ecuador,61,Femenino,Cusco,Selva,2025-03-13,1,2512,Tren
+2355,Ecuador,52,Femenino,Lima,Sierra,2023-11-24,10,2459,Bus
+2356,Perú,34,Masculino,Lima,Selva,2025-07-23,9,3349,Tren
+2357,Brasil,52,Femenino,Trujillo,Selva,2025-08-20,11,981,Avión
+2358,Argentina,36,Femenino,Cajamarca,Sierra,2023-10-28,7,2913,Tren
+2359,Argentina,37,Femenino,Lima,Costa,2025-02-11,7,1444,Tren
+2360,Chile,53,Masculino,Trujillo,Costa,2025-04-28,11,2616,Avión
+2361,Chile,52,Femenino,Cajamarca,Costa,2024-01-17,7,1175,Bus
+2362,Argentina,49,Masculino,Cajamarca,Sierra,2024-12-11,2,3691,Avión
+2363,Argentina,65,Femenino,Cusco,Costa,2024-05-31,2,3625,Auto particular
+2364,Brasil,61,Masculino,Trujillo,Costa,2024-08-10,6,616,Avión
+2365,Ecuador,57,Masculino,Cajamarca,Sierra,2024-09-25,7,414,Avión
+2366,Chile,41,Masculino,Cusco,Costa,2024-03-05,3,4178,Bus
+2367,Ecuador,34,Femenino,Arequipa,Costa,2025-02-06,13,1335,Auto particular
+2368,Brasil,24,Masculino,Trujillo,Costa,2023-11-25,4,3975,Tren
+2369,Argentina,60,Masculino,Arequipa,Sierra,2024-08-16,14,1782,Tren
+2370,Ecuador,67,Masculino,Cajamarca,Sierra,2025-09-08,12,4723,Tren
+2371,Argentina,18,Masculino,Trujillo,Costa,2024-03-08,3,932,Tren
+2372,Argentina,52,Femenino,Cusco,Costa,2024-11-15,7,2946,Bus
+2373,Perú,49,Femenino,Cajamarca,Sierra,2024-11-27,7,2463,Auto particular
+2374,Ecuador,53,Femenino,Trujillo,Costa,2023-12-12,4,4708,Bus
+2375,Ecuador,30,Femenino,Trujillo,Sierra,2024-08-01,13,4004,Avión
+2376,Argentina,23,Masculino,Arequipa,Costa,2024-09-17,7,2627,Auto particular
+2377,Brasil,31,Femenino,Cajamarca,Sierra,2024-06-15,5,431,Auto particular
+2378,Perú,54,Masculino,Cusco,Selva,2023-12-22,1,4553,Tren
+2379,Argentina,65,Femenino,Cusco,Selva,2023-12-24,10,602,Tren
+2380,Chile,32,Femenino,Cajamarca,Sierra,2025-08-09,4,264,Tren
+2381,Chile,64,Femenino,Cajamarca,Selva,2024-12-24,7,2437,Tren
+2382,Perú,21,Masculino,Lima,Costa,2024-01-14,13,1149,Avión
+2383,Brasil,57,Femenino,Arequipa,Sierra,2024-07-27,2,372,Tren
+2384,Argentina,33,Femenino,Cajamarca,Sierra,2025-02-21,2,2875,Bus
+2385,Ecuador,45,Femenino,Cajamarca,Costa,2024-09-01,1,1450,Auto particular
+2386,Perú,33,Masculino,Lima,Costa,2024-06-24,2,3248,Avión
+2387,Brasil,21,Femenino,Lima,Sierra,2025-08-23,10,4205,Avión
+2388,Ecuador,62,Femenino,Trujillo,Costa,2024-06-13,14,837,Auto particular
+2389,Chile,43,Masculino,Cusco,Sierra,2025-05-16,8,1148,Auto particular
+2390,Chile,45,Masculino,Arequipa,Costa,2023-11-09,11,2460,Auto particular
+2391,Ecuador,49,Femenino,Trujillo,Sierra,2025-05-20,8,1894,Avión
+2392,Perú,62,Femenino,Cajamarca,Costa,2025-08-25,8,4957,Bus
+2393,Chile,19,Femenino,Lima,Costa,2025-10-11,1,342,Bus
+2394,Argentina,48,Masculino,Cusco,Selva,2024-01-18,1,4781,Auto particular
+2395,Ecuador,20,Masculino,Trujillo,Selva,2024-05-24,12,1660,Avión
+2396,Ecuador,25,Masculino,Cusco,Selva,2025-03-19,10,4087,Tren
+2397,Chile,41,Femenino,Lima,Costa,2024-11-14,4,492,Avión
+2398,Perú,32,Masculino,Trujillo,Sierra,2025-09-06,6,1843,Auto particular
+2399,Argentina,60,Femenino,Trujillo,Costa,2025-04-28,8,2918,Avión
+2400,Perú,48,Masculino,Cusco,Selva,2024-08-31,13,1037,Avión
+2401,Brasil,26,Masculino,Lima,Costa,2025-06-12,2,1237,Avión
+2402,Brasil,56,Masculino,Cajamarca,Selva,2024-02-24,13,471,Tren
+2403,Chile,62,Femenino,Trujillo,Selva,2024-06-05,3,2158,Auto particular
+2404,Chile,19,Femenino,Cajamarca,Sierra,2025-05-27,6,2569,Auto particular
+2405,Chile,25,Femenino,Lima,Sierra,2024-01-31,10,1005,Auto particular
+2406,Brasil,24,Femenino,Trujillo,Selva,2023-11-17,4,3374,Bus
+2407,Perú,61,Masculino,Trujillo,Selva,2024-09-18,12,1082,Bus
+2408,Perú,68,Femenino,Cajamarca,Costa,2024-12-06,2,1031,Auto particular
+2409,Chile,56,Masculino,Arequipa,Selva,2024-10-08,7,3371,Avión
+2410,Argentina,59,Femenino,Cajamarca,Costa,2025-01-25,4,2391,Avión
+2411,Perú,33,Femenino,Cajamarca,Selva,2025-04-08,8,2240,Auto particular
+2412,Brasil,52,Masculino,Arequipa,Sierra,2025-08-30,8,1794,Tren
+2413,Ecuador,47,Masculino,Lima,Sierra,2024-01-25,7,1826,Tren
+2414,Ecuador,27,Femenino,Lima,Selva,2023-11-02,10,3784,Avión
+2415,Ecuador,55,Femenino,Trujillo,Costa,2024-09-08,9,473,Avión
+2416,Argentina,35,Masculino,Cusco,Costa,2024-02-09,4,789,Bus
+2417,Chile,67,Masculino,Cusco,Costa,2023-12-16,7,2900,Tren
+2418,Brasil,22,Masculino,Trujillo,Selva,2025-08-21,10,782,Avión
+2419,Argentina,46,Masculino,Cusco,Selva,2025-06-12,10,3833,Avión
+2420,Brasil,56,Masculino,Cajamarca,Sierra,2023-10-18,12,2190,Auto particular
+2421,Brasil,51,Femenino,Cajamarca,Sierra,2025-01-27,1,1458,Bus
+2422,Chile,60,Femenino,Arequipa,Selva,2024-06-14,4,3066,Tren
+2423,Ecuador,62,Femenino,Arequipa,Sierra,2024-04-29,2,3938,Tren
+2424,Chile,40,Femenino,Trujillo,Costa,2025-05-14,9,771,Bus
+2425,Argentina,22,Masculino,Trujillo,Costa,2025-08-03,5,744,Avión
+2426,Argentina,47,Masculino,Trujillo,Selva,2024-05-16,3,4422,Tren
+2427,Argentina,23,Masculino,Cajamarca,Costa,2024-11-27,4,4712,Tren
+2428,Chile,63,Femenino,Cusco,Selva,2024-06-01,6,837,Tren
+2429,Brasil,61,Masculino,Trujillo,Costa,2024-10-06,10,240,Auto particular
+2430,Brasil,21,Masculino,Trujillo,Selva,2024-09-18,1,4592,Bus
+2431,Perú,46,Femenino,Cajamarca,Costa,2024-02-21,7,1820,Tren
+2432,Argentina,40,Femenino,Cajamarca,Costa,2025-02-28,8,3872,Bus
+2433,Brasil,23,Femenino,Cajamarca,Sierra,2024-06-29,7,4337,Avión
+2434,Perú,49,Masculino,Cusco,Sierra,2024-05-02,7,4328,Bus
+2435,Brasil,59,Masculino,Trujillo,Sierra,2024-12-22,9,1499,Auto particular
+2436,Argentina,35,Femenino,Lima,Sierra,2024-01-13,13,4911,Auto particular
+2437,Ecuador,32,Femenino,Lima,Sierra,2024-11-01,4,359,Bus
+2438,Argentina,57,Masculino,Trujillo,Sierra,2025-09-17,14,2152,Auto particular
+2439,Chile,49,Femenino,Trujillo,Selva,2024-01-06,7,1931,Tren
+2440,Brasil,26,Masculino,Trujillo,Selva,2025-08-24,9,2646,Auto particular
+2441,Brasil,54,Femenino,Trujillo,Sierra,2025-10-11,5,3362,Avión
+2442,Chile,27,Femenino,Cusco,Selva,2023-10-24,2,1932,Bus
+2443,Chile,37,Femenino,Lima,Sierra,2024-07-31,5,780,Bus
+2444,Ecuador,23,Masculino,Arequipa,Selva,2024-12-14,4,419,Avión
+2445,Brasil,65,Masculino,Lima,Costa,2025-02-23,8,4674,Avión
+2446,Brasil,20,Femenino,Lima,Selva,2024-02-04,5,1949,Avión
+2447,Ecuador,59,Masculino,Cajamarca,Selva,2024-02-02,9,1670,Avión
+2448,Perú,28,Femenino,Trujillo,Selva,2024-01-07,9,4528,Tren
+2449,Ecuador,60,Femenino,Trujillo,Costa,2024-02-04,3,1594,Auto particular
+2450,Argentina,34,Masculino,Trujillo,Sierra,2024-02-08,13,1121,Auto particular
+2451,Brasil,49,Masculino,Cajamarca,Selva,2023-11-23,10,2973,Tren
+2452,Chile,21,Masculino,Cusco,Selva,2025-07-04,6,4662,Avión
+2453,Argentina,21,Masculino,Cusco,Costa,2025-07-14,6,4776,Bus
+2454,Brasil,34,Femenino,Arequipa,Sierra,2025-08-09,4,3634,Bus
+2455,Ecuador,58,Masculino,Cusco,Selva,2025-07-19,11,3782,Bus
+2456,Argentina,36,Masculino,Cusco,Costa,2025-01-26,13,1318,Avión
+2457,Brasil,22,Femenino,Trujillo,Sierra,2024-12-29,10,2065,Tren
+2458,Perú,49,Femenino,Lima,Sierra,2025-02-17,3,4511,Tren
+2459,Perú,39,Femenino,Cusco,Selva,2025-01-24,1,924,Tren
+2460,Chile,23,Femenino,Cusco,Selva,2025-06-14,12,911,Auto particular
+2461,Brasil,52,Masculino,Cajamarca,Selva,2024-08-31,7,2025,Auto particular
+2462,Perú,39,Masculino,Arequipa,Selva,2024-03-28,5,4126,Auto particular
+2463,Ecuador,18,Femenino,Cajamarca,Costa,2024-03-10,14,590,Auto particular
+2464,Brasil,37,Femenino,Trujillo,Costa,2024-10-05,10,1270,Bus
+2465,Ecuador,39,Masculino,Lima,Selva,2023-11-20,7,4687,Bus
+2466,Ecuador,65,Masculino,Arequipa,Sierra,2025-09-09,1,2965,Tren
+2467,Perú,28,Masculino,Cajamarca,Selva,2024-06-01,8,4680,Auto particular
+2468,Brasil,30,Masculino,Cusco,Sierra,2025-08-19,3,2628,Tren
+2469,Argentina,59,Masculino,Cusco,Sierra,2024-12-19,7,4694,Avión
+2470,Perú,20,Femenino,Arequipa,Sierra,2025-05-21,12,2347,Auto particular
+2471,Perú,26,Femenino,Cusco,Costa,2025-08-08,3,3772,Auto particular
+2472,Brasil,29,Femenino,Cajamarca,Sierra,2024-08-03,14,4678,Tren
+2473,Brasil,40,Femenino,Cajamarca,Sierra,2024-09-28,3,2954,Tren
+2474,Ecuador,31,Masculino,Cusco,Costa,2024-01-20,10,3463,Avión
+2475,Brasil,50,Femenino,Cusco,Sierra,2025-07-16,9,4025,Tren
+2476,Ecuador,35,Masculino,Trujillo,Sierra,2025-10-08,13,3616,Auto particular
+2477,Perú,66,Masculino,Lima,Selva,2024-07-14,2,2257,Bus
+2478,Chile,58,Masculino,Arequipa,Sierra,2025-01-27,14,2511,Avión
+2479,Argentina,26,Masculino,Cajamarca,Sierra,2025-03-30,4,3079,Avión
+2480,Perú,40,Masculino,Arequipa,Sierra,2025-06-27,6,3842,Auto particular
+2481,Brasil,27,Masculino,Trujillo,Sierra,2024-04-19,14,2809,Bus
+2482,Argentina,36,Masculino,Cajamarca,Sierra,2025-09-16,3,1630,Tren
+2483,Chile,64,Femenino,Trujillo,Costa,2024-03-29,12,2113,Tren
+2484,Chile,22,Masculino,Trujillo,Sierra,2024-08-25,10,957,Bus
+2485,Ecuador,64,Femenino,Cusco,Sierra,2024-12-05,14,2334,Bus
+2486,Argentina,69,Femenino,Arequipa,Costa,2024-10-17,10,2112,Auto particular
+2487,Ecuador,40,Masculino,Arequipa,Costa,2024-08-18,7,1939,Tren
+2488,Perú,47,Masculino,Cusco,Sierra,2023-12-02,7,3417,Auto particular
+2489,Argentina,42,Femenino,Arequipa,Sierra,2025-03-04,5,4956,Tren
+2490,Perú,45,Femenino,Cusco,Sierra,2025-01-30,3,1334,Tren
+2491,Ecuador,51,Femenino,Cajamarca,Selva,2024-02-17,2,3912,Bus
+2492,Argentina,62,Femenino,Trujillo,Selva,2024-11-14,4,964,Auto particular
+2493,Ecuador,65,Masculino,Trujillo,Sierra,2025-05-12,14,2925,Bus
+2494,Argentina,64,Masculino,Arequipa,Costa,2025-07-03,13,3568,Auto particular
+2495,Ecuador,42,Masculino,Lima,Sierra,2024-05-27,4,3697,Tren
+2496,Chile,27,Femenino,Trujillo,Costa,2023-12-24,11,1872,Avión
+2497,Ecuador,31,Masculino,Cusco,Costa,2024-06-16,8,3605,Avión
+2498,Chile,59,Femenino,Lima,Costa,2025-01-30,8,782,Auto particular
+2499,Ecuador,63,Masculino,Lima,Sierra,2025-05-01,13,4966,Auto particular
+2500,Argentina,47,Femenino,Trujillo,Sierra,2024-09-07,5,4833,Bus
+2501,Argentina,58,Masculino,Trujillo,Costa,2025-04-26,13,2021,Tren
+2502,Argentina,42,Masculino,Trujillo,Selva,2025-02-23,6,1385,Avión
+2503,Brasil,31,Femenino,Cusco,Selva,2025-01-04,8,4725,Bus
+2504,Perú,52,Femenino,Lima,Selva,2025-04-17,1,1837,Auto particular
+2505,Argentina,69,Femenino,Arequipa,Costa,2025-10-15,5,2380,Tren
+2506,Chile,65,Femenino,Cusco,Sierra,2024-11-17,4,388,Bus
+2507,Argentina,51,Femenino,Cajamarca,Costa,2025-06-02,4,1946,Bus
+2508,Brasil,27,Masculino,Trujillo,Selva,2025-10-12,11,4026,Auto particular
+2509,Chile,52,Femenino,Lima,Sierra,2024-03-02,2,2820,Tren
+2510,Brasil,28,Masculino,Cusco,Costa,2024-09-25,10,4145,Avión
+2511,Chile,28,Masculino,Cajamarca,Costa,2024-09-08,1,2526,Bus
+2512,Ecuador,38,Masculino,Cusco,Selva,2024-12-13,14,1384,Auto particular
+2513,Perú,38,Masculino,Cusco,Costa,2025-03-20,6,2993,Bus
+2514,Perú,39,Masculino,Arequipa,Sierra,2025-07-05,7,3146,Auto particular
+2515,Brasil,62,Femenino,Arequipa,Selva,2024-01-09,5,2700,Auto particular
+2516,Perú,24,Femenino,Cusco,Selva,2025-08-21,8,369,Auto particular
+2517,Brasil,34,Masculino,Cajamarca,Sierra,2024-10-03,9,2945,Tren
+2518,Brasil,19,Masculino,Lima,Selva,2024-02-12,11,1280,Avión
+2519,Brasil,29,Femenino,Lima,Costa,2024-05-04,11,1463,Tren
+2520,Perú,59,Femenino,Trujillo,Costa,2025-03-20,2,4653,Avión
+2521,Brasil,35,Masculino,Trujillo,Selva,2024-12-17,11,2448,Auto particular
+2522,Perú,28,Femenino,Lima,Sierra,2025-01-05,13,4108,Avión
+2523,Brasil,33,Femenino,Cusco,Costa,2023-12-17,4,1525,Tren
+2524,Argentina,66,Femenino,Cusco,Sierra,2025-04-09,11,3377,Bus
+2525,Brasil,68,Masculino,Arequipa,Costa,2023-11-14,9,4073,Tren
+2526,Chile,35,Femenino,Arequipa,Costa,2025-08-10,5,2348,Tren
+2527,Brasil,52,Masculino,Trujillo,Selva,2024-07-21,3,1888,Tren
+2528,Ecuador,43,Masculino,Lima,Selva,2025-08-01,6,3185,Tren
+2529,Brasil,33,Masculino,Cusco,Sierra,2024-05-29,3,2276,Tren
+2530,Chile,23,Masculino,Lima,Selva,2024-03-09,14,1729,Avión
+2531,Chile,61,Masculino,Cajamarca,Costa,2023-12-09,5,1661,Avión
+2532,Perú,60,Femenino,Lima,Costa,2024-02-02,3,1602,Bus
+2533,Argentina,64,Masculino,Cajamarca,Sierra,2025-03-07,6,272,Tren
+2534,Brasil,64,Masculino,Arequipa,Sierra,2024-12-24,12,4549,Tren
+2535,Perú,65,Masculino,Arequipa,Costa,2025-10-03,10,4234,Bus
+2536,Argentina,59,Femenino,Trujillo,Selva,2023-10-22,5,4811,Bus
+2537,Brasil,29,Femenino,Lima,Selva,2025-05-06,14,2996,Auto particular
+2538,Ecuador,30,Femenino,Lima,Sierra,2025-03-30,9,4716,Bus
+2539,Brasil,21,Femenino,Cajamarca,Sierra,2025-10-10,3,2693,Bus
+2540,Chile,56,Femenino,Arequipa,Costa,2025-01-15,6,4431,Bus
+2541,Chile,19,Femenino,Cajamarca,Costa,2024-01-18,8,3776,Auto particular
+2542,Ecuador,43,Femenino,Arequipa,Sierra,2023-11-15,7,232,Avión
+2543,Perú,44,Masculino,Cajamarca,Costa,2024-05-09,6,2894,Auto particular
+2544,Argentina,44,Masculino,Arequipa,Sierra,2024-03-23,14,4573,Avión
+2545,Brasil,32,Femenino,Cajamarca,Sierra,2024-04-27,2,3798,Bus
+2546,Chile,25,Masculino,Arequipa,Selva,2024-07-15,7,2592,Auto particular
+2547,Perú,24,Masculino,Cajamarca,Sierra,2025-09-21,8,4312,Auto particular
+2548,Ecuador,64,Femenino,Lima,Costa,2024-04-24,1,3071,Avión
+2549,Chile,63,Masculino,Trujillo,Selva,2024-11-16,9,2877,Auto particular
+2550,Ecuador,57,Masculino,Cajamarca,Selva,2023-11-01,4,1601,Auto particular
+2551,Brasil,29,Femenino,Trujillo,Costa,2025-08-28,8,1017,Tren
+2552,Argentina,30,Masculino,Lima,Costa,2023-10-21,10,1860,Avión
+2553,Chile,60,Femenino,Lima,Costa,2024-11-04,7,4762,Auto particular
+2554,Chile,34,Femenino,Arequipa,Sierra,2025-06-11,14,4923,Auto particular
+2555,Brasil,34,Masculino,Trujillo,Selva,2025-01-04,13,2638,Bus
+2556,Perú,53,Masculino,Cusco,Sierra,2024-12-04,10,3183,Tren
+2557,Argentina,38,Masculino,Arequipa,Sierra,2025-03-26,7,1410,Tren
+2558,Chile,25,Femenino,Trujillo,Sierra,2023-11-28,2,799,Bus
+2559,Argentina,22,Femenino,Cajamarca,Sierra,2024-03-14,1,2046,Bus
+2560,Chile,43,Femenino,Cajamarca,Selva,2025-03-27,4,2055,Bus
+2561,Argentina,33,Masculino,Lima,Selva,2025-05-21,12,2087,Bus
+2562,Ecuador,53,Masculino,Cusco,Sierra,2025-03-30,2,879,Tren
+2563,Chile,45,Femenino,Cajamarca,Costa,2023-12-29,8,3452,Auto particular
+2564,Argentina,46,Masculino,Trujillo,Selva,2024-12-26,10,2035,Auto particular
+2565,Perú,64,Masculino,Trujillo,Sierra,2024-06-10,7,4230,Bus
+2566,Ecuador,29,Femenino,Cajamarca,Costa,2024-09-03,8,2377,Avión
+2567,Ecuador,54,Femenino,Trujillo,Costa,2025-09-13,11,348,Bus
+2568,Perú,47,Masculino,Trujillo,Sierra,2025-08-05,6,1695,Auto particular
+2569,Argentina,40,Femenino,Lima,Selva,2024-09-21,1,1944,Avión
+2570,Brasil,33,Masculino,Cusco,Costa,2024-09-06,14,1846,Bus
+2571,Perú,31,Femenino,Lima,Selva,2024-09-24,13,3195,Avión
+2572,Argentina,27,Femenino,Cusco,Selva,2024-09-03,13,1872,Bus
+2573,Perú,24,Femenino,Trujillo,Costa,2025-02-12,12,2139,Tren
+2574,Perú,62,Masculino,Cusco,Sierra,2025-10-13,9,857,Auto particular
+2575,Chile,69,Masculino,Trujillo,Costa,2024-03-15,6,3867,Bus
+2576,Argentina,54,Femenino,Trujillo,Costa,2025-09-13,12,1253,Avión
+2577,Brasil,46,Femenino,Lima,Selva,2024-11-13,13,4271,Auto particular
+2578,Chile,20,Femenino,Lima,Sierra,2025-05-18,10,776,Bus
+2579,Perú,32,Masculino,Arequipa,Selva,2024-02-02,1,3295,Bus
+2580,Perú,53,Femenino,Cajamarca,Costa,2024-12-12,1,3231,Bus
+2581,Perú,64,Femenino,Arequipa,Sierra,2023-12-07,8,4979,Bus
+2582,Argentina,63,Femenino,Arequipa,Sierra,2025-03-26,6,3172,Tren
+2583,Argentina,69,Femenino,Cusco,Sierra,2025-08-09,8,4148,Auto particular
+2584,Chile,36,Masculino,Trujillo,Sierra,2025-08-05,8,2245,Tren
+2585,Brasil,30,Masculino,Trujillo,Sierra,2025-10-13,11,4136,Auto particular
+2586,Chile,59,Femenino,Trujillo,Costa,2024-04-29,14,3148,Bus
+2587,Ecuador,38,Masculino,Cajamarca,Costa,2024-09-30,8,1827,Auto particular
+2588,Perú,54,Masculino,Cusco,Costa,2025-06-15,10,1688,Avión
+2589,Perú,44,Masculino,Cusco,Selva,2024-03-27,7,4345,Auto particular
+2590,Perú,69,Femenino,Trujillo,Sierra,2024-11-19,7,4398,Avión
+2591,Chile,46,Masculino,Arequipa,Sierra,2024-03-13,10,4663,Avión
+2592,Chile,37,Masculino,Cajamarca,Costa,2024-01-02,4,1135,Tren
+2593,Perú,42,Masculino,Arequipa,Sierra,2024-01-21,9,3763,Auto particular
+2594,Chile,23,Femenino,Lima,Selva,2025-06-04,12,3829,Bus
+2595,Argentina,53,Femenino,Cusco,Sierra,2025-01-26,2,1914,Auto particular
+2596,Argentina,19,Masculino,Cusco,Sierra,2025-05-04,11,2002,Tren
+2597,Chile,39,Masculino,Arequipa,Selva,2024-09-10,9,1620,Avión
+2598,Perú,49,Femenino,Cajamarca,Costa,2025-09-30,10,3791,Avión
+2599,Chile,33,Femenino,Cusco,Costa,2024-08-28,3,3720,Tren
+2600,Chile,35,Masculino,Arequipa,Sierra,2024-03-02,14,3511,Tren
+2601,Chile,22,Masculino,Cajamarca,Selva,2023-10-20,13,2505,Auto particular
+2602,Ecuador,53,Femenino,Arequipa,Costa,2024-01-16,2,2195,Avión
+2603,Argentina,47,Femenino,Cajamarca,Costa,2025-04-25,13,2167,Tren
+2604,Brasil,62,Masculino,Trujillo,Costa,2025-07-28,4,3914,Auto particular
+2605,Brasil,36,Femenino,Cajamarca,Sierra,2023-11-07,5,4235,Auto particular
+2606,Ecuador,40,Masculino,Lima,Selva,2024-03-12,2,4685,Bus
+2607,Chile,51,Masculino,Trujillo,Sierra,2024-11-07,13,3658,Avión
+2608,Ecuador,30,Masculino,Arequipa,Costa,2025-04-02,1,593,Auto particular
+2609,Ecuador,60,Femenino,Trujillo,Selva,2023-12-04,10,4978,Tren
+2610,Perú,46,Masculino,Trujillo,Sierra,2025-07-20,11,3930,Avión
+2611,Argentina,53,Masculino,Arequipa,Costa,2025-09-27,5,4565,Tren
+2612,Brasil,39,Femenino,Arequipa,Costa,2023-12-09,9,4444,Tren
+2613,Chile,69,Femenino,Lima,Sierra,2025-05-28,12,227,Auto particular
+2614,Brasil,69,Masculino,Arequipa,Costa,2025-02-09,12,3691,Auto particular
+2615,Brasil,64,Masculino,Cusco,Costa,2025-10-14,5,4461,Bus
+2616,Argentina,53,Femenino,Cusco,Selva,2024-11-06,12,1373,Tren
+2617,Brasil,26,Femenino,Lima,Costa,2024-03-22,11,538,Auto particular
+2618,Brasil,56,Femenino,Cajamarca,Sierra,2024-06-29,10,1268,Bus
+2619,Ecuador,68,Masculino,Cajamarca,Selva,2024-06-10,9,1041,Avión
+2620,Argentina,36,Masculino,Cusco,Sierra,2024-08-10,14,4484,Bus
+2621,Perú,55,Masculino,Arequipa,Costa,2025-03-06,13,4946,Bus
+2622,Chile,23,Femenino,Lima,Selva,2023-12-09,12,493,Tren
+2623,Brasil,69,Masculino,Cajamarca,Selva,2023-12-05,10,2057,Avión
+2624,Chile,64,Femenino,Cajamarca,Selva,2023-11-17,6,1522,Tren
+2625,Perú,32,Masculino,Trujillo,Selva,2024-01-13,3,1847,Tren
+2626,Chile,37,Femenino,Cusco,Sierra,2024-02-08,4,3820,Bus
+2627,Perú,26,Masculino,Arequipa,Costa,2023-11-09,4,4726,Bus
+2628,Ecuador,49,Masculino,Lima,Costa,2025-08-18,1,3294,Auto particular
+2629,Brasil,21,Femenino,Cajamarca,Selva,2025-09-27,3,3691,Bus
+2630,Perú,67,Femenino,Trujillo,Costa,2024-05-16,3,3695,Auto particular
+2631,Chile,35,Masculino,Cusco,Sierra,2025-06-29,13,4782,Tren
+2632,Brasil,22,Femenino,Cusco,Costa,2025-09-17,14,4001,Bus
+2633,Ecuador,37,Femenino,Lima,Sierra,2024-06-26,1,288,Avión
+2634,Brasil,40,Masculino,Cajamarca,Sierra,2025-08-02,13,4566,Avión
+2635,Perú,28,Femenino,Lima,Costa,2023-11-29,9,2156,Tren
+2636,Ecuador,54,Masculino,Lima,Sierra,2024-05-17,11,1099,Tren
+2637,Chile,39,Masculino,Trujillo,Sierra,2024-08-30,1,3677,Bus
+2638,Ecuador,21,Femenino,Cusco,Sierra,2025-01-19,9,1944,Auto particular
+2639,Ecuador,46,Femenino,Arequipa,Sierra,2024-11-16,1,4573,Bus
+2640,Argentina,61,Masculino,Cusco,Selva,2025-03-27,2,2453,Auto particular
+2641,Ecuador,51,Masculino,Cusco,Costa,2024-10-27,2,3861,Bus
+2642,Ecuador,30,Masculino,Trujillo,Selva,2025-05-18,14,3160,Avión
+2643,Brasil,59,Masculino,Arequipa,Sierra,2024-03-19,6,1833,Avión
+2644,Chile,26,Masculino,Cajamarca,Costa,2024-11-06,7,1061,Auto particular
+2645,Brasil,59,Masculino,Arequipa,Sierra,2024-03-19,11,4901,Bus
+2646,Brasil,48,Femenino,Cajamarca,Costa,2024-03-15,1,1213,Tren
+2647,Perú,24,Femenino,Arequipa,Selva,2025-03-14,3,3499,Auto particular
+2648,Brasil,21,Femenino,Lima,Costa,2023-12-26,2,1706,Avión
+2649,Argentina,36,Masculino,Arequipa,Sierra,2023-12-19,8,3405,Auto particular
+2650,Argentina,59,Femenino,Trujillo,Costa,2024-02-13,9,1177,Bus
+2651,Perú,47,Masculino,Cajamarca,Costa,2025-08-08,13,3661,Tren
+2652,Chile,48,Masculino,Cusco,Selva,2024-08-31,2,2017,Tren
+2653,Chile,52,Femenino,Trujillo,Sierra,2025-08-15,2,3884,Auto particular
+2654,Brasil,38,Masculino,Cajamarca,Costa,2023-12-20,10,4258,Bus
+2655,Brasil,48,Masculino,Cajamarca,Selva,2025-03-14,9,2834,Bus
+2656,Brasil,36,Masculino,Cusco,Costa,2023-12-27,14,3866,Tren
+2657,Chile,48,Masculino,Lima,Sierra,2024-03-14,4,1148,Avión
+2658,Ecuador,49,Masculino,Trujillo,Costa,2025-06-18,5,673,Bus
+2659,Argentina,19,Masculino,Cusco,Costa,2025-04-28,13,767,Tren
+2660,Ecuador,69,Femenino,Cusco,Costa,2024-09-05,11,3632,Tren
+2661,Ecuador,27,Masculino,Lima,Costa,2024-10-02,9,4223,Bus
+2662,Chile,19,Masculino,Trujillo,Sierra,2024-01-19,6,2458,Bus
+2663,Ecuador,19,Masculino,Cusco,Selva,2023-11-17,10,3344,Auto particular
+2664,Perú,41,Masculino,Lima,Selva,2025-08-05,12,4510,Avión
+2665,Brasil,34,Femenino,Trujillo,Costa,2024-04-06,9,2182,Auto particular
+2666,Perú,49,Femenino,Arequipa,Sierra,2024-01-26,9,1296,Auto particular
+2667,Argentina,33,Masculino,Cajamarca,Sierra,2024-11-13,7,3770,Tren
+2668,Brasil,33,Masculino,Lima,Sierra,2025-09-22,14,3590,Tren
+2669,Ecuador,63,Masculino,Cajamarca,Sierra,2025-08-27,12,2872,Avión
+2670,Argentina,56,Femenino,Arequipa,Sierra,2024-04-23,10,3846,Auto particular
+2671,Brasil,48,Femenino,Cusco,Sierra,2025-07-19,9,2619,Auto particular
+2672,Ecuador,60,Femenino,Cusco,Costa,2025-01-18,5,4479,Tren
+2673,Perú,41,Femenino,Trujillo,Selva,2024-08-03,5,3548,Tren
+2674,Brasil,18,Masculino,Lima,Selva,2024-11-13,12,873,Bus
+2675,Ecuador,28,Femenino,Lima,Costa,2025-04-05,8,3002,Auto particular
+2676,Perú,38,Femenino,Trujillo,Selva,2024-05-11,10,2569,Avión
+2677,Argentina,21,Masculino,Cajamarca,Sierra,2024-11-23,4,4730,Auto particular
+2678,Argentina,24,Masculino,Cusco,Sierra,2024-11-29,9,1266,Tren
+2679,Argentina,43,Femenino,Cusco,Selva,2025-04-30,7,887,Bus
+2680,Argentina,64,Femenino,Lima,Sierra,2025-07-17,7,268,Auto particular
+2681,Chile,67,Femenino,Lima,Sierra,2025-03-27,13,2303,Avión
+2682,Brasil,29,Femenino,Trujillo,Selva,2025-08-29,3,619,Tren
+2683,Brasil,48,Masculino,Arequipa,Costa,2024-11-12,4,4198,Bus
+2684,Chile,34,Masculino,Cajamarca,Selva,2023-11-03,7,2797,Auto particular
+2685,Ecuador,50,Femenino,Arequipa,Selva,2024-02-01,11,4538,Avión
+2686,Ecuador,28,Femenino,Arequipa,Selva,2024-12-29,11,2324,Tren
+2687,Argentina,45,Femenino,Lima,Selva,2024-06-05,14,4092,Avión
+2688,Perú,49,Femenino,Lima,Costa,2025-04-25,5,639,Auto particular
+2689,Ecuador,18,Femenino,Lima,Costa,2024-07-25,12,1486,Tren
+2690,Perú,64,Masculino,Arequipa,Sierra,2025-09-05,3,1408,Auto particular
+2691,Brasil,45,Masculino,Cajamarca,Sierra,2025-05-21,1,1278,Bus
+2692,Perú,59,Masculino,Lima,Selva,2024-11-05,7,2763,Auto particular
+2693,Brasil,24,Femenino,Cusco,Sierra,2024-07-01,6,3823,Bus
+2694,Chile,19,Femenino,Cajamarca,Costa,2025-03-28,10,1453,Auto particular
+2695,Chile,59,Masculino,Cusco,Sierra,2024-12-09,7,3557,Avión
+2696,Argentina,41,Masculino,Cajamarca,Sierra,2025-07-11,14,3409,Avión
+2697,Ecuador,21,Femenino,Lima,Sierra,2025-10-06,2,3749,Tren
+2698,Argentina,61,Masculino,Trujillo,Selva,2025-02-08,13,814,Avión
+2699,Brasil,36,Femenino,Lima,Sierra,2025-07-24,12,3278,Avión
+2700,Argentina,43,Femenino,Arequipa,Costa,2024-05-15,4,2923,Bus
+2701,Perú,28,Masculino,Arequipa,Costa,2025-05-30,2,3690,Avión
+2702,Brasil,57,Masculino,Cajamarca,Costa,2025-10-02,8,3743,Bus
+2703,Chile,67,Masculino,Arequipa,Costa,2024-03-11,7,4715,Bus
+2704,Ecuador,60,Femenino,Lima,Sierra,2024-11-29,1,2100,Bus
+2705,Brasil,28,Femenino,Cusco,Selva,2024-06-07,2,4571,Auto particular
+2706,Brasil,62,Masculino,Lima,Costa,2024-08-16,2,1912,Bus
+2707,Perú,20,Femenino,Cajamarca,Costa,2024-04-11,4,2529,Auto particular
+2708,Ecuador,29,Femenino,Arequipa,Selva,2024-10-02,3,3819,Bus
+2709,Chile,20,Femenino,Cusco,Selva,2025-03-25,1,1394,Auto particular
+2710,Brasil,59,Masculino,Trujillo,Costa,2025-06-24,12,1578,Tren
+2711,Brasil,44,Femenino,Cusco,Costa,2023-11-05,14,1512,Tren
+2712,Perú,66,Masculino,Cusco,Selva,2023-12-23,2,3115,Auto particular
+2713,Argentina,19,Masculino,Lima,Costa,2025-09-03,11,949,Tren
+2714,Chile,66,Femenino,Trujillo,Costa,2024-06-03,9,500,Avión
+2715,Ecuador,33,Masculino,Cajamarca,Sierra,2024-03-03,13,4895,Bus
+2716,Brasil,19,Femenino,Cajamarca,Selva,2025-02-04,1,4182,Auto particular
+2717,Brasil,47,Masculino,Cusco,Sierra,2024-06-28,9,4824,Tren
+2718,Chile,37,Masculino,Cusco,Sierra,2025-05-06,7,4037,Tren
+2719,Argentina,55,Femenino,Arequipa,Selva,2024-02-17,2,477,Avión
+2720,Brasil,45,Masculino,Trujillo,Sierra,2024-07-10,2,4958,Bus
+2721,Chile,42,Masculino,Cusco,Costa,2025-07-13,5,2758,Avión
+2722,Perú,49,Masculino,Arequipa,Sierra,2023-12-20,13,4117,Auto particular
+2723,Argentina,27,Femenino,Trujillo,Selva,2024-09-06,5,2361,Tren
+2724,Ecuador,59,Femenino,Cajamarca,Costa,2025-05-29,4,4875,Tren
+2725,Brasil,57,Masculino,Arequipa,Costa,2023-11-10,12,1589,Tren
+2726,Chile,50,Masculino,Trujillo,Costa,2024-07-20,10,890,Avión
+2727,Perú,30,Masculino,Arequipa,Costa,2024-06-18,10,4932,Avión
+2728,Ecuador,58,Femenino,Cusco,Sierra,2024-12-20,13,3668,Bus
+2729,Chile,59,Femenino,Lima,Sierra,2024-05-18,12,2048,Auto particular
+2730,Chile,64,Masculino,Cajamarca,Costa,2023-10-20,3,4016,Bus
+2731,Ecuador,54,Femenino,Cusco,Selva,2025-09-16,4,1139,Bus
+2732,Perú,33,Femenino,Cusco,Costa,2025-04-18,10,3382,Tren
+2733,Perú,62,Femenino,Trujillo,Sierra,2025-06-15,4,3509,Avión
+2734,Argentina,39,Femenino,Arequipa,Costa,2024-08-14,2,2250,Auto particular
+2735,Brasil,37,Masculino,Cajamarca,Sierra,2024-08-01,5,1946,Bus
+2736,Ecuador,67,Femenino,Cusco,Costa,2024-05-17,5,2651,Auto particular
+2737,Ecuador,60,Femenino,Trujillo,Selva,2024-10-06,5,224,Tren
+2738,Ecuador,44,Masculino,Cajamarca,Costa,2025-03-21,11,2756,Bus
+2739,Perú,58,Masculino,Arequipa,Selva,2024-11-24,11,260,Avión
+2740,Brasil,33,Femenino,Cusco,Selva,2023-12-25,10,322,Bus
+2741,Argentina,51,Femenino,Cusco,Costa,2024-07-31,1,2302,Tren
+2742,Chile,49,Masculino,Cusco,Selva,2025-08-09,6,1386,Bus
+2743,Chile,43,Masculino,Cajamarca,Selva,2024-10-04,11,1930,Tren
+2744,Ecuador,42,Masculino,Cajamarca,Sierra,2025-06-04,2,4841,Bus
+2745,Brasil,19,Femenino,Cajamarca,Sierra,2024-03-12,7,4289,Auto particular
+2746,Perú,29,Femenino,Cajamarca,Selva,2025-09-20,4,2672,Avión
+2747,Brasil,57,Masculino,Trujillo,Costa,2024-02-26,5,3165,Tren
+2748,Brasil,26,Femenino,Lima,Selva,2025-02-26,5,2477,Auto particular
+2749,Perú,29,Masculino,Trujillo,Costa,2024-02-13,5,4287,Tren
+2750,Ecuador,43,Femenino,Cusco,Sierra,2023-11-18,2,3164,Bus
+2751,Brasil,26,Masculino,Trujillo,Costa,2024-08-31,5,1510,Tren
+2752,Chile,27,Masculino,Arequipa,Selva,2024-05-10,3,354,Tren
+2753,Perú,49,Femenino,Cajamarca,Selva,2024-09-29,4,2412,Avión
+2754,Argentina,51,Femenino,Arequipa,Selva,2025-07-31,13,3453,Auto particular
+2755,Ecuador,65,Femenino,Arequipa,Selva,2024-06-23,2,1462,Bus
+2756,Perú,37,Femenino,Cusco,Selva,2025-06-14,4,1562,Avión
+2757,Argentina,56,Femenino,Cajamarca,Costa,2024-04-09,13,1137,Tren
+2758,Argentina,19,Femenino,Arequipa,Selva,2024-08-29,9,711,Avión
+2759,Brasil,18,Masculino,Cusco,Sierra,2024-02-16,8,386,Tren
+2760,Brasil,68,Femenino,Cajamarca,Selva,2025-08-18,13,2045,Bus
+2761,Brasil,53,Masculino,Lima,Costa,2025-03-01,14,1902,Tren
+2762,Perú,41,Masculino,Cusco,Selva,2023-12-18,11,590,Avión
+2763,Perú,44,Femenino,Trujillo,Selva,2024-03-09,12,854,Avión
+2764,Ecuador,19,Masculino,Cajamarca,Costa,2024-08-23,3,4471,Tren
+2765,Brasil,48,Masculino,Arequipa,Selva,2024-11-14,1,3021,Auto particular
+2766,Argentina,31,Femenino,Arequipa,Costa,2024-06-09,1,963,Avión
+2767,Chile,19,Femenino,Trujillo,Selva,2024-10-01,6,3600,Auto particular
+2768,Ecuador,46,Femenino,Trujillo,Sierra,2025-09-30,3,3467,Auto particular
+2769,Perú,32,Masculino,Arequipa,Selva,2024-05-15,4,1285,Auto particular
+2770,Ecuador,29,Femenino,Cajamarca,Costa,2025-01-09,1,2129,Auto particular
+2771,Ecuador,54,Femenino,Cusco,Sierra,2024-07-09,8,4576,Avión
+2772,Ecuador,45,Femenino,Trujillo,Costa,2024-11-11,1,2163,Avión
+2773,Ecuador,37,Femenino,Trujillo,Selva,2024-12-08,5,1985,Auto particular
+2774,Chile,56,Masculino,Trujillo,Sierra,2024-10-26,6,2474,Avión
+2775,Brasil,41,Femenino,Lima,Costa,2025-07-04,2,2886,Auto particular
+2776,Argentina,38,Masculino,Cajamarca,Sierra,2024-05-17,7,3168,Auto particular
+2777,Ecuador,27,Femenino,Cajamarca,Sierra,2024-08-23,7,4772,Auto particular
+2778,Ecuador,63,Masculino,Cajamarca,Costa,2024-05-18,1,915,Tren
+2779,Ecuador,31,Masculino,Cajamarca,Sierra,2025-05-04,4,442,Bus
+2780,Brasil,54,Masculino,Cajamarca,Costa,2025-01-28,12,4115,Avión
+2781,Perú,35,Femenino,Arequipa,Sierra,2024-07-19,13,1723,Avión
+2782,Perú,41,Masculino,Trujillo,Sierra,2025-10-03,4,1037,Auto particular
+2783,Chile,31,Femenino,Arequipa,Sierra,2025-06-15,5,3523,Tren
+2784,Perú,51,Femenino,Lima,Selva,2024-06-25,1,3153,Tren
+2785,Ecuador,29,Femenino,Cusco,Selva,2024-08-19,1,1545,Avión
+2786,Ecuador,39,Femenino,Trujillo,Costa,2024-02-02,7,2623,Auto particular
+2787,Ecuador,23,Femenino,Lima,Sierra,2025-05-28,9,2228,Avión
+2788,Chile,53,Masculino,Arequipa,Costa,2023-10-17,1,1632,Auto particular
+2789,Ecuador,62,Femenino,Cusco,Selva,2025-09-13,2,439,Auto particular
+2790,Perú,53,Masculino,Lima,Selva,2024-06-13,6,338,Bus
+2791,Brasil,39,Masculino,Cusco,Selva,2023-11-04,6,3393,Auto particular
+2792,Brasil,31,Masculino,Lima,Selva,2023-12-25,2,619,Bus
+2793,Argentina,33,Masculino,Arequipa,Costa,2025-09-29,9,503,Avión
+2794,Perú,53,Masculino,Cusco,Sierra,2024-01-07,4,2362,Avión
+2795,Ecuador,42,Masculino,Lima,Costa,2024-07-28,13,2226,Tren
+2796,Brasil,49,Masculino,Arequipa,Sierra,2023-12-01,7,4302,Bus
+2797,Perú,50,Femenino,Trujillo,Selva,2025-06-10,6,2426,Avión
+2798,Brasil,62,Masculino,Arequipa,Sierra,2025-01-26,11,1368,Bus
+2799,Ecuador,53,Femenino,Arequipa,Selva,2024-02-19,13,615,Avión
+2800,Brasil,37,Masculino,Trujillo,Costa,2024-07-27,11,2913,Bus
+2801,Argentina,35,Masculino,Arequipa,Sierra,2025-03-14,3,349,Bus
+2802,Argentina,55,Masculino,Trujillo,Costa,2023-10-24,8,2644,Auto particular
+2803,Brasil,20,Masculino,Trujillo,Selva,2025-02-05,7,1038,Avión
+2804,Perú,40,Femenino,Trujillo,Costa,2025-06-25,9,1896,Tren
+2805,Perú,49,Femenino,Lima,Selva,2024-09-30,3,4539,Auto particular
+2806,Perú,62,Femenino,Cusco,Selva,2025-04-12,1,2110,Tren
+2807,Brasil,33,Masculino,Lima,Selva,2025-03-12,2,1621,Bus
+2808,Perú,22,Masculino,Trujillo,Costa,2024-02-26,12,3201,Auto particular
+2809,Ecuador,21,Masculino,Cusco,Costa,2024-08-30,11,1520,Bus
+2810,Argentina,38,Femenino,Cusco,Sierra,2025-04-16,12,4235,Avión
+2811,Ecuador,57,Masculino,Trujillo,Sierra,2024-07-15,1,1723,Avión
+2812,Perú,68,Femenino,Cusco,Costa,2024-08-17,11,4078,Tren
+2813,Ecuador,31,Femenino,Cusco,Costa,2024-01-25,5,752,Avión
+2814,Perú,56,Masculino,Lima,Costa,2024-11-09,10,3956,Tren
+2815,Brasil,48,Masculino,Cusco,Costa,2024-03-15,14,3871,Bus
+2816,Ecuador,31,Femenino,Trujillo,Selva,2024-06-09,2,681,Auto particular
+2817,Brasil,23,Femenino,Cajamarca,Selva,2024-07-21,3,799,Avión
+2818,Brasil,29,Femenino,Cajamarca,Selva,2025-02-26,8,1364,Bus
+2819,Chile,33,Masculino,Cajamarca,Costa,2023-11-04,10,4878,Auto particular
+2820,Perú,34,Masculino,Trujillo,Selva,2024-02-03,14,4432,Bus
+2821,Argentina,62,Masculino,Cajamarca,Selva,2024-07-30,5,1203,Tren
+2822,Perú,40,Masculino,Lima,Sierra,2024-06-11,4,2182,Bus
+2823,Argentina,31,Masculino,Trujillo,Sierra,2025-06-21,5,1834,Tren
+2824,Perú,24,Masculino,Trujillo,Selva,2025-08-26,10,3197,Tren
+2825,Brasil,63,Femenino,Trujillo,Selva,2024-01-30,6,886,Avión
+2826,Ecuador,49,Femenino,Cusco,Selva,2025-10-01,12,3614,Tren
+2827,Ecuador,32,Femenino,Cusco,Costa,2024-10-15,7,1959,Tren
+2828,Chile,61,Masculino,Cusco,Sierra,2025-01-26,14,2680,Bus
+2829,Argentina,34,Femenino,Arequipa,Sierra,2024-05-12,13,1537,Tren
+2830,Argentina,58,Masculino,Lima,Sierra,2024-08-16,9,314,Tren
+2831,Argentina,64,Masculino,Trujillo,Selva,2025-06-01,1,4157,Bus
+2832,Brasil,61,Femenino,Trujillo,Costa,2025-05-02,4,768,Auto particular
+2833,Argentina,51,Masculino,Cusco,Sierra,2025-09-30,12,1753,Avión
+2834,Ecuador,22,Femenino,Trujillo,Sierra,2025-05-31,12,2889,Bus
+2835,Brasil,62,Femenino,Trujillo,Costa,2024-05-23,9,4790,Tren
+2836,Perú,44,Masculino,Cajamarca,Selva,2025-06-05,5,3540,Bus
+2837,Argentina,69,Femenino,Trujillo,Selva,2024-08-12,8,3188,Auto particular
+2838,Argentina,40,Femenino,Arequipa,Sierra,2024-10-20,12,3351,Bus
+2839,Perú,57,Femenino,Cusco,Sierra,2024-02-23,1,3727,Bus
+2840,Argentina,31,Femenino,Lima,Costa,2024-05-16,4,3215,Bus
+2841,Perú,32,Masculino,Lima,Sierra,2024-11-28,12,1021,Bus
+2842,Brasil,60,Femenino,Cajamarca,Costa,2025-09-03,14,3774,Tren
+2843,Ecuador,50,Femenino,Lima,Sierra,2024-04-29,12,3987,Bus
+2844,Perú,48,Femenino,Lima,Sierra,2024-01-23,9,1808,Auto particular
+2845,Chile,52,Masculino,Cusco,Sierra,2025-07-10,13,759,Bus
+2846,Perú,34,Femenino,Cusco,Selva,2024-05-04,1,4263,Bus
+2847,Argentina,45,Masculino,Arequipa,Costa,2024-06-19,1,4635,Tren
+2848,Brasil,36,Femenino,Cajamarca,Costa,2025-01-29,4,811,Tren
+2849,Brasil,63,Femenino,Lima,Selva,2024-05-23,14,2363,Bus
+2850,Perú,40,Femenino,Arequipa,Selva,2024-03-30,3,2081,Tren
+2851,Ecuador,49,Masculino,Cajamarca,Selva,2024-06-20,7,4369,Tren
+2852,Chile,57,Masculino,Lima,Costa,2024-04-26,11,4063,Bus
+2853,Brasil,30,Masculino,Lima,Sierra,2024-09-26,3,3908,Tren
+2854,Argentina,37,Masculino,Cusco,Selva,2024-11-16,1,1909,Avión
+2855,Argentina,52,Masculino,Trujillo,Selva,2024-03-21,12,1961,Avión
+2856,Ecuador,22,Masculino,Cajamarca,Selva,2024-01-03,11,1892,Avión
+2857,Brasil,26,Femenino,Lima,Sierra,2025-03-05,10,1445,Tren
+2858,Perú,46,Masculino,Cajamarca,Sierra,2025-01-07,2,325,Avión
+2859,Argentina,23,Femenino,Arequipa,Selva,2024-03-09,10,4952,Auto particular
+2860,Ecuador,42,Masculino,Arequipa,Sierra,2024-01-08,13,1399,Avión
+2861,Brasil,48,Masculino,Trujillo,Selva,2024-08-03,4,2911,Auto particular
+2862,Brasil,39,Masculino,Lima,Sierra,2023-11-25,1,3646,Tren
+2863,Brasil,19,Femenino,Cusco,Costa,2025-05-01,1,1190,Avión
+2864,Brasil,62,Masculino,Lima,Costa,2025-03-20,12,3265,Auto particular
+2865,Brasil,22,Masculino,Cajamarca,Sierra,2025-06-05,14,1721,Tren
+2866,Argentina,44,Femenino,Arequipa,Costa,2025-07-09,8,4928,Avión
+2867,Ecuador,42,Femenino,Cajamarca,Costa,2024-04-02,7,2698,Bus
+2868,Brasil,25,Femenino,Trujillo,Costa,2025-03-12,14,2765,Avión
+2869,Chile,18,Femenino,Arequipa,Selva,2025-08-16,8,4990,Avión
+2870,Chile,37,Masculino,Cusco,Sierra,2024-06-21,13,2797,Avión
+2871,Ecuador,61,Femenino,Arequipa,Sierra,2024-09-17,4,315,Bus
+2872,Perú,40,Masculino,Lima,Sierra,2024-04-03,6,1231,Auto particular
+2873,Perú,49,Masculino,Lima,Costa,2024-01-14,13,1441,Auto particular
+2874,Perú,28,Femenino,Arequipa,Selva,2024-09-22,3,1942,Bus
+2875,Chile,56,Masculino,Trujillo,Sierra,2024-12-28,11,3838,Avión
+2876,Perú,64,Femenino,Lima,Costa,2025-04-19,13,4599,Avión
+2877,Argentina,41,Masculino,Lima,Selva,2025-01-18,8,4290,Avión
+2878,Brasil,28,Femenino,Cusco,Selva,2025-02-09,4,2175,Auto particular
+2879,Chile,46,Femenino,Arequipa,Sierra,2024-05-27,3,4383,Auto particular
+2880,Ecuador,43,Femenino,Lima,Sierra,2025-08-01,4,4603,Bus
+2881,Ecuador,33,Femenino,Trujillo,Costa,2024-07-07,6,363,Tren
+2882,Brasil,52,Femenino,Cajamarca,Sierra,2024-08-21,11,3510,Bus
+2883,Chile,37,Femenino,Arequipa,Costa,2024-07-01,7,3588,Auto particular
+2884,Perú,63,Masculino,Cusco,Selva,2025-05-26,7,1195,Avión
+2885,Perú,20,Masculino,Lima,Selva,2024-05-25,14,2077,Avión
+2886,Argentina,18,Masculino,Trujillo,Selva,2024-08-05,12,2023,Avión
+2887,Argentina,64,Femenino,Arequipa,Selva,2024-01-02,4,2495,Avión
+2888,Perú,18,Masculino,Trujillo,Sierra,2025-02-07,8,3464,Tren
+2889,Ecuador,34,Femenino,Trujillo,Sierra,2025-07-09,7,1548,Bus
+2890,Ecuador,19,Masculino,Cusco,Costa,2025-07-11,2,2003,Bus
+2891,Argentina,46,Masculino,Arequipa,Costa,2023-11-30,13,2451,Auto particular
+2892,Brasil,37,Femenino,Lima,Costa,2024-10-24,8,3100,Bus
+2893,Perú,23,Masculino,Cusco,Costa,2024-06-09,9,1793,Tren
+2894,Argentina,25,Masculino,Lima,Costa,2025-02-03,5,632,Tren
+2895,Argentina,46,Masculino,Cajamarca,Selva,2024-10-04,4,4017,Tren
+2896,Perú,65,Femenino,Trujillo,Selva,2024-10-30,4,1270,Avión
+2897,Perú,68,Masculino,Cajamarca,Selva,2024-07-05,13,4800,Auto particular
+2898,Ecuador,50,Femenino,Trujillo,Costa,2023-10-17,4,314,Tren
+2899,Brasil,20,Masculino,Cusco,Selva,2024-02-15,6,1639,Bus
+2900,Brasil,52,Masculino,Lima,Selva,2024-11-27,11,1990,Bus
+2901,Perú,22,Masculino,Lima,Selva,2024-05-02,4,1194,Bus
+2902,Chile,44,Masculino,Cusco,Selva,2024-08-09,7,4518,Tren
+2903,Argentina,61,Femenino,Arequipa,Sierra,2025-08-01,7,4931,Tren
+2904,Argentina,29,Masculino,Cajamarca,Costa,2025-04-15,5,4967,Bus
+2905,Perú,37,Femenino,Cajamarca,Costa,2025-06-08,13,1157,Tren
+2906,Chile,62,Femenino,Lima,Sierra,2025-05-25,5,295,Bus
+2907,Ecuador,37,Masculino,Lima,Selva,2024-05-23,10,2354,Avión
+2908,Perú,26,Masculino,Lima,Selva,2024-05-04,8,831,Tren
+2909,Perú,56,Femenino,Cusco,Selva,2025-05-26,7,3884,Avión
+2910,Argentina,21,Femenino,Arequipa,Costa,2024-11-30,14,1901,Avión
+2911,Perú,68,Masculino,Cajamarca,Costa,2024-08-09,7,897,Tren
+2912,Perú,36,Masculino,Trujillo,Costa,2023-11-14,6,231,Bus
+2913,Perú,55,Masculino,Cusco,Costa,2025-02-01,7,748,Auto particular
+2914,Argentina,44,Masculino,Cajamarca,Costa,2024-01-01,7,2448,Avión
+2915,Ecuador,62,Masculino,Arequipa,Sierra,2025-01-28,10,2093,Tren
+2916,Ecuador,60,Femenino,Cusco,Costa,2025-06-16,14,3034,Avión
+2917,Perú,30,Masculino,Cajamarca,Selva,2024-06-16,2,1903,Bus
+2918,Argentina,30,Masculino,Cusco,Costa,2025-03-09,14,1356,Tren
+2919,Ecuador,39,Femenino,Cajamarca,Sierra,2024-02-22,10,543,Auto particular
+2920,Ecuador,45,Masculino,Cajamarca,Selva,2024-11-11,2,4272,Tren
+2921,Ecuador,69,Masculino,Arequipa,Sierra,2025-09-02,14,3662,Avión
+2922,Argentina,64,Femenino,Trujillo,Selva,2024-07-10,10,2448,Tren
+2923,Argentina,62,Masculino,Arequipa,Costa,2023-10-23,7,1144,Tren
+2924,Perú,39,Femenino,Cajamarca,Sierra,2025-05-07,14,4080,Avión
+2925,Brasil,60,Masculino,Cusco,Selva,2025-02-10,10,2250,Auto particular
+2926,Ecuador,36,Masculino,Arequipa,Costa,2023-12-13,7,3485,Bus
+2927,Brasil,25,Masculino,Trujillo,Selva,2024-03-20,7,3055,Tren
+2928,Argentina,69,Femenino,Cajamarca,Sierra,2024-05-07,5,1530,Auto particular
+2929,Argentina,25,Femenino,Arequipa,Sierra,2024-12-23,1,2203,Bus
+2930,Argentina,59,Femenino,Arequipa,Sierra,2024-11-17,14,3815,Avión
+2931,Brasil,43,Femenino,Arequipa,Sierra,2025-10-01,2,1987,Auto particular
+2932,Argentina,65,Masculino,Arequipa,Costa,2025-04-27,13,2446,Auto particular
+2933,Perú,68,Femenino,Cusco,Selva,2024-04-12,9,3872,Tren
+2934,Argentina,43,Femenino,Trujillo,Costa,2024-07-31,8,2355,Avión
+2935,Chile,40,Femenino,Trujillo,Sierra,2025-06-08,8,3679,Tren
+2936,Brasil,60,Masculino,Cajamarca,Selva,2025-06-13,10,3220,Avión
+2937,Chile,30,Masculino,Lima,Sierra,2024-04-28,1,251,Bus
+2938,Argentina,45,Femenino,Cusco,Costa,2024-08-11,6,2359,Tren
+2939,Perú,26,Femenino,Cajamarca,Costa,2024-05-01,9,4590,Avión
+2940,Ecuador,37,Masculino,Cajamarca,Costa,2024-07-10,8,3851,Avión
+2941,Argentina,36,Femenino,Arequipa,Selva,2025-01-03,3,4115,Auto particular
+2942,Perú,65,Femenino,Lima,Selva,2025-03-22,4,2312,Tren
+2943,Brasil,56,Femenino,Lima,Sierra,2023-12-09,3,2821,Tren
+2944,Chile,68,Femenino,Cusco,Selva,2024-09-23,6,4760,Bus
+2945,Chile,29,Masculino,Lima,Selva,2023-11-29,14,4929,Avión
+2946,Chile,32,Masculino,Cajamarca,Costa,2025-04-09,9,1554,Auto particular
+2947,Brasil,48,Masculino,Lima,Sierra,2024-11-17,8,3954,Avión
+2948,Perú,31,Femenino,Lima,Costa,2025-04-03,13,409,Avión
+2949,Brasil,28,Femenino,Trujillo,Sierra,2024-11-13,10,437,Avión
+2950,Chile,43,Masculino,Cajamarca,Sierra,2025-05-03,4,535,Tren
+2951,Argentina,59,Masculino,Lima,Selva,2025-08-24,2,4038,Avión
+2952,Ecuador,44,Masculino,Lima,Costa,2025-06-29,13,1776,Bus
+2953,Brasil,28,Femenino,Arequipa,Selva,2025-10-11,8,699,Auto particular
+2954,Brasil,55,Masculino,Lima,Selva,2024-07-05,8,1764,Auto particular
+2955,Perú,51,Femenino,Lima,Selva,2024-03-26,14,990,Avión
+2956,Perú,60,Femenino,Trujillo,Sierra,2023-11-28,12,3740,Auto particular
+2957,Brasil,36,Masculino,Cajamarca,Costa,2024-04-12,11,3322,Avión
+2958,Chile,23,Masculino,Cusco,Costa,2024-03-11,6,1335,Tren
+2959,Ecuador,63,Femenino,Cajamarca,Selva,2024-01-02,14,4144,Auto particular
+2960,Perú,69,Masculino,Arequipa,Sierra,2025-07-26,8,2548,Tren
+2961,Chile,55,Masculino,Cajamarca,Costa,2024-08-19,9,4524,Tren
+2962,Argentina,66,Femenino,Lima,Costa,2023-11-01,13,349,Bus
+2963,Perú,59,Femenino,Arequipa,Selva,2024-08-28,1,3406,Bus
+2964,Chile,45,Femenino,Cajamarca,Sierra,2024-02-19,9,3728,Auto particular
+2965,Chile,18,Femenino,Arequipa,Selva,2023-12-03,2,1824,Avión
+2966,Ecuador,52,Femenino,Cusco,Costa,2024-03-06,14,2774,Avión
+2967,Ecuador,57,Masculino,Cajamarca,Sierra,2024-10-15,13,4628,Avión
+2968,Argentina,25,Femenino,Lima,Selva,2024-11-03,1,4469,Avión
+2969,Chile,69,Femenino,Arequipa,Costa,2023-12-24,8,3484,Bus
+2970,Chile,64,Femenino,Trujillo,Selva,2025-01-02,8,2308,Avión
+2971,Ecuador,24,Masculino,Arequipa,Selva,2024-07-13,11,4147,Avión
+2972,Perú,28,Femenino,Trujillo,Selva,2025-03-18,4,2463,Tren
+2973,Perú,56,Femenino,Lima,Sierra,2023-12-11,8,1812,Avión
+2974,Brasil,21,Femenino,Cusco,Costa,2025-04-04,7,4015,Avión
+2975,Ecuador,42,Masculino,Trujillo,Costa,2025-01-07,13,4919,Bus
+2976,Brasil,29,Femenino,Cusco,Costa,2025-04-06,2,777,Auto particular
+2977,Ecuador,43,Femenino,Arequipa,Costa,2025-04-06,5,622,Tren
+2978,Argentina,55,Femenino,Lima,Sierra,2025-03-16,14,2963,Tren
+2979,Chile,63,Masculino,Trujillo,Selva,2025-04-02,10,1429,Auto particular
+2980,Argentina,29,Masculino,Arequipa,Costa,2024-04-24,4,3376,Tren
+2981,Ecuador,60,Masculino,Cajamarca,Sierra,2025-04-01,3,953,Avión
+2982,Chile,68,Masculino,Arequipa,Selva,2024-11-29,1,887,Avión
+2983,Perú,54,Femenino,Cusco,Sierra,2025-05-30,5,922,Auto particular
+2984,Perú,63,Femenino,Lima,Sierra,2023-12-14,10,946,Bus
+2985,Brasil,41,Masculino,Lima,Costa,2024-02-01,8,4537,Bus
+2986,Ecuador,33,Masculino,Arequipa,Costa,2025-03-31,12,2912,Tren
+2987,Ecuador,30,Femenino,Cajamarca,Selva,2025-06-07,9,907,Bus
+2988,Perú,42,Femenino,Cusco,Selva,2025-10-13,7,634,Bus
+2989,Argentina,69,Masculino,Arequipa,Costa,2025-08-22,12,683,Bus
+2990,Chile,21,Masculino,Arequipa,Sierra,2025-02-28,11,3718,Bus
+2991,Argentina,28,Masculino,Lima,Costa,2024-02-09,1,1733,Bus
+2992,Argentina,49,Masculino,Cusco,Selva,2025-09-12,1,369,Bus
+2993,Perú,66,Femenino,Cajamarca,Sierra,2023-11-04,1,1220,Bus
+2994,Perú,24,Masculino,Lima,Sierra,2025-06-02,2,1047,Tren
+2995,Perú,63,Masculino,Arequipa,Sierra,2025-10-05,1,895,Avión
+2996,Brasil,28,Femenino,Lima,Costa,2025-08-26,4,3546,Bus
+2997,Argentina,45,Femenino,Lima,Costa,2024-06-27,10,4213,Avión
+2998,Ecuador,58,Femenino,Trujillo,Selva,2025-06-02,9,231,Auto particular
+2999,Chile,40,Femenino,Lima,Sierra,2024-11-06,12,376,Avión
+3000,Brasil,62,Femenino,Lima,Sierra,2024-02-22,4,3164,Auto particular
